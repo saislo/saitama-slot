@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
+import { KakuteiReportForm } from "../components/KakuteiReportForm";
 import { kakuteiByMonth, markClass } from "../data/kakutei";
 import { shopById } from "../data/shops";
 import { AREAS } from "../data/types";
@@ -133,6 +134,7 @@ export function KakuteiPage() {
               : "この条件のお店はありません。"}
         </p>
       ) : null}
+      <KakuteiReportForm />
       <p className="note">来店した方からの報告をまとめた参考情報です。ホールの公式情報ではありません。</p>
     </div>
   );

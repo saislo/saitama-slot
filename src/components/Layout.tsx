@@ -50,6 +50,13 @@ export function Layout() {
         <Outlet />
       </main>
       <footer className="foot">
+        <a className="openchat" href={SITE.openChatUrl} target="_blank" rel="noopener">
+          <SaisloMark className="openchat-mark" />
+          <span className="openchat-text">
+            <b>LINEオープンチャット「埼スロ」に参加する</b>
+            <small>埼玉ホールの抽選人数・確定報告・最新情報をリアルタイム共有（4,000人突破）</small>
+          </span>
+        </a>
         <div className="foot-notice">
           <p>掲載内容は各ホールの告知などの公開情報をもとに作成しており、変更になる場合があります。ホールの公式情報ではありません。</p>
           <p>各ホールのHPやSNS等で最終確認することを推奨します。</p>
