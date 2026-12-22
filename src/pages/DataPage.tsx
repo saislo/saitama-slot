@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { pickupOn } from "../data/pickup";
+import { pickupDates, pickupOn } from "../data/pickup";
 import { shopById } from "../data/shops";
-import { mdw } from "../lib/dates";
+import { md, mdw, weekday } from "../lib/dates";
 
 function fmtDiff(n?: number | null) {
   if (n == null) return "－";
@@ -11,15 +11,17 @@ function fmtDiff(n?: number | null) {
 }
 
 export function DataPage() {
-  const date = "2026-12-21";
+  const dates = [...pickupDates()].reverse();
+  const [date, setDate] = useState(dates[0] ?? "2026-12-21");
   const reports = pickupOn(date);
   const [open, setOpen] = useState<Record<string, boolean>>({});
+  const [, m, d] = date.split("-").map(Number);
 
   return (
     <div className="wrap wide data-page">
       <div className="mast compact">
         <div className="mast-num">
-          12/21<small>(月)</small>
+          {m}/{d}<small>({weekday(date)})</small>
         </div>
         <div className="mast-text">
           <h1>
@@ -31,6 +33,22 @@ export function DataPage() {
           </div>
         </div>
       </div>
+      {dates.length > 1 ? (
+        <div className="chips" role="tablist" aria-label="日付">
+          {dates.map((dt) => (
+            <button
+              key={dt}
+              type="button"
+              role="tab"
+              aria-pressed={dt === date}
+              className="chip"
+              onClick={() => setDate(dt)}
+            >
+              {md(dt)}
+            </button>
+          ))}
+        </div>
+      ) : null}
       <div className="reports">
         {reports.map((r) => {
           const shop = shopById[r.shopId];
