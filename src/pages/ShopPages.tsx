@@ -1,12 +1,12 @@
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { StarButton } from "../components/StarButton";
-import { FloorMapSvg } from "../components/FloorMapSvg";
+import { MapGallery, MapImageModal, PworldLinks, RateSummary } from "../components/PworldMap";
 import { eventHistory } from "../data/events";
-import { mapByShop } from "../data/maps";
+import { PWORLD_CHECKED, pworldMapByShop } from "../data/maps";
 import { shopById, shops } from "../data/shops";
 import { AREAS } from "../data/types";
-import { mdw, monthLabel, norm } from "../lib/dates";
+import { md, mdw, monthLabel, norm } from "../lib/dates";
 import { useMyhome } from "../lib/myhome";
 
 const PREF_KEY = "saitama_area";
@@ -80,7 +80,7 @@ export function ShopListPage({ myhomeOnly = false }: { myhomeOnly?: boolean }) {
                   <span className="entry-meta">
                     {s.slots20 ? <span>20スロ {s.slots20}台</span> : null}
                     {s.anniversary ? <span className="tag t-anniv">{s.anniversary}</span> : null}
-                    {mapByShop[s.id] ? <span className="tag t-event">島図あり</span> : null}
+                    {pworldMapByShop[s.id]?.images.length ? <span className="tag t-event">島図あり</span> : null}
                   </span>
                   <span className="tags">
                     {s.specialDays?.length ? s.specialDays.map((d) => <span className="tag t-day" key={d}>{d}</span>) : <span className="none-text">特定日: 未登録</span>}
@@ -101,7 +101,10 @@ export function ShopDetailPage() {
   const { id = "" } = useParams();
   const shop = shopById[id];
   const history = eventHistory(id);
-  const map = mapByShop[id];
+  const map = pworldMapByShop[id];
+  const [viewerIndex, setViewerIndex] = useState<number | null>(null);
+  const closeViewer = useCallback(() => setViewerIndex(null), []);
+  const moveViewer = useCallback((i: number) => setViewerIndex(i), []);
   const months = [...new Set(history.map((h) => h.date.slice(0, 7)))];
   const [mi, setMi] = useState(0);
   const month = months[mi];
@@ -158,19 +161,30 @@ export function ShopDetailPage() {
           </div>
         </dl>
       </section>
-      {map ? (
-        <section className="sec">
-          <h2>オリジナル島図</h2>
-          <Link className="shop-map" to="/maps">
-            <FloorMapSvg map={map} />
-          </Link>
-        </section>
-      ) : (
-        <section className="shop-empty">
-          <h2>オリジナル島図</h2>
+      <section className="sec shop-pwmap">
+        <h2>
+          島図・設置構成（P-WORLD参照）
+          {map?.images.length ? <small className="sec-n">島図画像 {map.images.length}枚</small> : null}
+        </h2>
+        {map ? (
+          <div className="pw-card is-detail">
+            {map.images.length ? <MapGallery data={map} onOpen={(i) => setViewerIndex(i)} /> : <p className="pw-noimg">P-WORLDに島図画像の掲載なし（設置構成のみ）</p>}
+            <RateSummary data={map} top={6} />
+            <PworldLinks data={map} />
+            <p className="pw-src-note">
+              {md(PWORLD_CHECKED)}時点のP-WORLD掲載内容です。
+              <Link to="/maps">島図一覧を見る</Link>
+            </p>
+          </div>
+        ) : (
           <span className="none-text">未登録</span>
-        </section>
-      )}
+        )}
+      </section>
+      <MapImageModal
+        viewer={map && viewerIndex !== null ? { images: map.images, index: viewerIndex, shopId: map.shopId } : null}
+        onClose={closeViewer}
+        onIndex={moveViewer}
+      />
       <section className="sec">
         <h2>
           過去のイベント<small className="sec-n">{history.length}件</small>

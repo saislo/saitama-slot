@@ -89,19 +89,33 @@ export type CalEvent = {
   shopId?: string;
 };
 
-export type MapIsland = {
-  x: number;
-  y: number;
-  w: number;
-  h: number;
+export type PworldMapImage = {
+  /** public/ からの相対パス */
+  src: string;
+  thumb: string;
   label: string;
-  machines: { no: number; name: string }[];
-};
-
-export type FloorMap = {
-  shopId: string;
-  updated: string;
+  /** smart = P-WORLDスマートフロアマップ, upload = 店舗がP-WORLDページに掲載した島図・フロアマップ画像 */
+  kind: "smart" | "upload";
+  updated?: string;
   width: number;
   height: number;
-  islands: MapIsland[];
+};
+
+export type PworldRateGroup = {
+  /** P-WORLD表記のレート（例: "1000円/46枚", "20スロ"） */
+  rate: string;
+  /** このレートの設置台数合計（設置機種一覧の台数合計） */
+  count: number;
+  machines: { name: string; count: number }[];
+};
+
+export type PworldShopMap = {
+  shopId: string;
+  pworldUrl: string;
+  /** P-WORLDページに掲載されている店舗の公式LINE */
+  lineUrl?: string;
+  /** P-WORLD店舗情報のパチスロ設置台数 */
+  slotTotal?: number;
+  rates: PworldRateGroup[];
+  images: PworldMapImage[];
 };

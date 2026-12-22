@@ -114,7 +114,7 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
               <b>店舗情報</b>
             </Link>
             <Link className="bento-card" to="/maps">
-              <small>台番号</small>
+              <small>P-WORLD</small>
               <b>島図</b>
             </Link>
             <Link className="bento-card" to="/data">
