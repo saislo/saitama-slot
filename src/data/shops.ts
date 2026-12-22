@@ -31,6 +31,8 @@ export const shops: Shop[] = [
   { id: "gordon-nishikawaguchi", name: "ゴードン西川口", area: "県南", city: "川口市" },
   { id: "yasuda-toda", name: "やすだ戸田", area: "県南", city: "戸田市" },
   { id: "million-asaka", name: "ミリオン1100朝霞", area: "県南", city: "朝霞市" },
+  { id: "peaks-zero", name: "ピークスゼロ", area: "県南", city: "朝霞市" },
+  { id: "yasuda-asaka", name: "やすだ朝霞", area: "県南", city: "朝霞市" },
   { id: "palazzo-hatogaya", name: "パラッツォ鳩ヶ谷", area: "県南", city: "川口市", specialDays: ["2のつく日"] },
 
   { id: "maruhan-washimiya", name: "マルハン鷲宮", area: "県東", city: "久喜市", address: "埼玉県久喜市上内284番地1", hours: "10:00-22:45", slots20: 360, specialDays: ["1のつく日", "2のつく日", "7のつく日", "毎月16日", "毎月26日", "月日ゾロ目"], anniversary: "2006年11月16日", rates: "20スロ: 1000円46枚貸\n5スロ: 1000円182枚貸" },
@@ -43,6 +45,7 @@ export const shops: Shop[] = [
   { id: "peark-koshigaya", name: "ピーアーク越谷", area: "県東", city: "越谷市" },
   { id: "peark-yatsuka", name: "ピーアーク谷塚", area: "県東", city: "草加市" },
   { id: "peark-kasukabe", name: "ピーアーク春日部", area: "県東", city: "春日部市" },
+  { id: "kicona-soka", name: "キコーナ草加", area: "県東", city: "草加市" },
   { id: "yasuda-yashio", name: "やすだ八潮", area: "県東", city: "八潮市" },
   { id: "yasuda-misato", name: "やすだ三郷", area: "県東", city: "三郷市" },
   { id: "mega-koshigaya", name: "メガガイア越谷大里", area: "県東", city: "越谷市" },
@@ -62,6 +65,7 @@ export const shops: Shop[] = [
   { id: "daiichi-kasumigaseki", name: "第一プラザ霞ヶ関", area: "県西", city: "川越市" },
   { id: "daiichi-sakado", name: "第一プラザ坂戸1000", area: "県西", city: "坂戸市", specialDays: ["旧イベ"] },
   { id: "daiichi-kasahata", name: "第一プラザ笠幡", area: "県西", city: "川越市" },
+  { id: "bellcity-fukaya", name: "ベルシティ深谷", area: "県北", city: "深谷市" },
   { id: "bellcity-moroyama", name: "ベルシティ毛呂山", area: "県西", city: "毛呂山町" },
 ];
 

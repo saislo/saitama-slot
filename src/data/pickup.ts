@@ -2,6 +2,26 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-kawagoe",
+    date: "2026-12-21",
+    topic: "1の付く日・ニャンギラス賞品入荷",
+    pickupRate: "11.8%",
+    pickupCount: "55/467台",
+    machines: [
+      { name: "ネオアイム", detail: "全台系候補【853〜877】" },
+      { name: "ジャグガ", detail: "1/2機種候補" },
+      { name: "いざ番長", detail: "1/2機種候補" },
+      { name: "その他26台", detail: "単品候補" },
+    ],
+  },
+  {
+    shopId: "grandgarden-yashio",
+    date: "2026-12-22",
+    topic: "本周年日",
+    machines: [{ name: "マギレコ", detail: "全系ぽい" }],
+    notes: ["周年からスロパチへ"],
+  },
+  {
     shopId: "maruhan-washimiya",
     date: "2026-12-21",
     topic: "1のつく日・ニャンギラス賞品入荷",

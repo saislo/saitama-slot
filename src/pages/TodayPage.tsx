@@ -1,7 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icons } from "../components/Icons";
-import { SaisloMark } from "../components/SaisloMark";
 import { eventsOn } from "../data/events";
 import { shopById, shops } from "../data/shops";
 import { SITE } from "../data/site";
@@ -58,10 +57,8 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
       {!past ? (
         <section className="hero-strip">
           <div className="hero-copy">
-            <SaisloMark className="hero-logo" />
-            <p className="hero-kicker">埼玉ホール調査デスク</p>
-            <h1>今日の動きを、ひと目で。</h1>
-            <p>{SITE.lead}</p>
+            <h1>{SITE.name}</h1>
+            <p className="hero-lead">{SITE.lead}</p>
           </div>
           <dl className="hero-stats">
             <div>

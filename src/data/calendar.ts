@@ -49,6 +49,9 @@ export const calendarEvents: CalEvent[] = [
   { date: "2026-12-22", kind: "anniv", title: "★ラ・カータ上里", detail: "周年日", shopId: "lacarta-kamisato" },
   { date: "2026-12-22", kind: "anniv", title: "★アリーナ岩槻本店", detail: "21周年", shopId: "arena-iwatsuki" },
   { date: "2026-12-22", kind: "anniv", title: "★グランドガーデン八潮", detail: "本周年日", shopId: "grandgarden-yashio" },
+  { date: "2026-12-23", kind: "anniv", title: "★マルハン入間", detail: "16周年・オンライン抽選869名で打ち切り", shopId: "maruhan-iruma" },
+  { date: "2026-12-23", kind: "anniv", title: "★ピークスゼロ", detail: "20周年", shopId: "peaks-zero" },
+  { date: "2026-12-23", kind: "anniv", title: "★キコーナ草加", detail: "周年日", shopId: "kicona-soka" },
   ...bdays.map(([date, title]) => ({ date, kind: "bday" as const, title })),
 ];
 

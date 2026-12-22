@@ -1,6 +1,24 @@
 import type { DayEvent } from "./types";
 
 export const eventsByDate: Record<string, DayEvent[]> = {
+  "2026-12-23": [
+    { shopId: "niraku-hanyu", tags: [{ cat: "event", text: "ナインピース" }, { cat: "other", text: "初開催" }] },
+    { shopId: "bellcity-fukaya", tags: [{ cat: "visit", text: "スロパチステーション来店 for 埼玉" }, { cat: "other", text: "朝10時オープン・抽選開始9時40分" }] },
+
+    { shopId: "maruhan-kawaguchi", tags: [{ cat: "anniv", text: "周年月間" }, { cat: "other", text: "鹿浜時代ポスター・フジヤマの推し機種に寄せる可能性" }] },
+    { shopId: "garden-kitatoda", tags: [{ cat: "event", text: "共闘" }] },
+    { shopId: "garden-kitaasaka", tags: [{ cat: "event", text: "青い燦然" }] },
+    { shopId: "peaks-zero", tags: [{ cat: "anniv", text: "20周年" }, { cat: "event", text: "アルティメットCG調査隊" }] },
+    { shopId: "yasuda-asaka", tags: [{ cat: "event", text: "天草覇道ホール応援団" }] },
+
+    { shopId: "grandgarden-yashio", tags: [{ cat: "visit", text: "スロパチガール来店" }, { cat: "other", text: "周年からスロパチへ" }] },
+    { shopId: "rakuen-minamikoshigaya", tags: [{ cat: "event", text: "スロトレ調査団 追撃（初開催）" }] },
+    { shopId: "kicona-soka", tags: [{ cat: "anniv", text: "周年日" }, { cat: "event", text: "天草覇道ホール応援団" }, { cat: "visit", text: "苺ゆい・万太郎・てんてん トリプル来店" }, { cat: "other", text: "良番は北斗 or グールへ" }] },
+
+    { shopId: "maruhan-iruma", tags: [{ cat: "anniv", text: "16周年" }, { cat: "anniv", text: "周年月間" }, { cat: "other", text: "オンライン抽選受付869名まで打ち切り（受付8:00〜9:30）" }, { cat: "other", text: "10:00オープン" }] },
+    { shopId: "maruhan-kawagoe", tags: [{ cat: "other", text: "BIG THANK YOU" }, { cat: "event", text: "極取材3連戦初日" }, { cat: "other", text: "3台並び本数アップに期待" }] },
+    { shopId: "maruhan-kiyokawa", tags: [{ cat: "other", text: "BIG THANK YOU" }, { cat: "other", text: "3台並びは意識" }] },
+  ],
   "2026-12-22": [
     { shopId: "lacarta-kamisato", tags: [{ cat: "anniv", text: "周年日" }] },
     { shopId: "slg-gyoda", tags: [{ cat: "event", text: "皇帝のリアル" }] },
@@ -50,7 +68,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "maruhan-kiyokawa", lottery: "51", tags: [{ cat: "renew", text: "新装開店" }] },
     { shopId: "maruhan-iruma", tags: [{ cat: "renew", text: "新装開店" }] },
     { shopId: "maruhan-tokorozawa", lottery: "82", tags: [{ cat: "renew", text: "新装開店初日" }, { cat: "event", text: "ナインピース" }, { cat: "gift", text: "賞品入荷" }, { cat: "other", text: "ヴヴヴ2オススメ月間" }] },
-    { shopId: "palazzo-kawagoe", tags: [{ cat: "event", text: "ハーフテン初開催" }, { cat: "day", text: "2のつく日（特定日）" }, { cat: "other", text: "新台入替（バジリスクⅣ 8台導入）" }] },
+    { shopId: "palazzo-kawagoe", lottery: "110", tags: [{ cat: "event", text: "ハーフテン初開催" }, { cat: "day", text: "2のつく日（特定日）" }, { cat: "other", text: "新台入替（バジリスクⅣ 8台導入）" }] },
     { shopId: "megagarden-tokorozawa", lottery: "約170", tags: [{ cat: "day", text: "月ゾロ目" }, { cat: "day", text: "2のつく日" }, { cat: "other", text: "本気卍POP掲載" }, { cat: "renew", text: "両館新装開店" }, { cat: "visit", text: "よっしー来店" }] },
     { shopId: "newgrand-shintokorozawa", tags: [{ cat: "event", text: "Nスロ来店取材" }] },
     { shopId: "garden-kamifukuoka", tags: [{ cat: "day", text: "2の日" }, { cat: "renew", text: "新台入替" }, { cat: "renew", text: "20円スロット増台で全315台へ" }] },
