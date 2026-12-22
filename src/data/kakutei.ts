@@ -100,6 +100,17 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "モンハンライズ", emoji: "🦒", count: 1 },
           ],
         },
+        {
+          shopId: "daiichi-kasumigaseki",
+          topic: "毎日そこにある安心感",
+          marks: [
+            { machine: "Vivy", emoji: "🌈" },
+            { machine: "Vivy", emoji: "🦒" },
+            { machine: "エウレカART", emoji: "🌈" },
+            { machine: "マギレコ", emoji: "🦒" },
+            { machine: "カバネリ海門", emoji: "🦒" },
+          ],
+        },
       ],
     },
     {

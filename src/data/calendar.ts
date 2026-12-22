@@ -46,12 +46,13 @@ const bdays: [string, string][] = [
 
 export const calendarEvents: CalEvent[] = [
   { date: "2026-11-16", kind: "anniv", title: "★マルハン鷲宮", detail: "20周年", shopId: "maruhan-washimiya" },
+  { date: "2026-12-15", kind: "anniv", title: "★ガーデン東大宮", detail: "3周年", shopId: "garden-higashiomiya" },
   { date: "2026-12-22", kind: "anniv", title: "★ラ・カータ上里", detail: "周年日", shopId: "lacarta-kamisato" },
   { date: "2026-12-22", kind: "anniv", title: "★アリーナ岩槻本店", detail: "21周年", shopId: "arena-iwatsuki" },
   { date: "2026-12-22", kind: "anniv", title: "★グランドガーデン八潮", detail: "本周年日", shopId: "grandgarden-yashio" },
   { date: "2026-12-23", kind: "anniv", title: "★マルハン入間", detail: "16周年・オンライン抽選869名で打ち切り", shopId: "maruhan-iruma" },
   { date: "2026-12-23", kind: "anniv", title: "★ピークスゼロ", detail: "20周年", shopId: "peaks-zero" },
-  { date: "2026-12-23", kind: "anniv", title: "★キコーナ草加", detail: "周年日", shopId: "kicona-soka" },
+  { date: "2026-12-23", kind: "anniv", title: "★キコーナ草加", detail: "5周年（SINCE 2021.12.23）", shopId: "kicona-soka" },
   { date: "2026-12-23", kind: "anniv", title: "★キコーナ荻島", detail: "周年日", shopId: "kicona-ogishima" },
   ...bdays.map(([date, title]) => ({ date, kind: "bday" as const, title })),
 ];

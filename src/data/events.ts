@@ -13,7 +13,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
 
     { shopId: "grandgarden-yashio", tags: [{ cat: "visit", text: "スロパチガール来店" }, { cat: "other", text: "周年からスロパチへ" }, { cat: "event", text: "週刊りみっとくん" }, { cat: "other", text: "グランド応援女子・連日リザルト" }] },
     { shopId: "rakuen-minamikoshigaya", tags: [{ cat: "event", text: "スロトレ調査団 追撃（初開催）" }] },
-    { shopId: "kicona-soka", tags: [{ cat: "anniv", text: "周年日" }, { cat: "event", text: "天草覇道ホール応援団" }, { cat: "visit", text: "苺ゆい・万太郎・てんてん トリプル来店" }, { cat: "other", text: "良番は北斗 or グールへ" }] },
+    { shopId: "kicona-soka", tags: [{ cat: "anniv", text: "5周年（SINCE 2021.12.23）" }, { cat: "event", text: "天草覇道ホール応援団" }, { cat: "visit", text: "苺ゆい・万太郎・てんてん トリプル来店" }, { cat: "other", text: "良番は北斗 or グールへ" }, { cat: "other", text: "ネオアイムジャグラーおすすめ週間初日" }] },
 
     { shopId: "maruhan-iruma", tags: [{ cat: "anniv", text: "16周年" }, { cat: "anniv", text: "周年月間" }, { cat: "other", text: "オンライン抽選受付869名まで打ち切り（受付8:00〜9:30）" }, { cat: "other", text: "10:00オープン" }] },
     { shopId: "maruhan-kawagoe", tags: [{ cat: "other", text: "BIG THANK YOU" }, { cat: "event", text: "極取材3連戦初日" }, { cat: "other", text: "3台並び本数アップに期待" }, { cat: "event", text: "業火の極" }, { cat: "day", text: "3のつく日" }] },
@@ -68,7 +68,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "rakuen-minamikoshigaya", tags: [{ cat: "visit", text: "くろいけもみみ来店" }, { cat: "day", text: "ゾロ目の日" }] },
     { shopId: "garden-kasukabe", tags: [{ cat: "other", text: "新台入替（バジリスク4導入）" }, { cat: "event", text: "スロトレ調査団 エニグマ" }] },
     { shopId: "grandgarden-yashio", tags: [{ cat: "anniv", text: "本周年日" }, { cat: "renew", text: "超大型新装開店" }, { cat: "visit", text: "ナツ美・スロミックエイキ・ロギー・最強の庄田来店" }, { cat: "other", text: "スロット超絶100ローテ" }] },
-    { shopId: "palazzo-misato", tags: [{ cat: "visit", text: "HYO./マコト来店" }] },
+    { shopId: "palazzo-misato", lottery: "135", tags: [{ cat: "visit", text: "HYO./マコト来店" }] },
     { shopId: "peark-soka", lottery: "126", tags: [{ cat: "visit", text: "スロパチ来店(🟧)" }, { cat: "event", text: "シンを問う" }, { cat: "visit", text: "トラマツ来店" }] },
     { shopId: "peark-koshigaya", lottery: "72", tags: [{ cat: "event", text: "AVA来店取材 蓮★★★" }] },
     { shopId: "peark-yatsuka", tags: [{ cat: "event", text: "五目釣り取材" }] },
@@ -85,7 +85,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "palazzo-kawagoe", lottery: "110", tags: [{ cat: "event", text: "ハーフテン初開催" }, { cat: "day", text: "2のつく日（特定日）" }, { cat: "other", text: "新台入替（バジリスクⅣ 8台導入）" }] },
     { shopId: "megagarden-tokorozawa", lottery: "約170", tags: [{ cat: "day", text: "月ゾロ目" }, { cat: "day", text: "2のつく日" }, { cat: "other", text: "本気卍POP掲載" }, { cat: "renew", text: "両館新装開店" }, { cat: "visit", text: "よっしー来店" }] },
     { shopId: "newgrand-shintokorozawa", tags: [{ cat: "event", text: "Nスロ来店取材" }] },
-    { shopId: "garden-kamifukuoka", tags: [{ cat: "day", text: "2の日" }, { cat: "renew", text: "新台入替" }, { cat: "renew", text: "20円スロット増台で全315台へ" }] },
+    { shopId: "garden-kamifukuoka", lottery: "22", tags: [{ cat: "day", text: "2の日" }, { cat: "renew", text: "新台入替" }, { cat: "renew", text: "20円スロット増台で全315台へ" }] },
     { shopId: "newcrown-kawagoe2", lottery: "30", tags: [{ cat: "event", text: "感謝9DAYS" }, { cat: "other", text: "新台入替" }, { cat: "event", text: "ビンゴセレクション-S-" }] },
     { shopId: "tomoe-kawagoe", lottery: "105", tags: [{ cat: "other", text: "抽選実施" }] },
     { shopId: "daiichi-kasumigaseki", lottery: "34", tags: [{ cat: "other", text: "抽選実施" }] },
