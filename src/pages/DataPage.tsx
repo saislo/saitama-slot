@@ -10,6 +10,11 @@ function fmtDiff(n?: number | null) {
   return `${sign}${n.toLocaleString("ja-JP")}`;
 }
 
+function fmtLottery(lottery?: string | null) {
+  if (!lottery) return "－";
+  return /[人名]/.test(lottery) ? lottery : `${lottery}人`;
+}
+
 export function DataPage() {
   const dates = [...pickupDates()].reverse();
   const [date, setDate] = useState(dates[0] ?? "2026-12-21");
@@ -82,7 +87,7 @@ export function DataPage() {
                 </div>
                 <div>
                   <dt>抽選人数</dt>
-                  <dd>{r.lottery ? `${r.lottery}人` : "－"}</dd>
+                  <dd>{fmtLottery(r.lottery)}</dd>
                 </div>
                 <div>
                   <dt>ピックアップ率</dt>
