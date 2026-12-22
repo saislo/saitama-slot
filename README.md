@@ -14,7 +14,7 @@
 - `maps.ts` 島図（見本SVG。実データに差し替え可能）
 - `diary.ts` 記事
 
-`src/data/site.ts` の `featuredDate` を更新すると「本日」の対象日が変わります。
+トップページの「本日」は `src/lib/dates.ts` の `todayJst()` により、日本時間（Asia/Tokyo）の当日へ毎日0時に切り替わります。
 
 ## 開発
 

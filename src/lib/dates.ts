@@ -1,4 +1,20 @@
-import { WEEK } from "../data/site";
+const WEEK = "日月火水木金土";
+const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
+
+export function todayJst(now = new Date()) {
+  const jst = new Date(now.getTime() + JST_OFFSET_MS);
+  const y = jst.getUTCFullYear();
+  const m = String(jst.getUTCMonth() + 1).padStart(2, "0");
+  const d = String(jst.getUTCDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+export function msUntilNextJstMidnight(now = new Date()) {
+  const jst = new Date(now.getTime() + JST_OFFSET_MS);
+  const nextMidnightUtc =
+    Date.UTC(jst.getUTCFullYear(), jst.getUTCMonth(), jst.getUTCDate() + 1) - JST_OFFSET_MS;
+  return Math.max(0, nextMidnightUtc - now.getTime());
+}
 
 export function parseDate(iso: string) {
   const [y, m, d] = iso.split("-").map(Number);
@@ -32,13 +48,10 @@ export function startWeekday(year: number, month: number) {
 }
 
 export function relDay(iso: string, now = new Date()) {
-  const a = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-  const p = parseDate(iso);
-  const b = Date.UTC(p.y, p.m - 1, p.d);
-  const diff = Math.round((b - a) / 86400000);
-  if (diff === 1) return "明日";
-  if (diff === 0) return "今日";
-  if (diff === -1) return "昨日";
+  const today = todayJst(now);
+  if (iso === today) return "今日";
+  if (iso === shiftDate(today, 1)) return "明日";
+  if (iso === shiftDate(today, -1)) return "昨日";
   return "";
 }
 
