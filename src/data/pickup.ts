@@ -119,6 +119,36 @@ export const pickupReports: PickupReport[] = [
       { name: "ゴージャグ3", detail: "1/3" },
     ],
   },
+  {
+    shopId: "maruhan-washimiya",
+    date: "2026-12-20",
+    topic: "対抗・サイバトチ・スロパチ景品入荷",
+    lottery: "194",
+    pickupRate: "15.0%",
+    pickupCount: "54/360台",
+    machines: [
+      { name: "ダイスター", detail: "合同全（1機種）" },
+      { name: "乙女5", detail: "1/2機種" },
+      { name: "真打吉宗 / 獣王", detail: "1/3機種" },
+      { name: "ヴヴヴ2 / 東京喰種 / 番長番付 / タコスロ〜LBサンダー", detail: "2台並び（4箇所）" },
+      { name: "末尾②", detail: "1/2（18台）" },
+    ],
+    notes: ["出典：鬼アツ！イベシル（@eveshiru）"],
+  },
+  {
+    shopId: "garden-kawaguchi-angyo",
+    date: "2026-12-20",
+    topic: "仰天月間・スロパチ来店取材「匠」・クロロ来店取材・毎日全系",
+    avgDiff: 150,
+    lottery: "200",
+    pickupRate: "20.9%",
+    pickupCount: "109/520台",
+    machines: [
+      { name: "リコリコ / ラグナドール / かのかり / ゼーガペイン / Lハナビ / このすば", detail: "全系（6機種）" },
+      { name: "乙女5 / マイ5 / マイ6", detail: "1/2機種（3機種）" },
+    ],
+    notes: ["全体平均+150枚・並び200人（出典：鬼アツ！イベシル @eveshiru）"],
+  },
 ];
 
 export function pickupOn(date: string) {

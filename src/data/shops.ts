@@ -20,6 +20,8 @@ export const shops: Shop[] = [
   { id: "arena-iwatsuki", name: "アリーナ岩槻本店", area: "県央", city: "さいたま市", anniversary: "21周年（12月22日）" },
   { id: "garden-higashiurawa", name: "ガーデン東浦和", area: "県央", city: "さいたま市", specialDays: ["2のつく日", "8のつく日"] },
   { id: "ageo-uno", name: "上尾UNO", area: "県央", city: "上尾市", specialDays: ["1のつく日"] },
+  { id: "niraku-kounosu-nakai", name: "ニラク鴻巣中井", area: "県央", city: "鴻巣市" },
+  { id: "niraku-kitamoto-fukai", name: "ニラク北本深井", area: "県央", city: "北本市" },
 
   { id: "maruhan-kawaguchi", name: "マルハン川口", area: "県南", city: "川口市" },
   { id: "garden-kitatoda", name: "ガーデン北戸田駅前", area: "県南", city: "戸田市", specialDays: ["2のつく日", "8のつく日"] },
@@ -34,6 +36,7 @@ export const shops: Shop[] = [
   { id: "peaks-zero", name: "ピークスゼロ", area: "県南", city: "朝霞市" },
   { id: "yasuda-asaka", name: "やすだ朝霞", area: "県南", city: "朝霞市" },
   { id: "palazzo-hatogaya", name: "パラッツォ鳩ヶ谷", area: "県南", city: "川口市", specialDays: ["2のつく日"] },
+  { id: "peark-asaka", name: "ピーアーク朝霞", area: "県南", city: "朝霞市" },
 
   { id: "maruhan-washimiya", name: "マルハン鷲宮", area: "県東", city: "久喜市", address: "埼玉県久喜市上内284番地1", hours: "10:00-22:45", slots20: 360, specialDays: ["1のつく日", "2のつく日", "7のつく日", "毎月16日", "毎月26日", "月日ゾロ目"], anniversary: "2006年11月16日", rates: "20スロ: 1000円46枚貸\n5スロ: 1000円182枚貸" },
   { id: "lg-satte", name: "ライブガーデン幸手権現堂", area: "県東", city: "幸手市" },
@@ -51,6 +54,8 @@ export const shops: Shop[] = [
   { id: "mega-koshigaya", name: "メガガイア越谷大里", area: "県東", city: "越谷市" },
   { id: "sap-soka", name: "SAP草加", area: "県東", city: "草加市" },
   { id: "daiei-washimiya", name: "ダイエー鷲宮", area: "県東", city: "久喜市" },
+  { id: "peark-matsubara", name: "ピーアーク松原", area: "県東", city: "草加市" },
+  { id: "kicona-ogishima", name: "キコーナ荻島", area: "県東", city: "越谷市" },
 
   { id: "maruhan-kawagoe", name: "マルハン川越", area: "県西", city: "川越市", address: "埼玉県川越市中台2-5-8", hours: "10:00-22:45", slots20: 452, specialDays: ["2のつく日"] },
   { id: "maruhan-kiyokawa", name: "マルハン清河寺", area: "県西", city: "川越市", specialDays: ["1のつく日"] },
@@ -67,6 +72,8 @@ export const shops: Shop[] = [
   { id: "daiichi-kasahata", name: "第一プラザ笠幡", area: "県西", city: "川越市" },
   { id: "bellcity-fukaya", name: "ベルシティ深谷", area: "県北", city: "深谷市" },
   { id: "bellcity-moroyama", name: "ベルシティ毛呂山", area: "県西", city: "毛呂山町" },
+  { id: "sds-iruma", name: "スーパーDステーション入間", area: "県西", city: "入間市", slots20: 378 },
+  { id: "prego-tokorozawa", name: "プレゴ所沢", area: "県西", city: "所沢市" },
 ];
 
 export const shopById = Object.fromEntries(shops.map((s) => [s.id, s]));
