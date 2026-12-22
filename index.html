@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#7CB518" />
+    <meta name="apple-mobile-web-app-title" content="埼玉パチンコ・スロット徹底調査" />
+    <title>埼玉パチンコ・スロット徹底調査｜イベント情報</title>
+    <meta
+      name="description"
+      content="埼玉県のパチンコ・スロット店の総合情報。本日のイベントリスト、過去結果、特定日、周年日、台番号つき島図を掲載しています。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+    />
+    <link rel="icon" type="image/svg+xml" />
+    <script>
+      (function (loc) {
+        if (loc.search.charAt(1) === "/") {
+          var decoded = loc.search
+            .slice(1)
+            .split("&")
+            .map(function (s) {
+              return s.replace(/~and~/g, "&");
+            })
+            .join("?");
+          window.history.replaceState(null, "", loc.pathname.slice(0, -1) + decoded + loc.hash);
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
