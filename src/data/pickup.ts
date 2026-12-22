@@ -976,6 +976,74 @@ export const pickupReports: PickupReport[] = [
     tails: [487, null, null, null, 442, null, null, null, null, null, null],
     notes: ["平均G数 2,420", "勝率 17/86", "出典：みんレポ（https://min-repo.com/3543982/）"],
   },
+  {
+    shopId: "daiichi-musashinagase",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    notes: ["平均G数 1,909", "勝率 27/65", "出典：みんレポ（https://min-repo.com/3545225/）"],
+  },
+  {
+    shopId: "kitakoshigaya-uno",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    totalDiff: 9110,
+    avgDiff: 40,
+    machines: [
+      { name: "スロット ソードアート・オンラインⅡ", detail: "平均+4,618枚・勝率3/4" },
+      { name: "Lパチスロからくりサーカス2", detail: "平均+2,008枚・勝率2/4" },
+      { name: "Lパチスロ炎炎ノ消防隊2", detail: "平均+1,590枚・勝率2/4" },
+    ],
+    tails: [467, 138, null, null, null, null, 30, 144, 598, 12, 57],
+    notes: ["平均G数 1,751", "勝率 78/228", "出典：みんレポ（https://min-repo.com/3545263/）"],
+  },
+  {
+    shopId: "mizuhodai-uno",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "戦国コレクション6", detail: "平均+1,443枚・勝率1/3" },
+      { name: "Lパチスロ かぐや様は告らせたい", detail: "平均+1,237枚・勝率1/3" },
+      { name: "Lパチスロからくりサーカス2", detail: "平均+1,077枚・勝率3/3" },
+    ],
+    tails: [null, 128, 85, null, null, 91, 69, 28, null, 38, null],
+    notes: ["平均G数 1,343", "勝率 81/270", "出典：みんレポ（https://min-repo.com/3545278/）"],
+  },
+  {
+    shopId: "sap-soka",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ とある魔術の禁書目録2", detail: "平均+2,528枚・勝率2/4" },
+      { name: "Lパチスロ かぐや様は告らせたい", detail: "平均+2,330枚・勝率1/3" },
+      { name: "スマスロ 沖ドキ!DUO アンコール", detail: "平均+2,315枚・勝率3/6" },
+    ],
+    tails: [null, 239, 79, 1, null, null, null, null, 78, 133, 153],
+    notes: ["平均G数 3,095", "勝率 180/497", "出典：みんレポ（https://min-repo.com/3545329/）"],
+  },
+  {
+    shopId: "maruhan-washimiya",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ 東京リベンジャーズ", detail: "平均+5,700枚・勝率1/2" },
+      { name: "L ToLOVEるダークネス TRANCE ver.8.7", detail: "平均+3,200枚・勝率3/3" },
+      { name: "L聖闘士星矢 黄金十二宮", detail: "平均+1,500枚・勝率2/4" },
+    ],
+    tails: [null, 64, null, null, null, null, null, null, null, null, null],
+    notes: ["平均G数 2,517", "勝率 102/360", "出典：みんレポ（https://min-repo.com/3545335/）"],
+  },
+  {
+    shopId: "maruhan-fukaya",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "真打 吉宗", detail: "平均+4,333枚・勝率2/3" },
+      { name: "スマスロ バジリスク～甲賀忍法帖～Ⅳ", detail: "平均+775枚・勝率2/4" },
+      { name: "パチスロ 甲鉄城のカバネリ", detail: "平均+700枚・勝率2/2" },
+    ],
+    tails: [95, null, null, null, null, null, 668, null, 582, null, null],
+    notes: ["平均G数 1,553", "勝率 74/218", "出典：みんレポ（https://min-repo.com/3545342/）"],
+  },
 ];
 
 export function pickupOn(date: string) {
