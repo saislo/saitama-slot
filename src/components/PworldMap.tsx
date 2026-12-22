@@ -67,7 +67,7 @@ export function RateSummary({ data, top = 6, showAllToggle = true }: { data: Pwo
               {rows.map((m) => (
                 <li key={m.name}>
                   <span className="pw-machine-name">{m.name}</span>
-                  <span className="pw-machine-count">{m.count}台</span>
+                  <span className="pw-machine-count">{m.count != null ? `${m.count}台` : ""}</span>
                 </li>
               ))}
             </ol>

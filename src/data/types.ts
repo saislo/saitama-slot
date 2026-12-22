@@ -106,7 +106,7 @@ export type PworldRateGroup = {
   rate: string;
   /** このレートの設置台数合計（設置機種一覧の台数合計） */
   count: number;
-  machines: { name: string; count: number }[];
+  machines: { name: string; count?: number }[];
 };
 
 export type PworldShopMap = {
