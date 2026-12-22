@@ -2,10 +2,10 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icons } from "../components/Icons";
 import { eventsOn } from "../data/events";
-import { shopById } from "../data/shops";
+import { shopById, shops } from "../data/shops";
 import { SITE } from "../data/site";
 import { AREAS, CATS, type Cat } from "../data/types";
-import { mdw, parseDate, relDay, shiftDate, weekday } from "../lib/dates";
+import { mdw, norm, parseDate, relDay, shiftDate, weekday } from "../lib/dates";
 import { useMyhome } from "../lib/myhome";
 
 const PREF_KEY = "saitama_area";
@@ -15,20 +15,23 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
   const my = useMyhome();
   const [area, setArea] = useState(() => localStorage.getItem(PREF_KEY) || "");
   const [cat, setCat] = useState(() => sessionStorage.getItem(CAT_KEY) || "");
+  const [q, setQ] = useState("");
   const rows = eventsOn(date);
   const prev = shiftDate(date, -1);
   const next = shiftDate(date, 1);
 
   const filtered = useMemo(() => {
+    const nq = norm(q);
     return rows.filter((row) => {
       const shop = shopById[row.shopId];
       if (!shop) return false;
       if (area === "マイホ" && !my.has(row.shopId)) return false;
       if (area && area !== "マイホ" && shop.area !== area) return false;
       if (cat && !row.tags.some((t) => t.cat === cat)) return false;
+      if (nq && !norm(`${shop.name} ${shop.city} ${shop.area} ${row.tags.map((t) => t.text).join(" ")}`).includes(nq)) return false;
       return true;
     });
-  }, [rows, area, cat, my]);
+  }, [rows, area, cat, my, q]);
 
   const grouped = AREAS.map((name) => ({
     name,
@@ -45,9 +48,39 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
   };
 
   const { m, d } = parseDate(date);
+  const tomorrow = shiftDate(SITE.featuredDate, 1);
+  const todayDayCount = eventsOn(SITE.featuredDate).filter((row) => row.tags.some((t) => t.cat === "day" || t.cat === "anniv")).length;
+  const tomorrowDayCount = eventsOn(tomorrow).filter((row) => row.tags.some((t) => t.cat === "day" || t.cat === "anniv")).length;
 
   return (
     <div className="wrap">
+      {!past ? (
+        <section className="hero-strip">
+          <div className="hero-copy">
+            <p className="hero-kicker">埼玉ホール調査デスク</p>
+            <h1>今日の動きを、ひと目で。</h1>
+            <p>{SITE.lead}</p>
+          </div>
+          <dl className="hero-stats">
+            <div>
+              <dt>掲載店舗数</dt>
+              <dd>{shops.length}</dd>
+            </div>
+            <div>
+              <dt>今日の掲載</dt>
+              <dd>{eventsOn(SITE.featuredDate).length}</dd>
+            </div>
+            <div>
+              <dt>今日の特定日・周年</dt>
+              <dd>{todayDayCount}</dd>
+            </div>
+            <div>
+              <dt>明日の注目</dt>
+              <dd>{tomorrowDayCount}</dd>
+            </div>
+          </dl>
+        </section>
+      ) : null}
       <div className="mast compact">
         <div className="mast-num">
           {m}/{d}
@@ -61,7 +94,39 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
           </div>
         </div>
       </div>
-      <p className="list-lead">{SITE.lead}</p>
+      {!past ? (
+        <>
+          <div className="search home-search">
+            <label htmlFor="home-q">ホール名・エリアですぐ探す</label>
+            <input id="home-q" type="search" placeholder="例: マルハン、川越、2のつく日" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
+          </div>
+          <div className="bento">
+            <Link className="bento-card bento-main" to="/kakutei">
+              <small>確認済みレポート</small>
+              <b>確定報告</b>
+              <span>設定示唆とユーザー報告</span>
+            </Link>
+            <Link className="bento-card" to="/calendar">
+              <small>月間予定</small>
+              <b>注目カレンダー</b>
+            </Link>
+            <Link className="bento-card" to="/shop">
+              <small>ホール台帳</small>
+              <b>店舗情報</b>
+            </Link>
+            <Link className="bento-card" to="/maps">
+              <small>台番号</small>
+              <b>島図</b>
+            </Link>
+            <Link className="bento-card" to="/data">
+              <small>結果メモ</small>
+              <b>データ</b>
+            </Link>
+          </div>
+        </>
+      ) : (
+        <p className="list-lead">{SITE.lead}</p>
+      )}
       <div className="filters">
         <div className="chips chips-pref">
           {["", ...AREAS, "マイホ"].map((p) => (
@@ -102,11 +167,15 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
             {g.rows.map((row) => {
               const shop = shopById[row.shopId];
               return (
-                <li className="row row-link" key={row.shopId}>
+                <li className="row row-link hall-card" key={row.shopId}>
                   <span className="row-head">
                     <Link className="store" to={`/shop/${row.shopId}`}>
                       {shop.name}
                     </Link>
+                    <span className="hall-meta">
+                      <span>{shop.area}</span>
+                      <span>{shop.city}</span>
+                    </span>
                     {row.lottery ? (
                       <span className="tag t-lot">
                         {Icons.user}

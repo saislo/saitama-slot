@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { StarButton } from "../components/StarButton";
 import { FloorMapSvg } from "../components/FloorMapSvg";
 import { eventHistory } from "../data/events";
@@ -13,8 +13,9 @@ const PREF_KEY = "saitama_area";
 
 export function ShopListPage({ myhomeOnly = false }: { myhomeOnly?: boolean }) {
   const my = useMyhome();
+  const [params] = useSearchParams();
   const [area, setArea] = useState(() => (myhomeOnly ? "マイホ" : localStorage.getItem(PREF_KEY) || ""));
-  const [q, setQ] = useState("");
+  const [q, setQ] = useState(() => params.get("q") || "");
 
   const filtered = useMemo(() => {
     const nq = norm(q);
@@ -68,17 +69,22 @@ export function ShopListPage({ myhomeOnly = false }: { myhomeOnly?: boolean }) {
             {g.name}
             <small className="sec-n">{g.rows.length}店</small>
           </h2>
-          <ul className="entries shop-entries">
+          <ul className="hall-grid">
             {g.rows.map((s) => (
-              <li key={s.id}>
+              <li className="hall-tile" key={s.id}>
                 <Link to={`/shop/${s.id}`}>
+                  <span className="hall-kicker">
+                    {s.area} · {s.city}
+                  </span>
                   <b>{s.name}</b>
                   <span className="entry-meta">
-                    <span>{s.city}</span>
                     {s.slots20 ? <span>20スロ {s.slots20}台</span> : null}
+                    {s.anniversary ? <span className="tag t-anniv">{s.anniversary}</span> : null}
                     {mapByShop[s.id] ? <span className="tag t-event">島図あり</span> : null}
                   </span>
-                  <span className="entry-excerpt">{s.specialDays?.length ? `特定日: ${s.specialDays.join("・")}` : "特定日: 未登録"}</span>
+                  <span className="tags">
+                    {s.specialDays?.length ? s.specialDays.map((d) => <span className="tag t-day" key={d}>{d}</span>) : <span className="none-text">特定日: 未登録</span>}
+                  </span>
                 </Link>
                 <StarButton id={s.id} />
               </li>

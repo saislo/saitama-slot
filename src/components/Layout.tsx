@@ -1,8 +1,9 @@
-import { NavLink, Outlet, useLocation } from "react-router-dom";
+import { useState, type FormEvent } from "react";
+import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { SITE } from "../data/site";
 import { relDay } from "../lib/dates";
 import { Icons } from "./Icons";
-import { SaisloMark } from "./SaisloMark";
+import { SaisloMark, SaisloWordmark } from "./SaisloMark";
 
 const tabs = [
   { to: "/", label: "本日", icon: Icons.today, end: true },
@@ -17,16 +18,23 @@ const tabs = [
 
 export function Layout() {
   const loc = useLocation();
+  const nav = useNavigate();
   const todayLabel = relDay(SITE.featuredDate) === "明日" ? "明日" : "本日";
+  const [q, setQ] = useState("");
+
+  const onSearch = (ev: FormEvent) => {
+    ev.preventDefault();
+    const query = q.trim();
+    nav(query ? `/shop?q=${encodeURIComponent(query)}` : "/shop");
+  };
 
   return (
     <>
       <header className="top">
         <NavLink className="brand" to="/" end>
-          <SaisloMark className="brand-mark" />
-          <span className="brand-name">{SITE.name}</span>
+          <SaisloWordmark />
         </NavLink>
-        <nav className="tabs" aria-label="メニュー">
+        <nav className="desk-nav" aria-label="メインメニュー">
           {tabs.map((tab) => {
             const current =
               tab.to === "/"
@@ -34,12 +42,27 @@ export function Layout() {
                 : loc.pathname === tab.to || loc.pathname.startsWith(`${tab.to}/`);
             return (
               <NavLink key={tab.to} to={tab.to} end={tab.end} aria-current={current ? "page" : undefined}>
-                {tab.icon}
-                <span>{tab.to === "/" ? todayLabel : tab.label}</span>
+                {tab.to === "/" ? todayLabel : tab.label}
               </NavLink>
             );
           })}
         </nav>
+        <form className="top-search" onSubmit={onSearch} role="search">
+          <label className="sr" htmlFor="top-q">
+            ホール検索
+          </label>
+          <input
+            id="top-q"
+            type="search"
+            placeholder="ホール名・エリア"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            autoComplete="off"
+          />
+        </form>
+        <a className="top-line" href={SITE.openChatUrl} target="_blank" rel="noopener">
+          埼スロ
+        </a>
         <a className="x-link" href={SITE.xUrl} target="_blank" rel="noopener" aria-label={`X ${SITE.xHandle}`} title={SITE.xHandle}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M4 4h4.2l4.1 5.7L17.2 4H20l-6.3 7.3L20.4 20h-4.2l-4.5-6.2L6.6 20H4l6.7-7.8L4 4Z" />
@@ -67,6 +90,20 @@ export function Layout() {
           </a>
         </p>
       </footer>
+      <nav className="tabs" aria-label="メニュー">
+        {tabs.map((tab) => {
+          const current =
+            tab.to === "/"
+              ? loc.pathname === "/"
+              : loc.pathname === tab.to || loc.pathname.startsWith(`${tab.to}/`);
+          return (
+            <NavLink key={tab.to} to={tab.to} end={tab.end} aria-current={current ? "page" : undefined}>
+              {tab.icon}
+              <span>{tab.to === "/" ? todayLabel : tab.label}</span>
+            </NavLink>
+          );
+        })}
+      </nav>
     </>
   );
 }
