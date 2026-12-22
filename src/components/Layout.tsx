@@ -1,0 +1,65 @@
+import { NavLink, Outlet, useLocation } from "react-router-dom";
+import { SITE } from "../data/site";
+import { relDay } from "../lib/dates";
+import { Icons } from "./Icons";
+import { SaisloMark } from "./SaisloMark";
+
+const tabs = [
+  { to: "/", label: "本日", icon: Icons.today, end: true },
+  { to: "/list", label: "過去", icon: Icons.list },
+  { to: "/shop", label: "店舗", icon: Icons.shop },
+  { to: "/diary", label: "記事", icon: Icons.diary },
+  { to: "/data", label: "データ", icon: Icons.data },
+  { to: "/kakutei", label: "確定", icon: Icons.kakutei },
+  { to: "/calendar", label: "注目", icon: Icons.calendar },
+  { to: "/maps", label: "島図", icon: Icons.maps },
+];
+
+export function Layout() {
+  const loc = useLocation();
+  const todayLabel = relDay(SITE.featuredDate) === "明日" ? "明日" : "本日";
+
+  return (
+    <>
+      <header className="top">
+        <NavLink className="brand" to="/" end>
+          <SaisloMark className="brand-mark" />
+          <span className="brand-name">{SITE.name}</span>
+        </NavLink>
+        <nav className="tabs" aria-label="メニュー">
+          {tabs.map((tab) => {
+            const current =
+              tab.to === "/"
+                ? loc.pathname === "/"
+                : loc.pathname === tab.to || loc.pathname.startsWith(`${tab.to}/`);
+            return (
+              <NavLink key={tab.to} to={tab.to} end={tab.end} aria-current={current ? "page" : undefined}>
+                {tab.icon}
+                <span>{tab.to === "/" ? todayLabel : tab.label}</span>
+              </NavLink>
+            );
+          })}
+        </nav>
+        <a className="x-link" href={SITE.xUrl} target="_blank" rel="noopener" aria-label={`X ${SITE.xHandle}`} title={SITE.xHandle}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 4h4.2l4.1 5.7L17.2 4H20l-6.3 7.3L20.4 20h-4.2l-4.5-6.2L6.6 20H4l6.7-7.8L4 4Z" />
+          </svg>
+        </a>
+      </header>
+      <main>
+        <Outlet />
+      </main>
+      <footer className="foot">
+        <div className="foot-notice">
+          <p>掲載内容は各ホールの告知などの公開情報をもとに作成しており、変更になる場合があります。ホールの公式情報ではありません。</p>
+          <p>各ホールのHPやSNS等で最終確認することを推奨します。</p>
+        </div>
+        <p className="foot-links">
+          <a href={SITE.xUrl} target="_blank" rel="noopener">
+            X {SITE.xHandle}
+          </a>
+        </p>
+      </footer>
+    </>
+  );
+}
