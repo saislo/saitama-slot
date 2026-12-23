@@ -72,7 +72,7 @@ export type PickupReport = {
   notes?: string[];
 };
 
-export type DiaryAuthorId = "toraena" | "jony" | "mk";
+export type DiaryAuthorId = "toraena" | "jony" | "mk" | "dataneko";
 
 export type DiaryArticle = {
   slug: string;

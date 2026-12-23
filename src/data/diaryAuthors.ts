@@ -35,6 +35,13 @@ export const diaryAuthors: Record<DiaryAuthorId, DiaryAuthor> = {
     xUrl: "https://x.com/mai97817898",
     icon: "authors/mk.jpg",
   },
+  dataneko: {
+    id: "dataneko",
+    name: "データ猫",
+    handle: "@horisi_saitama",
+    xUrl: "https://x.com/horisi_saitama",
+    icon: "authors/dataneko.jpg",
+  },
 };
 
 export function diaryAuthorOf(id?: DiaryAuthorId): DiaryAuthor | undefined {
