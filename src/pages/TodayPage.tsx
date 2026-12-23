@@ -144,7 +144,7 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
         <div className="bento">
           <Link className="bento-card bento-main" to="/kakutei">
             <small>確認済みレポート</small>
-            <b>確定報告♡</b>
+            <b>確定報告❤︎</b>
             <span>設定示唆とユーザー報告</span>
           </Link>
         </div>
