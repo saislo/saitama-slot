@@ -1329,7 +1329,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ リコリス・リコイル", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/maruhan-fukaya-1.webp", thumb: "maps/maruhan-fukaya-1-thumb.webp", label: "フロアマップ（12/22）", kind: "upload", updated: "2026-12-21", width: 640, height: 452 },
+      { src: "maps/maruhan-fukaya-2.webp", thumb: "maps/maruhan-fukaya-2-thumb.webp", label: "スロットフロアマップ（12/22）", kind: "upload", updated: "2026-12-21", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "maruhan-kamisato",
@@ -1486,7 +1489,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ リコリス・リコイル", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/maruhan-kamisato-1.webp", thumb: "maps/maruhan-kamisato-1-thumb.webp", label: "フロアマップ（12/22）", kind: "upload", updated: "2026-12-21", width: 640, height: 926 },
+    ],
   },
   {
     shopId: "lg-ageo",
@@ -2829,7 +2834,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スロット Vivy ‐Fluorite Eye's Song‐", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/maruhan-kawaguchi-1.webp", thumb: "maps/maruhan-kawaguchi-1-thumb.webp", label: "フロアマップ全体（12/22）", kind: "upload", updated: "2026-12-21", width: 640, height: 471 },
+      { src: "maps/maruhan-kawaguchi-2.webp", thumb: "maps/maruhan-kawaguchi-2-thumb.webp", label: "スロットフロアマップ（12/22）", kind: "upload", updated: "2026-12-21", width: 640, height: 882 },
+    ],
   },
   {
     shopId: "garden-kitatoda",
@@ -6672,7 +6680,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ ハナビ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/maruhan-kawagoe-1.webp", thumb: "maps/maruhan-kawagoe-1-thumb.webp", label: "全体フロアマップ（12/21）", kind: "upload", updated: "2026-12-20", width: 640, height: 452 },
+      { src: "maps/maruhan-kawagoe-2.webp", thumb: "maps/maruhan-kawagoe-2-thumb.webp", label: "スロットフロアマップ（12/21）", kind: "upload", updated: "2026-12-20", width: 640, height: 359 },
+    ],
   },
   {
     shopId: "maruhan-kiyokawa",
@@ -6758,7 +6769,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L 東京喰種", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/maruhan-kiyokawa-1.webp", thumb: "maps/maruhan-kiyokawa-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-11-21", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "maruhan-iruma",
@@ -6962,7 +6975,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ ラグナドール", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/maruhan-tokorozawa-1.webp", thumb: "maps/maruhan-tokorozawa-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-21", width: 640, height: 906 },
+      { src: "maps/maruhan-tokorozawa-2.webp", thumb: "maps/maruhan-tokorozawa-2-thumb.webp", label: "スロットコーナー", kind: "upload", updated: "2026-12-21", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "palazzo-kawagoe",
