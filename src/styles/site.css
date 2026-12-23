@@ -132,7 +132,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .mast.compact { gap: 12px; margin: 0 0 12px; }
 .list-lead { margin: 0 0 12px; font-size: 13px; color: var(--sub); }
 
-.bento { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 0 0 16px; }
+.bento { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 8px 0 4px; }
 .bento-card {
   display: grid;
   gap: 2px;
@@ -237,6 +237,7 @@ a.store, a.post-store, a.map-name { text-decoration: none; color: var(--ink); }
 .note { color: var(--sub); font-size: 12.5px; margin: 12px 0; }
 
 .search { margin-bottom: 16px; }
+.home-search { margin-bottom: 12px; }
 .search label { display: block; font-weight: 800; font-size: 13px; margin-bottom: 6px; }
 .search input, .top-search input {
   width: 100%;

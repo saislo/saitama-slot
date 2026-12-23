@@ -58,19 +58,10 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
         </div>
       </div>
       {!past ? (
-        <>
-          <div className="search home-search">
-            <label htmlFor="home-q">ホール名・エリアですぐ探す</label>
-            <input id="home-q" type="search" placeholder="例: マルハン、川越、2のつく日" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
-          </div>
-          <div className="bento">
-            <Link className="bento-card bento-main" to="/kakutei">
-              <small>確認済みレポート</small>
-              <b>確定報告</b>
-              <span>設定示唆とユーザー報告</span>
-            </Link>
-          </div>
-        </>
+        <div className="search home-search">
+          <label htmlFor="home-q">ホール名・エリアですぐ探す</label>
+          <input id="home-q" type="search" placeholder="例: マルハン、川越、2のつく日" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
+        </div>
       ) : (
         <p className="list-lead">{SITE.lead}</p>
       )}
@@ -149,6 +140,15 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
         </p>
       ) : null}
       {filtered.length === 0 && !(area === "マイホ" && my.ids.length === 0) ? <p className="empty">この条件のお店はありません。</p> : null}
+      {!past ? (
+        <div className="bento">
+          <Link className="bento-card bento-main" to="/kakutei">
+            <small>確認済みレポート</small>
+            <b>確定報告</b>
+            <span>設定示唆とユーザー報告</span>
+          </Link>
+        </div>
+      ) : null}
     </div>
   );
 }
