@@ -18,7 +18,7 @@ function pagesAssetLoader(): Plugin {
       (function () {
         var root = location.pathname === "/saitama-slot" || location.pathname.indexOf("/saitama-slot/") === 0 ? "/saitama-slot/" : "/";
         var icon = document.querySelector('link[rel="icon"]');
-        if (icon) icon.setAttribute("href", root + "favicon.svg");
+        if (icon) icon.setAttribute("href", root + "icon-192.png");
         var link = document.createElement("link");
         link.rel = "stylesheet";
         link.crossOrigin = "";

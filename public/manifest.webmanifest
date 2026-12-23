@@ -1,0 +1,21 @@
+{
+  "name": "埼玉パチンコ・スロット徹底調査",
+  "short_name": "埼玉パチンコ・スロット徹底調査",
+  "start_url": "/saitama-slot/",
+  "scope": "/saitama-slot/",
+  "display": "standalone",
+  "background_color": "#8FD600",
+  "theme_color": "#8FD600",
+  "icons": [
+    {
+      "src": "/saitama-slot/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/saitama-slot/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
