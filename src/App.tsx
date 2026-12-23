@@ -1,6 +1,5 @@
 import { Navigate, Route, Routes, useParams } from "react-router-dom";
 import { Layout } from "./components/Layout";
-import { SITE } from "./data/site";
 import { CalendarPage } from "./pages/CalendarPage";
 import { DataPage } from "./pages/DataPage";
 import { DiaryDetailPage, DiaryListPage } from "./pages/DiaryPages";
@@ -12,7 +11,6 @@ import { ListDatePage, TodayPage } from "./pages/TodayPage";
 
 function ListDateRoute() {
   const { date = "" } = useParams();
-  if (date === SITE.featuredDate) return <TodayPage />;
   return <ListDatePage date={date} />;
 }
 

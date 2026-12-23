@@ -6,19 +6,23 @@ import { shopById } from "../data/shops";
 import { SITE } from "../data/site";
 import { AREAS, CATS, type Cat } from "../data/types";
 import { mdw, norm, parseDate, shiftDate, weekday } from "../lib/dates";
+import { useHomeDateJst } from "../lib/homeDate";
 import { useMyhome } from "../lib/myhome";
 
 const PREF_KEY = "saitama_area";
 const CAT_KEY = "saitama_cat";
 
-export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: string; past?: boolean }) {
+export function TodayPage({ date, past = false }: { date?: string; past?: boolean }) {
   const my = useMyhome();
+  const homeDate = useHomeDateJst();
+  const shownDate = date ?? homeDate;
+  const featuredDate = date === undefined ? homeDate : SITE.featuredDate;
   const [area, setArea] = useState(() => localStorage.getItem(PREF_KEY) || "");
   const [cat, setCat] = useState(() => sessionStorage.getItem(CAT_KEY) || "");
   const [q, setQ] = useState("");
-  const rows = eventsOn(date);
-  const prev = shiftDate(date, -1);
-  const next = shiftDate(date, 1);
+  const rows = eventsOn(shownDate);
+  const prev = shiftDate(shownDate, -1);
+  const next = shiftDate(shownDate, 1);
 
   const filtered = useMemo(() => {
     const nq = norm(q);
@@ -47,14 +51,14 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
     sessionStorage.setItem(CAT_KEY, value);
   };
 
-  const { m, d } = parseDate(date);
+  const { m, d } = parseDate(shownDate);
 
   return (
     <div className="wrap">
       <div className="mast compact">
         <div className="mast-num">
           {m}/{d}
-          <small>({weekday(date)})</small>
+          <small>({weekday(shownDate)})</small>
         </div>
       </div>
       {!past ? (
@@ -87,10 +91,10 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
         </div>
       </div>
       <div className="pager pager-top">
-        {eventsOn(prev).length ? <Link to={prev === SITE.featuredDate ? "/" : `/list/${prev}`}>← {mdw(prev)}</Link> : <span />}
+        {eventsOn(prev).length ? <Link to={prev === featuredDate ? "/" : `/list/${prev}`}>← {mdw(prev)}</Link> : <span />}
         <Link to="/list">一覧</Link>
-        {date !== SITE.featuredDate && eventsOn(next).length ? (
-          <Link to={next === SITE.featuredDate ? "/" : `/list/${next}`}>{mdw(next)} →</Link>
+        {shownDate !== featuredDate && eventsOn(next).length ? (
+          <Link to={next === featuredDate ? "/" : `/list/${next}`}>{mdw(next)} →</Link>
         ) : (
           <span />
         )}

@@ -16,6 +16,34 @@ export function msUntilNextJstMidnight(now = new Date()) {
   return Math.max(0, nextMidnightUtc - now.getTime());
 }
 
+const HOME_SWITCH_HOUR_JST = 21;
+
+function jstHour(now: Date) {
+  return new Date(now.getTime() + JST_OFFSET_MS).getUTCHours();
+}
+
+/** Top page date: JST 00:00–20:59 shows today, 21:00–23:59 shows tomorrow. */
+export function homeDateJst(now = new Date()) {
+  const today = todayJst(now);
+  return jstHour(now) >= HOME_SWITCH_HOUR_JST ? shiftDate(today, 1) : today;
+}
+
+export function msUntilNextHomeDateSwitch(now = new Date()) {
+  const jst = new Date(now.getTime() + JST_OFFSET_MS);
+  const y = jst.getUTCFullYear();
+  const m = jst.getUTCMonth();
+  const d = jst.getUTCDate();
+  const nextSwitchUtc =
+    (jstHour(now) < HOME_SWITCH_HOUR_JST
+      ? Date.UTC(y, m, d, HOME_SWITCH_HOUR_JST)
+      : Date.UTC(y, m, d + 1, HOME_SWITCH_HOUR_JST)) - JST_OFFSET_MS;
+  return Math.max(0, nextSwitchUtc - now.getTime());
+}
+
+export function msUntilNextHomeBoundary(now = new Date()) {
+  return Math.min(msUntilNextJstMidnight(now), msUntilNextHomeDateSwitch(now));
+}
+
 export function parseDate(iso: string) {
   const [y, m, d] = iso.split("-").map(Number);
   return { y, m, d, date: new Date(y, m - 1, d) };

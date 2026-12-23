@@ -1,7 +1,8 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { SITE } from "../data/site";
-import { msUntilNextJstMidnight, relDay } from "../lib/dates";
+import { relDay } from "../lib/dates";
+import { useHomeDateJst } from "../lib/homeDate";
 import { Icons } from "./Icons";
 import { SaisloMark, SaisloWordmark } from "./SaisloMark";
 
@@ -19,21 +20,9 @@ const tabs = [
 export function Layout() {
   const loc = useLocation();
   const nav = useNavigate();
-  const [, setJstDay] = useState(() => SITE.featuredDate);
-  const todayLabel = relDay(SITE.featuredDate) === "明日" ? "明日" : "本日";
+  const homeDate = useHomeDateJst();
+  const todayLabel = relDay(homeDate) === "明日" ? "明日" : "本日";
   const [q, setQ] = useState("");
-
-  useEffect(() => {
-    let timer = 0;
-    const schedule = () => {
-      timer = window.setTimeout(() => {
-        setJstDay(SITE.featuredDate);
-        schedule();
-      }, msUntilNextJstMidnight() + 50);
-    };
-    schedule();
-    return () => window.clearTimeout(timer);
-  }, []);
 
   const onSearch = (ev: FormEvent) => {
     ev.preventDefault();

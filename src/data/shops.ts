@@ -145,7 +145,7 @@ export const shops: Shop[] = [
   { id: "ichibankan-higashiomiya", name: "一番舘東大宮", area: "県央", city: "さいたま市", address: "埼玉県さいたま市見沼区東大宮5-32-1", hours: "10:00〜23:00", machines: "パチンコ228台 / スロット304台", entry: "抽選（会員カード不要 / 09:30抽選開始・10:00入場開始・12:30抽選開始※13:00開店・13:00入場開始※13:00開店）", specialDays: ["1のつく日"], anniversary: "11月27日（2008年グランドオープン）", rates: "4円パチンコ：等価\n1円パチンコ：等価\n21.73円スロット：等価\n2円スロット：等価" },
   { id: "ichibankan-hasunuma", name: "一番舘蓮沼", area: "県央", city: "さいたま市", address: "埼玉県さいたま市見沼区蓮沼500-1", hours: "10:00〜23:00", machines: "パチンコ371台 / スロット329台", entry: "抽選（会員カード不要 / 09:30開始）", specialDays: ["1のつく日"], anniversary: "11月19日（2003年グランドオープン）", rates: "4.16円パチンコ：25玉\n1.04円パチンコ：100玉\n20.83円スロット：5.0枚\n5.2円スロット：20枚" },
   { id: "kitaageo-uno", name: "北上尾UNO", area: "県央", city: "上尾市", address: "埼玉県上尾市緑丘3-3-11-2 PAPA PRINCESS 1,2F", hours: "10:00〜22:50", machines: "パチンコ317台 / スロット238台", entry: "抽選（会員カード不要 / 09:45抽選・09:55再整列・10:00入場・※抽選&再整列場所はP.A.P.A.プリンセス2階のUNOカフェ内）", specialDays: ["1のつく日"], anniversary: "11月29日（2000年グランドオープン）", rates: "4.34円パチンコ：25玉\n1.08円パチンコ：100玉\n21.73円スロット：5.0枚\n5.43円スロット：20枚" },
-  { id: "garden-higashiomiya", name: "ガーデン東大宮", area: "県央", city: "さいたま市", address: "埼玉県さいたま市見沼区大字丸ヶ崎2925番地1", hours: "10:00〜22:45", machines: "パチンコ594台 / スロット806台", entry: "モバイル抽選（会員カード不要 / 入場くんオンラインによるモバイル抽選・09:30受付締切・09:45番号発表・09:50再整列・10:00入場）", specialDays: ["2のつく日", "3のつく日", "8のつく日", "9のつく日"], anniversary: "3周年（12月15日）", rates: "4円パチンコ：27.2玉\n1円パチンコ：109玉" },
+  { id: "garden-higashiomiya", name: "グランドガーデン東大宮1428", area: "県央", city: "さいたま市", address: "埼玉県さいたま市見沼区大字丸ヶ崎2925番地1", hours: "10:00〜22:45", machines: "パチンコ594台 / スロット806台", entry: "モバイル抽選（会員カード不要 / 入場くんオンラインによるモバイル抽選・09:30受付締切・09:45番号発表・09:50再整列・10:00入場）", specialDays: ["2のつく日", "3のつく日", "8のつく日", "9のつく日"], anniversary: "3周年（12月15日）", rates: "4円パチンコ：27.2玉\n1円パチンコ：109玉" },
   { id: "navi-ageo", name: "ナビ上尾", area: "県央", city: "上尾市", address: "埼玉県上尾市地頭方412-3", hours: "10:00〜22:40", machines: "パチンコ396台 / スロット312台（21.73円）", entry: "抽選（会員カード不要 / 09:40開始）", specialDays: ["2のつく日", "8のつく日"], anniversary: "4月28日（2022年グランドオープン）", rates: "4円パチンコ：等価\n1円パチンコ：等価\n21.73円スロット：等価" },
   { id: "garden-okegawa", name: "ガーデン桶川", area: "県央", city: "桶川市", address: "埼玉県桶川市西2-9-36", hours: "10:00〜22:45", machines: "パチンコ308台 / スロット392台", entry: "モバイル抽選（会員カード不要 / 09:30参加受付・09:45番号発表・整列・10:00入場開始）", specialDays: ["2のつく日", "8のつく日"], anniversary: "12月27日（2000年グランドオープン）", rates: "4.16円パチンコ：27.2玉\n1.04円パチンコ：100玉\n21.73円スロット：5.0枚\n5.43円スロット：20枚\n2.17円スロット：50枚" },
   { id: "sds-kounosu", name: "スーパーDステーション鴻巣", area: "県央", city: "鴻巣市", address: "埼玉県鴻巣市鎌塚1023-1", hours: "10:00〜22:45", machines: "パチンコ601台 / スロット456台", entry: "モバイル抽選（会員カード不要 / 09:00〜09:30入場抽選受付・09:45抽選結果公開）", specialDays: ["3のつく日", "9のつく日"], anniversary: "12月28日（2017年グランドオープン）", rates: "4円パチンコ：等価\n1円パチンコ：等価\n21.73円スロット：等価\n5.49円スロット：等価" },
@@ -254,6 +254,14 @@ export const shops: Shop[] = [
   { id: "aquage-kawagoe", name: "アクアージュ", area: "県西", city: "川越市", address: "埼玉県川越市天沼新田315-2", hours: "10:00〜22:45", machines: "パチンコ240台 / スロット106台", entry: "並び順（会員カード不要）", specialDays: ["毎月21日"], anniversary: "5月13日（1997年グランドオープン）", rates: "1円パチンコ：非等価\n0.2円パチンコ：非等価\n10円スロット：非等価" },
   { id: "megagarden-tokorozawa-pachinko", name: "メガガーデン所沢パチンコ館", area: "県西", city: "所沢市", address: "埼玉県所沢市日吉町10-21 リクリエ所沢B館", hours: "10:00〜22:45", machines: "パチンコ462台 / スロット39台（21.73円）", entry: "並び順（会員カード不要）", specialDays: ["毎月28日"], anniversary: "3月6日（2008年グランドオープン）", rates: "4円パチンコ：等価\n1円パチンコ：等価\n21.73円スロット：等価" },
   { id: "kotobuki-niiza", name: "コトブキプラス新座", area: "県西", city: "新座市", address: "埼玉県新座市大和田2丁目5−31", hours: "10:00〜22:45", machines: "パチンコ366台 / スロット277台", entry: "モバイル抽選（会員カード不要 / 777コンパスによるモバイル抽選・09:40入場抽選・09:50認証期限・09:55整列・10:00入場開始・集合場所:2階喫煙スペース前）", specialDays: ["毎週土曜日", "毎週日曜日"], anniversary: "12月18日（2000年グランドオープン）", rates: "4.38円パチンコ：29.2玉\n1.16円パチンコ：109.6玉\n21.73円スロット：5.9枚\n5円スロット：25.65枚" },
+
+  { id: "jalan-higashikawaguchi", name: "ジャラン東川口", area: "県南", city: "川口市", address: "埼玉県川口市東川口2-2-12" },
+  { id: "daiei-kasukabe", name: "ダイエー春日部", area: "県東", city: "春日部市", address: "埼玉県春日部市中央1-51-11" },
+  { id: "newasahi-higashimatsuyama", name: "ニューアサヒ東松山", area: "県西", city: "滑川町", address: "埼玉県比企郡滑川町羽尾3001-2" },
+  { id: "kasukabe-yumeland", name: "かすかべ夢らんど", area: "県東", city: "杉戸町", address: "埼玉県北葛飾郡杉戸町大字堤根3855番地1" },
+  { id: "arena-fujimino", name: "アリーナふじみ野", area: "県西", city: "富士見市", address: "埼玉県富士見市ふじみ野西1丁目22-6" },
+  { id: "kotobuki-nakao", name: "コトブキプラス中尾", area: "県央", city: "さいたま市", address: "埼玉県さいたま市緑区中尾370-1" },
+  { id: "uhauha-kaikan", name: "ウハ・ウハ会館", area: "県東", city: "白岡市", address: "埼玉県白岡市篠津716-1" },
 ];
 
 export const shopById = Object.fromEntries(shops.map((s) => [s.id, s]));

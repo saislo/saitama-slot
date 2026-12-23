@@ -4,7 +4,7 @@ import { eventsByDate, listedDates } from "../data/events";
 import { shopById } from "../data/shops";
 import { daysInMonth, mdw, norm, startWeekday } from "../lib/dates";
 
-const MONTHS = ["2026-12", "2026-11", "2026-10"];
+const MONTHS = ["2027-01", "2026-12", "2026-11", "2026-10"];
 
 export function ListPage() {
   const [q, setQ] = useState("");
