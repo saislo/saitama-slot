@@ -1300,6 +1300,48 @@ export const pickupReports: PickupReport[] = [
     tails: [null, null, 398, null, null, null, 421, 30, 243, null, 513],
     notes: ["平均G数 4,546", "勝率 187/517", "出典：みんレポ（https://min-repo.com/3545627/）"],
   },
+  {
+    shopId: "kamifukuoka-uno",
+    date: "2026-12-22",
+    topic: "スロレポ差枚データ",
+    totalDiff: -8485,
+    avgDiff: -47,
+    machines: [
+      { name: "ワールドダイスター", detail: "平均+2,355枚・勝率1/1" },
+      { name: "タコスロ", detail: "平均+1,524枚・勝率1/1" },
+      { name: "モンスターハンターライズ", detail: "平均+1,387枚・勝率1/1" },
+    ],
+    tails: [499, 111, 366, 383, -77, -211, -567, -373, -381, -139, -114],
+    notes: ["平均G数 2,279", "勝率 66/179", "出典：スロレポ（https://www.slorepo.com/hall/1109/20261222/）"],
+  },
+  {
+    shopId: "kitaageo-uno",
+    date: "2026-12-22",
+    topic: "スロレポ差枚データ",
+    totalDiff: -1970,
+    avgDiff: -12,
+    machines: [
+      { name: "プリズムナナ", detail: "平均+3,667枚・勝率1/1" },
+      { name: "L戦国乙女4", detail: "平均+1,879枚・勝率1/1" },
+      { name: "ローティス", detail: "平均+1,477枚・勝率1/2" },
+    ],
+    tails: [-168, 544, 330, -363, 22, -247, -18, -281, 131, -56, -40],
+    notes: ["平均G数 903", "勝率 48/164", "出典：スロレポ（https://www.slorepo.com/hall/1119/20261222/）"],
+  },
+  {
+    shopId: "daiichi-yashio",
+    date: "2026-12-22",
+    topic: "スロレポ差枚データ",
+    totalDiff: -7189,
+    avgDiff: -29,
+    machines: [
+      { name: "ケロット5BT", detail: "平均+1,748枚・勝率1/1" },
+      { name: "スマスロ新鬼武者3", detail: "平均+1,295枚・勝率1/4" },
+      { name: "L東京喰種", detail: "平均+1,123枚・勝率6/10" },
+    ],
+    tails: [-158, 172, -224, 61, -214, 263, -271, -269, -159, 501, -110],
+    notes: ["平均G数 1,228", "勝率 64/240", "出典：スロレポ（https://www.slorepo.com/hall/1200/20261222/）"],
+  },
 ];
 
 export function pickupOn(date: string) {
