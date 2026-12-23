@@ -784,7 +784,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Lラブ嬢3~Wご指名はいかがですか?~", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/sds-kumagaya-1.webp", thumb: "maps/sds-kumagaya-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-12-23", width: 640, height: 453 },
+    ],
   },
   {
     shopId: "ds-hanyu",
@@ -3113,7 +3115,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "吉宗", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-kitaasaka-1.webp", thumb: "maps/garden-kitaasaka-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-23", width: 1054, height: 1492 },
+    ],
   },
   {
     shopId: "garden-kawaguchi-angyo",
@@ -3273,7 +3277,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "押忍!番長ZERO", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-kawaguchi-angyo-1.webp", thumb: "maps/garden-kawaguchi-angyo-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-23", width: 640, height: 452 },
+      { src: "maps/garden-kawaguchi-angyo-2.webp", thumb: "maps/garden-kawaguchi-angyo-2-thumb.webp", label: "スロットフロアマップ", kind: "upload", updated: "2026-12-23", width: 640, height: 457 },
+    ],
   },
   {
     shopId: "garden-nishiurawa",
@@ -3417,7 +3424,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ジャグラーガールズSS", count: 5 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-nishiurawa-1.webp", thumb: "maps/garden-nishiurawa-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-23", width: 640, height: 361 },
+    ],
   },
   {
     shopId: "pia-kawaguchi",
@@ -4901,7 +4910,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ リコリス・リコイル", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-kasukabe-1.webp", thumb: "maps/garden-kasukabe-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-23", width: 640, height: 454 },
+    ],
   },
   {
     shopId: "grandgarden-yashio",
@@ -15933,7 +15944,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-higashiomiya-1.webp", thumb: "maps/garden-higashiomiya-1-thumb.webp", label: "フロアマップ 1F", kind: "upload", updated: "2026-12-23", width: 4961, height: 3508 },
+      { src: "maps/garden-higashiomiya-2.webp", thumb: "maps/garden-higashiomiya-2-thumb.webp", label: "フロアマップ 2F", kind: "upload", updated: "2026-12-23", width: 4960, height: 3508 },
+    ],
   },
   {
     shopId: "navi-ageo",
@@ -16207,7 +16221,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロモンキーターンV", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-okegawa-1.webp", thumb: "maps/garden-okegawa-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-23", width: 640, height: 905 },
+    ],
   },
   {
     shopId: "sds-kounosu",
@@ -17951,7 +17967,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L魔法少女にあこがれて", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/garden-kawaguchi-kitaharadai-1.webp", thumb: "maps/garden-kawaguchi-kitaharadai-1-thumb.webp", label: "フロアマップ 1F", kind: "upload", updated: "2026-12-23", width: 1961, height: 1386 },
+      { src: "maps/garden-kawaguchi-kitaharadai-2.webp", thumb: "maps/garden-kawaguchi-kitaharadai-2-thumb.webp", label: "フロアマップ 2F", kind: "upload", updated: "2026-12-23", width: 1961, height: 1386 },
+    ],
   },
   {
     shopId: "angel-warabi",
@@ -23816,7 +23835,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L ゴジラ対エヴァンゲリオン", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/gardenplus-tokorozawa-1.webp", thumb: "maps/gardenplus-tokorozawa-1-thumb.webp", label: "フロアマップ 1F", kind: "upload", updated: "2026-12-23", width: 800, height: 565 },
+      { src: "maps/gardenplus-tokorozawa-2.webp", thumb: "maps/gardenplus-tokorozawa-2-thumb.webp", label: "フロアマップ BF", kind: "upload", updated: "2026-12-23", width: 1000, height: 706 },
+    ],
   },
   {
     shopId: "yasuda-tokorozawa",
@@ -26246,7 +26268,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ミスタージャグラー", count: 2 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/megagarden-tokorozawa-pachinko-1.webp", thumb: "maps/megagarden-tokorozawa-pachinko-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-23", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "kotobuki-niiza",
