@@ -1342,6 +1342,20 @@ export const pickupReports: PickupReport[] = [
     tails: [-158, 172, -224, 61, -214, 263, -271, -269, -159, 501, -110],
     notes: ["平均G数 1,228", "勝率 64/240", "出典：スロレポ（https://www.slorepo.com/hall/1200/20261222/）"],
   },
+  {
+    shopId: "lacarta-urawa",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    totalDiff: 11220,
+    avgDiff: 38,
+    machines: [
+      { name: "戦国コレクション6", detail: "平均+1,905枚・勝率1/2" },
+      { name: "スマスロ快盗天使ツインエンジェル2", detail: "平均+1,585枚・勝率2/2" },
+      { name: "スマスロ獣王", detail: "平均+1,488枚・勝率3/8" },
+    ],
+    tails: [null, null, null, null, null, 603, null, 456, 918, 189, 85],
+    notes: ["平均G数 2,775", "勝率 109/296", "出典：みんレポ（https://min-repo.com/3545736/）"],
+  },
 ];
 
 export function pickupOn(date: string) {
