@@ -51,24 +51,13 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
 
   return (
     <div className="wrap">
-      <div className="mast compact">
+      <div className={`mast compact${!past ? " mast-with-shortcuts" : ""}`}>
         <div className="mast-num">
           {m}/{d}
           <small>({weekday(date)})</small>
         </div>
-      </div>
-      {!past ? (
-        <>
-          <div className="search home-search">
-            <label htmlFor="home-q">ホール名・エリアですぐ探す</label>
-            <input id="home-q" type="search" placeholder="例: マルハン、川越、2のつく日" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
-          </div>
-          <div className="bento">
-            <Link className="bento-card bento-main" to="/kakutei">
-              <small>確認済みレポート</small>
-              <b>確定報告</b>
-              <span>設定示唆とユーザー報告</span>
-            </Link>
+        {!past ? (
+          <div className="mast-shortcuts">
             <Link className="bento-card" to="/calendar">
               <small>月間予定</small>
               <b>注目カレンダー</b>
@@ -84,6 +73,21 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
             <Link className="bento-card" to="/data">
               <small>結果メモ</small>
               <b>データ</b>
+            </Link>
+          </div>
+        ) : null}
+      </div>
+      {!past ? (
+        <>
+          <div className="search home-search">
+            <label htmlFor="home-q">ホール名・エリアですぐ探す</label>
+            <input id="home-q" type="search" placeholder="例: マルハン、川越、2のつく日" autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
+          </div>
+          <div className="bento">
+            <Link className="bento-card bento-main" to="/kakutei">
+              <small>確認済みレポート</small>
+              <b>確定報告</b>
+              <span>設定示唆とユーザー報告</span>
             </Link>
           </div>
         </>
