@@ -10612,7 +10612,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "SLOT劇場版 魔法少女まどか☆マギカ[前編]始まりの物語/[後編]永遠の物語", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/ota-kawajima-1.webp", thumb: "maps/ota-kawajima-1-thumb.webp", label: "フロアマップ（1F・2F）", kind: "upload", updated: "2026-12-19", width: 2400, height: 1694 },
+    ],
   },
   {
     shopId: "ota-okegawa",
@@ -10708,7 +10710,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "新ハナビ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/ota-okegawa-1.webp", thumb: "maps/ota-okegawa-1-thumb.webp", label: "フロアインフォメーション（1F・2F）", kind: "upload", updated: "2026-12-07", width: 1200, height: 1694 },
+    ],
   },
   {
     shopId: "peark-shinden",
@@ -11134,8 +11138,8 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/grandota-niiza-1.webp", thumb: "maps/grandota-niiza-1-thumb.webp", label: "1F、パチンコフロア", kind: "smart", updated: "2026-12-19", width: 1400, height: 990 },
-      { src: "maps/grandota-niiza-2.webp", thumb: "maps/grandota-niiza-2-thumb.webp", label: "2F、スロットフロア", kind: "smart", updated: "2026-12-19", width: 1400, height: 990 },
+      { src: "maps/grandota-niiza-1.webp", thumb: "maps/grandota-niiza-1-thumb.webp", label: "1F、パチンコフロア", kind: "smart", updated: "2026-12-19", width: 2400, height: 1697 },
+      { src: "maps/grandota-niiza-2.webp", thumb: "maps/grandota-niiza-2-thumb.webp", label: "2F、スロットフロア", kind: "smart", updated: "2026-12-19", width: 2400, height: 1697 },
     ],
   },
   {
@@ -11239,8 +11243,8 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/ota-shiki-1.webp", thumb: "maps/ota-shiki-1-thumb.webp", label: "１F パチンココーナー", kind: "smart", updated: "2026-12-19", width: 1400, height: 1980 },
-      { src: "maps/ota-shiki-2.webp", thumb: "maps/ota-shiki-2-thumb.webp", label: "２F スロットコーナー", kind: "smart", updated: "2026-12-19", width: 1400, height: 1980 },
+      { src: "maps/ota-shiki-1.webp", thumb: "maps/ota-shiki-1-thumb.webp", label: "１F パチンココーナー", kind: "smart", updated: "2026-12-19", width: 1697, height: 2400 },
+      { src: "maps/ota-shiki-2.webp", thumb: "maps/ota-shiki-2-thumb.webp", label: "２F スロットコーナー", kind: "smart", updated: "2026-12-19", width: 1697, height: 2400 },
     ],
   },
   {
@@ -11383,7 +11387,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "パチスロアラジンAクラシック", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/grandota-kumagaya-1.webp", thumb: "maps/grandota-kumagaya-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-21", width: 1500, height: 1063 },
+    ],
   },
   {
     shopId: "wing-warabi600",
@@ -11612,7 +11618,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "麻雀格闘倶楽部参", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/ota-sayama-1.webp", thumb: "maps/ota-sayama-1-thumb.webp", label: "フロアマップ（オータ狭山スロット館）", kind: "upload", updated: "2026-12-18", width: 2400, height: 1698 },
+    ],
   },
   {
     shopId: "newdaiei3",
@@ -25983,7 +25991,9 @@ export const pworldMaps: PworldShopMap[] = [
     pworldUrl: "https://www.p-world.co.jp/saitama/ota-sayama-p.htm",
     lineUrl: "https://line.me/R/ti/p/21nVhlOfmF",
     rates: [],
-    images: [],
+    images: [
+      { src: "maps/ota-sayama-pachinko-1.webp", thumb: "maps/ota-sayama-pachinko-1-thumb.webp", label: "フロアマップ（4円・1円パチンコ）", kind: "upload", updated: "2026-12-16", width: 1400, height: 990 },
+    ],
   },
   {
     shopId: "kamifukuoka-asahi",
