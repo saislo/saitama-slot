@@ -5,7 +5,7 @@ import { eventsOn } from "../data/events";
 import { shopById } from "../data/shops";
 import { SITE } from "../data/site";
 import { AREAS, CATS, type Cat } from "../data/types";
-import { mdw, norm, parseDate, relDay, shiftDate, weekday } from "../lib/dates";
+import { mdw, norm, parseDate, shiftDate, weekday } from "../lib/dates";
 import { useMyhome } from "../lib/myhome";
 
 const PREF_KEY = "saitama_area";
@@ -55,13 +55,6 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
         <div className="mast-num">
           {m}/{d}
           <small>({weekday(date)})</small>
-        </div>
-        <div className="mast-text">
-          <h1>{past ? "過去の店舗リスト" : "店舗リスト"}</h1>
-          <div className="mast-sub">
-            <span>{relDay(date)}</span>
-            <span className="count">{filtered.length}店</span>
-          </div>
         </div>
       </div>
       {!past ? (
