@@ -7932,7 +7932,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロスーパーブラックジャック", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiichi-kasumigaseki-1.webp", thumb: "maps/daiichi-kasumigaseki-1-thumb.webp", label: "パチンココーナー フロアマップ", kind: "upload", updated: "2026-12-19", width: 640, height: 452 },
+      { src: "maps/daiichi-kasumigaseki-2.webp", thumb: "maps/daiichi-kasumigaseki-2-thumb.webp", label: "スロットコーナー フロアマップ", kind: "upload", updated: "2026-12-19", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "daiichi-sakado",
@@ -8052,7 +8055,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "いざ!番長", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiichi-sakado-1.webp", thumb: "maps/daiichi-sakado-1-thumb.webp", label: "パチンココーナー フロアマップ", kind: "upload", updated: "2026-12-20", width: 2400, height: 1696 },
+      { src: "maps/daiichi-sakado-2.webp", thumb: "maps/daiichi-sakado-2-thumb.webp", label: "スロットコーナー フロアマップ", kind: "upload", updated: "2026-12-20", width: 2400, height: 1695 },
+    ],
   },
   {
     shopId: "daiichi-kasahata",
@@ -8155,7 +8161,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Lラブ嬢3~Wご指名はいかがですか?~", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiichi-kasahata-1.webp", thumb: "maps/daiichi-kasahata-1-thumb.webp", label: "パチンコ・スロットコーナー フロアマップ", kind: "upload", updated: "2026-12-20", width: 595, height: 842 },
+    ],
   },
   {
     shopId: "bellcity-fukaya",
@@ -9197,7 +9205,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "パチスロ 革命機ヴァルヴレイヴ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiichi-nishiurawa-1.webp", thumb: "maps/daiichi-nishiurawa-1-thumb.webp", label: "パチンココーナー フロアマップ", kind: "upload", updated: "2026-12-19", width: 640, height: 452 },
+      { src: "maps/daiichi-nishiurawa-2.webp", thumb: "maps/daiichi-nishiurawa-2-thumb.webp", label: "スロットコーナー フロアマップ", kind: "upload", updated: "2026-12-19", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "jalan-kawaguchi-mine",
@@ -9435,7 +9446,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Lパチスロ 炎炎ノ消防隊", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiichi-mizuhodai-1.webp", thumb: "maps/daiichi-mizuhodai-1-thumb.webp", label: "パチンコフロアインフォメーション", kind: "upload", updated: "2026-11-30", width: 640, height: 452 },
+      { src: "maps/daiichi-mizuhodai-2.webp", thumb: "maps/daiichi-mizuhodai-2-thumb.webp", label: "スロットコーナー フロアマップ", kind: "upload", updated: "2026-11-30", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "asuka-sugito",
@@ -13421,7 +13435,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiichi-sakado-nissai-1.webp", thumb: "maps/daiichi-sakado-nissai-1-thumb.webp", label: "スロットコーナー フロアマップ", kind: "upload", updated: "2026-12-21", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "jamfriend-asaka",
