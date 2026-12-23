@@ -25,7 +25,7 @@ export function DiaryListPage() {
     <div className="wrap">
       <div className="mast mast-plain">
         <div className="mast-text">
-          <h1>埼玉稼働記録 etc...</h1>
+          <h1>主な記事一覧</h1>
         </div>
       </div>
       <ul className="entries">
