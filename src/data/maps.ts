@@ -445,7 +445,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "バーサスリヴァイズ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/niraku-hanyu-1.webp", thumb: "maps/niraku-hanyu-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-12-23", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "niraku-kazo-aitai",
@@ -567,7 +569,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L戦国乙女4 戦乱に閃く炯眼の軍師", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/niraku-kazo-aitai-1.webp", thumb: "maps/niraku-kazo-aitai-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-12-23", width: 650, height: 462 },
+    ],
   },
   {
     shopId: "ds-hanazono",
@@ -23318,7 +23322,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ北斗の拳", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/niraku-iruma-shinko-1.webp", thumb: "maps/niraku-iruma-shinko-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-12-23", width: 650, height: 920 },
+    ],
   },
   {
     shopId: "ds-sakado",
