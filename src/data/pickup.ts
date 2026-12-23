@@ -1900,6 +1900,8 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,169",
       "勝率 139/400",
       "出典：みんレポ（https://min-repo.com/3546460/）",
+      "並び121人 / イベシル結果：全系（かのかり・牙狼）、1/2（SAOⅡ）、5台並び（ゴジエヴァ2〜スト6）、3台並び（ネオアイム・マイ5）",
+      "出典：鬼アツ！イベシル（https://x.com/eveshiru/status/2135762838576923099）",
     ],
   },
   {
@@ -2383,6 +2385,8 @@ export const pickupReports: PickupReport[] = [
       "平均G数 2,403",
       "勝率 71/199",
       "出典：みんレポ（https://min-repo.com/3546979/）",
+      "並び17人 / イベシル結果：全系（禁書目録2・化物語）、1/2（ファンキー）、1/3（乙女5）、4台並び（禁書目録2〜化物語）",
+      "出典：鬼アツ！イベシル（https://x.com/eveshiru/status/2135746145116946898）",
     ],
   },
   {
@@ -2465,6 +2469,13 @@ export const pickupReports: PickupReport[] = [
       "勝率 49/196",
       "出典：みんレポ（https://min-repo.com/3547058/）",
     ],
+  },
+  {
+    shopId: "ageo-uno",
+    date: "2026-12-23",
+    topic: "3のつく日・新台入替初日",
+    machines: [{ name: "モグモグ風林火山", detail: "全🌈（スロinfo埼玉速報）" }],
+    notes: ["抽選55人", "⑤⑥の3台並び5箇所以上（アイコン示唆）", "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2135743794272436660）"],
   },
 ];
 

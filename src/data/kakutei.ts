@@ -57,6 +57,13 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "東京喰種", emoji: "🏆", count: 1 },
           ],
         },
+        {
+          shopId: "ageo-uno",
+          topic: "3のつく日・新台入替初日（抽選55人）",
+          marks: [
+            { machine: "モグモグ風林火山", emoji: "🌈", note: "全" },
+          ],
+        },
       ],
     },
     {
