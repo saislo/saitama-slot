@@ -1210,6 +1210,20 @@ export const pickupReports: PickupReport[] = [
     tails: [253, -448, -31, -779, -68, -375, 55, -462, 27, 144, -486],
     notes: ["平均G数 2,262", "勝率 81/289", "出典：スロレポ（https://www.slorepo.com/hall/1364/）"],
   },
+  {
+    shopId: "yasuda-misato",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    totalDiff: 72950,
+    avgDiff: 301,
+    machines: [
+      { name: "Lパチスロ革命機ヴァルヴレイヴ2", detail: "平均+4,694枚・勝率3/5" },
+      { name: "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝", detail: "平均+3,294枚・勝率4/5" },
+      { name: "L聖闘士星矢 黄金十二宮", detail: "平均+2,570枚・勝率2/4" },
+    ],
+    tails: [1075, 550, 102, 138, null, 841, 820, null, null, 35, 531],
+    notes: ["平均G数 3,481", "勝率 95/242", "出典：みんレポ（https://min-repo.com/3545702/）"],
+  },
 ];
 
 export function pickupOn(date: string) {
