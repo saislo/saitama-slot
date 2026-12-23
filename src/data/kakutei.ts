@@ -10,6 +10,16 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
       rows: [
         { shopId: "palazzo-kawagoe", topic: "ハーフテン初開催・2のつく日", marks: [{ machine: "じゅうぞうパネル", emoji: "🌈" }] },
         {
+          shopId: "peark-koshigaya",
+          topic: "AVA来店取材・ゾロ目・新装開店",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "東京喰種", emoji: "🏆" },
+            { machine: "Lカバネリ", emoji: "🏆" },
+            { machine: "ヴヴヴ2", emoji: "🏆" },
+          ],
+        },
+        {
           shopId: "maruhan-kawagoe",
           topic: "2のつく日・新装開店",
           marks: [

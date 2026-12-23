@@ -429,7 +429,7 @@ export const pickupReports: PickupReport[] = [
       { name: "真打 吉宗", detail: "平均+1枚・勝率3/4" },
       { name: "スマスロ ラグナドール", detail: "平均+1枚・勝率2/2" },
     ],
-    notes: ["平均G数 2,695", "勝率 58/209", "出典：みんレポ（https://min-repo.com/3544769/）"],
+    notes: ["平均G数 2,695", "勝率 58/209", "出典：みんレポ（https://min-repo.com/3544769/）", "X結果まとめ（四暗刻来店取材・新装開店・周年月間）：3台並び候補に忍魂〜イセカル・マイVI・東京喰種・ゴッド〜番長4"],
   },
   {
     shopId: "ota-kawajima",
@@ -771,7 +771,7 @@ export const pickupReports: PickupReport[] = [
     shopId: "peark-koshigaya",
     date: "2026-12-22",
     topic: "旧イベント日 （22日）",
-    notes: ["平均G数 1,929", "勝率 112/362", "出典：みんレポ（https://min-repo.com/3544264/）"],
+    notes: ["平均G数 1,929", "勝率 112/362", "出典：みんレポ（https://min-repo.com/3544264/）", "X結果まとめ（AVA来店取材・ゾロ目・新装開店）：3台並び候補に東京喰種（🌈🏆）・Lカバネリ（🏆）・ヴヴヴ2（🏆）・バジリスク4〜番長番付・マイVI"],
   },
   {
     shopId: "lacarta-omiya-honten",
@@ -1035,14 +1035,14 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-washimiya",
     date: "2026-12-22",
-    topic: "みんレポ差枚データ",
+    topic: "22日・爪ポスター（みんレポ差枚＋X結果まとめ）",
     machines: [
       { name: "スマスロ 東京リベンジャーズ", detail: "平均+5,700枚・勝率1/2" },
       { name: "L ToLOVEるダークネス TRANCE ver.8.7", detail: "平均+3,200枚・勝率3/3" },
       { name: "L聖闘士星矢 黄金十二宮", detail: "平均+1,500枚・勝率2/4" },
     ],
     tails: [null, 64, null, null, null, null, null, null, null, null, null],
-    notes: ["平均G数 2,517", "勝率 102/360", "出典：みんレポ（https://min-repo.com/3545335/）"],
+    notes: ["平均G数 2,517", "勝率 102/360", "出典：みんレポ（https://min-repo.com/3545335/）", "X結果まとめ：全台系×2機種（東リベ 平均+5,700枚・シェイク）＋2台並び×24本（ヴヴヴ2×3本、番長番付×4本、ゴージャグ3×3本、GOD・戦国乙女5・真打吉宗ほか）"],
   },
   {
     shopId: "maruhan-fukaya",
@@ -1171,7 +1171,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kawagoe",
     date: "2026-12-22",
-    topic: "スロレポ差枚データ",
+    topic: "大型新台入替・ゾロ目・半転全昇（スロレポ＋X結果まとめ）",
+    lottery: "抽選355人",
     totalDiff: -58100,
     avgDiff: -124,
     machines: [
@@ -1180,7 +1181,7 @@ export const pickupReports: PickupReport[] = [
       { name: "スマスロ リコリス・リコイル", detail: "平均+1,000枚・勝率4/5" },
     ],
     tails: [-434, -293, -291, -358, -306, -326, 246, 104, -85, 487, -363],
-    notes: ["平均G数 3,222", "勝率 163/467", "出典：スロレポ（https://www.slorepo.com/hall/1360/）"],
+    notes: ["平均G数 3,222", "勝率 163/467", "出典：スロレポ（https://www.slorepo.com/hall/1360/）", "X結果まとめ（半転全昇・ゾロ目・大型新台入替）：SBJ 平均+5,550枚・SAO2 +7/12台 平均+2,850枚（先出し1/2→全昇格候補）、ニブイチ候補にヴヴヴ2・ヴヴヴ・2台設置機種中心"],
   },
   {
     shopId: "maruhan-tokorozawa",
