@@ -1224,6 +1224,66 @@ export const pickupReports: PickupReport[] = [
     tails: [1075, 550, 102, 138, null, 841, 820, null, null, 35, 531],
     notes: ["平均G数 3,481", "勝率 95/242", "出典：みんレポ（https://min-repo.com/3545702/）"],
   },
+  {
+    shopId: "maruhan-kamisato",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン", detail: "平均+2,300枚・勝率1/3" },
+      { name: "スマスロ 甲鉄城のカバネリ 海門決戦", detail: "平均+1,875枚・勝率5/8" },
+      { name: "Lパチスロ ゴジラ対エヴァンゲリオン2", detail: "平均+1,200枚・勝率1/2" },
+    ],
+    tails: [null, null, 179, 100, null, 172, null, 167, 79, null, null],
+    notes: ["平均G数 1,382", "勝率 85/326", "出典：みんレポ（https://min-repo.com/3545701/）"],
+  },
+  {
+    shopId: "maruhan-iruma",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ 攻殻機動隊", detail: "平均+1,700枚・勝率2/3" },
+      { name: "Lパチスロ かぐや様は告らせたい", detail: "平均+1,300枚・勝率1/3" },
+      { name: "スマスロ バジリスク～甲賀忍法帖～Ⅳ", detail: "平均+1,191枚・勝率6/11" },
+    ],
+    tails: [559, null, null, null, null, 377, 334, 109, null, null, null],
+    notes: ["平均G数 2,343", "勝率 125/349", "出典：みんレポ（https://min-repo.com/3545600/）"],
+  },
+  {
+    shopId: "daiichi-sayama",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "Lスマスロ北斗の拳", detail: "平均0枚・勝率2/6" },
+      { name: "ハッピージャグラーＶＩＩＩ", detail: "平均0枚・勝率2/5" },
+      { name: "ネオアイムジャグラーEX", detail: "平均-1枚・勝率0/4" },
+    ],
+    tails: [null, null, null, null, null, 0, null, null, null, null, null],
+    notes: ["平均G数 2,137", "勝率 33/109", "出典：みんレポ（https://min-repo.com/3545714/）"],
+  },
+  {
+    shopId: "megagaia-iwatsuki",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "SHAKE BONUS TRIGGER", detail: "平均+1,097枚・勝率2/3" },
+      { name: "アレックス ブライト", detail: "平均+985枚・勝率1/2" },
+      { name: "パチスロ ガメラ2", detail: "平均+805枚・勝率1/2" },
+    ],
+    tails: [null, null, null, null, null, null, null, 159, null, null, null],
+    notes: ["平均G数 2,148", "勝率 215/714", "出典：みんレポ（https://min-repo.com/3545667/）"],
+  },
+  {
+    shopId: "yasuda-toda",
+    date: "2026-12-22",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "Lパチスロ ゴジラ対エヴァンゲリオン2", detail: "平均+3,781枚・勝率7/10" },
+      { name: "Lパチスロ喰霊-零-Re", detail: "平均+2,850枚・勝率1/2" },
+      { name: "スマスロ 沖ドキ!DUO アンコール", detail: "平均+2,477枚・勝率3/7" },
+    ],
+    tails: [null, null, 398, null, null, null, 421, 30, 243, null, 513],
+    notes: ["平均G数 4,546", "勝率 187/517", "出典：みんレポ（https://min-repo.com/3545627/）"],
+  },
 ];
 
 export function pickupOn(date: string) {
