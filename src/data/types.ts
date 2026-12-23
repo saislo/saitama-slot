@@ -72,6 +72,8 @@ export type PickupReport = {
   notes?: string[];
 };
 
+export type DiaryAuthorId = "toraena" | "jony" | "mk";
+
 export type DiaryArticle = {
   slug: string;
   date: string;
@@ -79,6 +81,8 @@ export type DiaryArticle = {
   shopId: string;
   excerpt: string;
   body: string[];
+  /** 記事元のXアカウント（本文の「参考：〇〇さんのXポスト」に対応）。未設定なら従来のアイコン表示 */
+  author?: DiaryAuthorId;
 };
 
 export type CalEvent = {
