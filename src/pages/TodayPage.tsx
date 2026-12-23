@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Icons } from "../components/Icons";
 import { eventsOn } from "../data/events";
-import { shopById, shops } from "../data/shops";
+import { shopById } from "../data/shops";
 import { SITE } from "../data/site";
 import { AREAS, CATS, type Cat } from "../data/types";
 import { mdw, norm, parseDate, relDay, shiftDate, weekday } from "../lib/dates";
@@ -48,38 +48,9 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
   };
 
   const { m, d } = parseDate(date);
-  const tomorrow = shiftDate(SITE.featuredDate, 1);
-  const todayDayCount = eventsOn(SITE.featuredDate).filter((row) => row.tags.some((t) => t.cat === "day" || t.cat === "anniv")).length;
-  const tomorrowDayCount = eventsOn(tomorrow).filter((row) => row.tags.some((t) => t.cat === "day" || t.cat === "anniv")).length;
 
   return (
     <div className="wrap">
-      {!past ? (
-        <section className="hero-strip">
-          <div className="hero-copy">
-            <h1>{SITE.name}</h1>
-            <p className="hero-lead">{SITE.lead}</p>
-          </div>
-          <dl className="hero-stats">
-            <div>
-              <dt>掲載店舗数</dt>
-              <dd>{shops.length}</dd>
-            </div>
-            <div>
-              <dt>今日の掲載</dt>
-              <dd>{eventsOn(SITE.featuredDate).length}</dd>
-            </div>
-            <div>
-              <dt>今日の特定日・周年</dt>
-              <dd>{todayDayCount}</dd>
-            </div>
-            <div>
-              <dt>明日の注目</dt>
-              <dd>{tomorrowDayCount}</dd>
-            </div>
-          </dl>
-        </section>
-      ) : null}
       <div className="mast compact">
         <div className="mast-num">
           {m}/{d}
