@@ -129,8 +129,10 @@ export const Icons = {
   ),
   other: (
     <Ico>
-      <path d="m3 11 18-5v12L3 14v-3z" />
-      <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+      <path d="M20.6 11.1c0 4.15-3.85 7.5-8.6 7.5-1.05 0-2.05-.16-2.98-.46L4.4 21.2l1.28-3.55A7.15 7.15 0 0 1 3.4 11.1C3.4 6.95 7.25 3.6 12 3.6s8.6 3.35 8.6 7.5Z" />
+      <circle cx="8.15" cy="11.1" r="1.05" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="11.1" r="1.05" fill="currentColor" stroke="none" />
+      <circle cx="15.85" cy="11.1" r="1.05" fill="currentColor" stroke="none" />
     </Ico>
   ),
   star: (
