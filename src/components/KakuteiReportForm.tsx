@@ -163,7 +163,7 @@ export function KakuteiReportForm() {
         aria-controls="kak-report-body"
         onClick={() => setOpen((v) => !v)}
       >
-        <span>ユーザーからの確定情報を報告する</span>
+        <span>確定情報を報告する</span>
         <i aria-hidden="true" />
       </button>
       {open ? (
