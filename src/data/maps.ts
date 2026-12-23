@@ -9297,7 +9297,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "SLOTバジリスク~甲賀忍法帖~絆2", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/newdaiei-1.webp", thumb: "maps/newdaiei-1-thumb.webp", label: "一階フロア配置図", kind: "upload", updated: "2026-12-23", width: 729, height: 1032 },
+      { src: "maps/newdaiei-2.webp", thumb: "maps/newdaiei-2-thumb.webp", label: "二階低貸しフロア配置図", kind: "upload", updated: "2026-12-23", width: 729, height: 1032 },
+    ],
   },
   {
     shopId: "daiichi-mizuhodai",
@@ -11597,7 +11600,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L ToLOVEるダークネス", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/newdaiei3-1.webp", thumb: "maps/newdaiei3-1-thumb.webp", label: "パチンコスペース（12/22）", kind: "upload", updated: "2026-12-23", width: 729, height: 1032 },
+      { src: "maps/newdaiei3-2.webp", thumb: "maps/newdaiei3-2-thumb.webp", label: "スロットスペース（12/23）", kind: "upload", updated: "2026-12-23", width: 729, height: 1032 },
+    ],
   },
   {
     shopId: "skyplaza-fujimi",
@@ -14404,7 +14410,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "わたしの幸せな結婚", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/daiei-kodama-1.webp", thumb: "maps/daiei-kodama-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-12-23", width: 1000, height: 1415 },
+    ],
   },
   {
     shopId: "dynam-hanyu",
