@@ -14818,7 +14818,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Lパチスロ 喰霊‐零‐Re", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/dynam-kodama-1.webp", thumb: "maps/dynam-kodama-1-thumb.webp", label: "店内配置図（加熱式タバコ喫煙可能エリア設置）", kind: "upload", updated: "2026-11-14", width: 2400, height: 1698 },
+    ],
   },
   {
     shopId: "deruderu-hanyu",
