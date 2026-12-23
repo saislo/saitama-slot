@@ -21,6 +21,40 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           marks: [
             { machine: "真打吉宗", emoji: "🌈", note: "朝カス" },
             { machine: "GOD", emoji: "🏆" },
+            { machine: "GOD", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "grandgarden-yashio",
+          topic: "スロパチガール来店",
+          marks: [
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "Lカバネリ", emoji: "🦒", count: 3 },
+            { machine: "東京喰種", emoji: "🌈", count: 1 },
+            { machine: "東京喰種", emoji: "🦒", count: 2 },
+            { machine: "戦国乙女5", emoji: "🌈", count: 1 },
+            { machine: "真打吉宗", emoji: "🦒", count: 2 },
+            { machine: "番長番付", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "maruhan-kawagoe",
+          topic: "3のつく日",
+          marks: [
+            { machine: "炎炎2", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "garden-kitayono",
+          topic: "天草覇道ホール応援団・リルスロ来店",
+          marks: [
+            { machine: "彼女お借りします", emoji: "🌈", count: 3, note: "全" },
+            { machine: "モンハンライズ", emoji: "🌈", count: 1 },
+            { machine: "モンハンライズ", emoji: "🦒", count: 1 },
+            { machine: "モンハンライズ", emoji: "🏆", count: 1, note: "全" },
+            { machine: "東京喰種", emoji: "🌈", count: 1 },
+            { machine: "東京喰種", emoji: "🦒", count: 2 },
+            { machine: "東京喰種", emoji: "🏆", count: 1 },
           ],
         },
       ],
