@@ -51,31 +51,11 @@ export function TodayPage({ date = SITE.featuredDate, past = false }: { date?: s
 
   return (
     <div className="wrap">
-      <div className={`mast compact${!past ? " mast-with-shortcuts" : ""}`}>
+      <div className="mast compact">
         <div className="mast-num">
           {m}/{d}
           <small>({weekday(date)})</small>
         </div>
-        {!past ? (
-          <div className="mast-shortcuts">
-            <Link className="bento-card" to="/calendar">
-              <small>月間予定</small>
-              <b>注目カレンダー</b>
-            </Link>
-            <Link className="bento-card" to="/shop">
-              <small>ホール台帳</small>
-              <b>店舗情報</b>
-            </Link>
-            <Link className="bento-card" to="/maps">
-              <small>P-WORLD</small>
-              <b>島図</b>
-            </Link>
-            <Link className="bento-card" to="/data">
-              <small>結果メモ</small>
-              <b>データ</b>
-            </Link>
-          </div>
-        ) : null}
       </div>
       {!past ? (
         <>

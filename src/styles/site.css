@@ -130,25 +130,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .mast-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 6px; font-size: 13px; color: var(--sub); }
 .count { font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
 .mast.compact { gap: 12px; margin: 0 0 12px; }
-.mast-with-shortcuts { align-items: center; gap: 10px; }
-.mast-with-shortcuts .mast-num { flex: none; font-size: 34px; }
-.mast-with-shortcuts .mast-num small { font-size: 14px; }
-.mast-shortcuts {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px;
-  flex: 1;
-  min-width: 0;
-}
-.mast-shortcuts .bento-card {
-  min-height: 0;
-  padding: 6px 8px;
-  border-radius: 12px;
-  gap: 1px;
-  box-shadow: none;
-}
-.mast-shortcuts .bento-card small { font-size: 10px; line-height: 1.2; }
-.mast-shortcuts .bento-card b { font-size: 13px; line-height: 1.2; }
 .list-lead { margin: 0 0 12px; font-size: 13px; color: var(--sub); }
 
 .bento { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 0 0 16px; }
@@ -176,15 +157,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .bento-main small, .bento-main span { color: #cbd5e1; }
 .bento-main b { color: #8fd600; font-size: 26px; }
-
-@media (max-width: 390px) {
-  .mast-with-shortcuts { gap: 8px; }
-  .mast-with-shortcuts .mast-num { font-size: 28px; }
-  .mast-with-shortcuts .mast-num small { font-size: 12px; }
-  .mast-shortcuts { gap: 5px; }
-  .mast-shortcuts .bento-card { padding: 5px 6px; border-radius: 10px; }
-  .mast-shortcuts .bento-card b { font-size: 12px; }
-}
 
 .filters { display: grid; gap: 8px; margin-bottom: 12px; }
 .chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 2px; }
@@ -491,15 +463,6 @@ ul.plain { list-style: none; margin: 0; padding: 8px 14px; display: grid; gap: 4
   .hero-strip { grid-template-columns: 1.2fr 1fr; align-items: center; padding: 20px 24px; }
   .hero-copy h1 { font-size: 28px; }
   .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .mast-with-shortcuts { gap: 14px; }
-  .mast-with-shortcuts .mast-num { font-size: 42px; }
-  .mast-with-shortcuts .mast-num small { font-size: 16px; }
-  .mast-shortcuts { gap: 8px; }
-  .mast-shortcuts .bento-card { padding: 8px 10px; }
-  .mast-shortcuts .bento-card small { font-size: 11px; }
-  .mast-shortcuts .bento-card b { font-size: 14px; }
-  .bento { grid-template-columns: 1fr; }
-  .bento-main { grid-column: 1 / -1; }
   .hall-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .maps { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
   .cal-head { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; font-weight: 800; text-align: center; padding: 6px 0; }
