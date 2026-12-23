@@ -765,7 +765,7 @@ export const pickupReports: PickupReport[] = [
       { name: "パチスロ ディスクアップ２", detail: "平均+1,644枚・勝率2/2" },
     ],
     tails: [252, 19, 85, null, null, null, 34, 146, 134, 297, 402],
-    notes: ["平均G数 3,574", "勝率 174/476", "出典：みんレポ（https://min-repo.com/3544272/）"],
+    notes: ["平均G数 3,574", "勝率 174/476", "出典：みんレポ（https://min-repo.com/3544272/）", "オプチャ出玉ランキング（おもちちゃん）：総差枚優秀 2位 +11,050枚（等価）"],
   },
   {
     shopId: "peark-koshigaya",
@@ -1223,7 +1223,7 @@ export const pickupReports: PickupReport[] = [
       { name: "L聖闘士星矢 黄金十二宮", detail: "平均+2,570枚・勝率2/4" },
     ],
     tails: [1075, 550, 102, 138, null, 841, 820, null, null, 35, 531],
-    notes: ["平均G数 3,481", "勝率 95/242", "出典：みんレポ（https://min-repo.com/3545702/）"],
+    notes: ["平均G数 3,481", "勝率 95/242", "出典：みんレポ（https://min-repo.com/3545702/）", "オプチャ出玉ランキング（おもちちゃん）：総差枚優秀 1位 +73,695枚（等価）"],
   },
   {
     shopId: "maruhan-kamisato",
