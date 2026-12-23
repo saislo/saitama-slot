@@ -4,11 +4,17 @@ export const eventsByDate: Record<string, DayEvent[]> = {
   "2026-12-24": [
     { shopId: "towers-okegawa", tags: [{ cat: "anniv", text: "周年日（2010年グランドオープン）" }] },
     { shopId: "grandgarden-yashio", tags: [{ cat: "visit", text: "スロパチガール来店S" }, { cat: "visit", text: "スロパチガール来店P" }, { cat: "event", text: "週刊りみっとくん" }, { cat: "other", text: "グランド応援女子・連日リザルト" }] },
-    { shopId: "garden-kasukabe", tags: [{ cat: "visit", text: "天草ヤスヲ来店" }] },
+    { shopId: "garden-kasukabe", tags: [{ cat: "anniv", text: "月周年日（毎月24日）" }, { cat: "event", text: "スロトレ調査団《エニグマ》" }, { cat: "visit", text: "天草ヤスヲ来店" }, { cat: "visit", text: "くろむ来店" }] },
     { shopId: "jamfriend-asaka", tags: [{ cat: "day", text: "4のつく日" }] },
     { shopId: "peark-soka", tags: [{ cat: "event", text: "サキドリ来店取材" }] },
     { shopId: "gordon-nishikawaguchi", tags: [{ cat: "event", text: "推し機種ガチ取材" }] },
     { shopId: "pachinko-kisai", tags: [{ cat: "event", text: "スロットモンスター取材（クリモンパレード）" }] },
+    { shopId: "peark-matsubara", tags: [{ cat: "visit", text: "スロパチ来店 for 埼玉" }] },
+    { shopId: "garden-kawaguchi-angyo", tags: [{ cat: "event", text: "TRIBE来店取材" }, { cat: "other", text: "仰天月間・毎日全系" }, { cat: "other", text: "月間オススメ：東京喰種 / 週間オススメ：乙女5・L炎炎2・新鬼3" }] },
+    { shopId: "garden-kawaguchi-kitaharadai", tags: [{ cat: "visit", text: "ぱちニートにの来店" }, { cat: "visit", text: "えりな来店" }] },
+    { shopId: "garden-kitayono", tags: [{ cat: "visit", text: "リルスロ連続来店 3日目（のあ・わむ来店）" }] },
+    { shopId: "jalan-takesato", tags: [{ cat: "visit", text: "みーたす来店" }, { cat: "other", text: "抽選9:49〜" }] },
+    { shopId: "garden-kitatoda", tags: [{ cat: "anniv", text: "12月周年月間" }] },
   ],
   "2026-12-23": [
     { shopId: "niraku-hanyu", tags: [{ cat: "event", text: "ナインピース" }, { cat: "other", text: "初開催" }] },
@@ -18,10 +24,10 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "garden-kitatoda", lottery: "75", tags: [{ cat: "event", text: "共闘" }] },
     { shopId: "garden-kitaasaka", lottery: "56", tags: [{ cat: "event", text: "青い燦然" }] },
     { shopId: "peaks-zero", lottery: "327", tags: [{ cat: "anniv", text: "20周年" }, { cat: "event", text: "アルティメットCG調査隊" }, { cat: "event", text: "天草超絶ホール応援団" }, { cat: "visit", text: "天草ヤスヲ来店" }] },
-    { shopId: "yasuda-asaka", tags: [{ cat: "event", text: "天草覇道ホール応援団" }] },
+    { shopId: "yasuda-asaka", lottery: "115", tags: [{ cat: "event", text: "天草覇道ホール応援団" }, { cat: "other", text: "一般入場52名" }] },
 
     { shopId: "grandgarden-yashio", lottery: "約200", tags: [{ cat: "visit", text: "スロパチガール来店" }, { cat: "other", text: "周年からスロパチへ" }, { cat: "event", text: "週刊りみっとくん" }, { cat: "other", text: "グランド応援女子・連日リザルト" }] },
-    { shopId: "rakuen-minamikoshigaya", tags: [{ cat: "event", text: "スロトレ調査団 追撃（初開催）" }] },
+    { shopId: "rakuen-minamikoshigaya", lottery: "64", tags: [{ cat: "event", text: "スロトレ調査団 追撃（初開催）" }, { cat: "other", text: "一般入場55名" }] },
     { shopId: "kicona-soka", lottery: "208", tags: [{ cat: "anniv", text: "5周年（SINCE 2021.12.23）" }, { cat: "event", text: "天草覇道ホール応援団" }, { cat: "visit", text: "苺ゆい・万太郎・てんてん トリプル来店" }, { cat: "other", text: "良番は北斗 or グールへ" }, { cat: "other", text: "ネオアイムジャグラーおすすめ週間初日" }] },
 
     { shopId: "maruhan-iruma", lottery: "774", tags: [{ cat: "anniv", text: "16周年" }, { cat: "anniv", text: "周年月間" }, { cat: "other", text: "オンライン抽選受付869名まで打ち切り（受付8:00〜9:30）" }, { cat: "other", text: "10:00オープン" }] },

@@ -2,6 +2,17 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "garden-kawaguchi-kitaharadai",
+    date: "2026-12-20",
+    topic: "RED BOOSTレポート（BASHtv）",
+    machines: [
+      { name: "L戦国乙女5", detail: "調査対象" },
+      { name: "Lモンスターハンターライズ", detail: "調査対象" },
+      { name: "並び4ヶ所", detail: "調査対象" },
+    ],
+    notes: ["その他ピックアップあり", "出典：BASHtv公式X（@BASHtv_info）"],
+  },
+  {
     shopId: "maruhan-kawagoe",
     date: "2026-12-21",
     topic: "1の付く日・ニャンギラス賞品入荷",
@@ -944,13 +955,14 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "peark-soka",
     date: "2026-12-22",
-    topic: "みんレポ差枚データ",
+    topic: "シンを問うポスター・スロパチ来店・新台入替（みんレポ差枚＋X結果まとめ）",
+    lottery: "126",
     machines: [
       { name: "Lパチスロ彼女、お借りします", detail: "平均+1枚・勝率3/4" },
       { name: "Lパチスロ炎炎ノ消防隊2", detail: "平均+1枚・勝率2/2" },
       { name: "スマスロ 攻殻機動隊", detail: "平均+1枚・勝率2/2" },
     ],
-    notes: ["平均G数 3,243", "勝率 101/337", "出典：みんレポ（https://min-repo.com/3544791/）"],
+    notes: ["平均G数 3,243", "勝率 101/337", "出典：みんレポ（https://min-repo.com/3544791/）", "X結果まとめ（データ猫）：7台並び カバネリ海門(476-482)＋3台並び×10ヶ所（SAO2・番長番付・東京喰種・甲賀忍法帖IV・Vivy〜ラグナドール・乙女5・炎炎2〜かぐや・攻殻機動隊〜モンハンライズ・ダリフラ〜主役は銭形5・頭文字D〜シャーマンキング）＋単品12台"],
   },
   {
     shopId: "nijinomachi-kitamoto",
@@ -1023,14 +1035,15 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "sap-soka",
     date: "2026-12-22",
-    topic: "みんレポ差枚データ",
+    topic: "まいったぁ-📈まいったぁ-📉（みんレポ差枚＋X結果まとめ）",
+    lottery: "86",
     machines: [
       { name: "スマスロ とある魔術の禁書目録2", detail: "平均+2,528枚・勝率2/4" },
       { name: "Lパチスロ かぐや様は告らせたい", detail: "平均+2,330枚・勝率1/3" },
       { name: "スマスロ 沖ドキ!DUO アンコール", detail: "平均+2,315枚・勝率3/6" },
     ],
     tails: [null, 239, 79, 1, null, null, null, null, 78, 133, 153],
-    notes: ["平均G数 3,095", "勝率 180/497", "出典：みんレポ（https://min-repo.com/3545329/）"],
+    notes: ["平均G数 3,095", "勝率 180/497", "出典：みんレポ（https://min-repo.com/3545329/）", "X結果まとめ（れお）：ダケジャナイ候補にSAO2（6/15台・平均+589枚）・ファンキー"],
   },
   {
     shopId: "maruhan-washimiya",
@@ -1175,13 +1188,15 @@ export const pickupReports: PickupReport[] = [
     lottery: "抽選355人",
     totalDiff: -58100,
     avgDiff: -124,
+    pickupRate: "10.3%",
+    pickupCount: "48/467台",
     machines: [
       { name: "スマスロ スーパーブラックジャック", detail: "平均+5,550枚・勝率4/4" },
       { name: "スロット ソードアート・オンラインⅡ", detail: "平均+2,850枚・勝率7/12" },
       { name: "スマスロ リコリス・リコイル", detail: "平均+1,000枚・勝率4/5" },
     ],
     tails: [-434, -293, -291, -358, -306, -326, 246, 104, -85, 487, -363],
-    notes: ["平均G数 3,222", "勝率 163/467", "出典：スロレポ（https://www.slorepo.com/hall/1360/）", "X結果まとめ（半転全昇・ゾロ目・大型新台入替）：SBJ 平均+5,550枚・SAO2 +7/12台 平均+2,850枚（先出し1/2→全昇格候補）、ニブイチ候補にヴヴヴ2・ヴヴヴ・2台設置機種中心"],
+    notes: ["平均G数 3,222", "勝率 163/467", "出典：スロレポ（https://www.slorepo.com/hall/1360/）", "X結果まとめ（半転全昇・ゾロ目・大型新台入替）：SBJ 平均+5,550枚・SAO2 +7/12台 平均+2,850枚（先出し1/2→全昇格候補）、ニブイチ候補にヴヴヴ2・ヴヴヴ・2台設置機種中心", "スロinfo埼玉・MK結果まとめ：全台系候補 SAO2（766〜777）・ハナビ（1033〜1035）、1/2候補10機種（シャーマンキング・ワーダイ・かぐや・クレア・やじきた・SBJ・新鬼武者3・シェイク・ヴヴヴ・ヴヴヴ2）、単品18台"],
   },
   {
     shopId: "maruhan-tokorozawa",
