@@ -184,7 +184,7 @@ export const shops: Shop[] = [
   { id: "gaianext-koshigaya", name: "ガイアネクスト越谷", area: "県東", city: "越谷市", specialDays: ["3のつく日", "9のつく日"] },
   { id: "mu-soka", name: "ミュー草加", area: "県東", city: "草加市", specialDays: ["3のつく日"] },
   { id: "megagaia-iwatsuki", name: "メガガイア岩槻", area: "県東", city: "さいたま市", specialDays: ["3のつく日", "9のつく日"] },
-  { id: "gopla-satte", name: "ゴープラ幸手", area: "県東", city: "幸手市", specialDays: ["5のつく日"] },
+  { id: "gopla-satte", name: "ゴープラ幸手", area: "県東", city: "幸手市", address: "埼玉県幸手市南1-18-20", hours: "10:00〜23:00", machines: "パチンコ315台 / スロット299台（11.11円）", entry: "モバイル抽選（会員カード不要 / 07:30〜受付・09:30締切・09:45番号公開・09:50整列）", specialDays: ["5のつく日"], anniversary: "7月14日（2018年グランドオープン）", rates: "1円パチンコ：等価\n0.4円パチンコ：等価\n11.11円スロット：等価" },
   { id: "gopla-kasukabe", name: "ゴープラ春日部", area: "県東", city: "春日部市", specialDays: ["5のつく日"] },
   { id: "concert-iwatsuki", name: "コンサートホール岩槻", area: "県東", city: "さいたま市", specialDays: ["5のつく日"] },
   { id: "jandelno-kuki", name: "ジャンジャンデルノザウルス久喜インター", area: "県東", city: "久喜市", specialDays: ["5のつく日", "0のつく日"] },

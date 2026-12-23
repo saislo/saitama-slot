@@ -151,10 +151,32 @@ export function ShopDetailPage() {
             <dt>営業時間</dt>
             <dd>{shop.hours ?? <span className="none-text">未登録</span>}</dd>
           </div>
-          <div>
-            <dt>20スロ台数</dt>
-            <dd>{shop.slots20 ? `${shop.slots20}台` : <span className="none-text">未登録</span>}</dd>
-          </div>
+          {shop.slots20 ? (
+            <div>
+              <dt>20スロ台数</dt>
+              <dd>{`${shop.slots20}台`}</dd>
+            </div>
+          ) : null}
+          {shop.machines ? (
+            <div>
+              <dt>台数</dt>
+              <dd>{shop.machines}</dd>
+            </div>
+          ) : null}
+          {!shop.slots20 && !shop.machines ? (
+            <div>
+              <dt>20スロ台数</dt>
+              <dd>
+                <span className="none-text">未登録</span>
+              </dd>
+            </div>
+          ) : null}
+          {shop.entry ? (
+            <div>
+              <dt>入場方法</dt>
+              <dd>{shop.entry}</dd>
+            </div>
+          ) : null}
           <div>
             <dt>交換率</dt>
             <dd className="rates">{shop.rates ? shop.rates.split("\n").map((line) => <span key={line}>{line}<br /></span>) : <span className="none-text">未登録</span>}</dd>

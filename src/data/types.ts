@@ -22,6 +22,8 @@ export type Shop = {
   address?: string;
   hours?: string;
   slots20?: number;
+  machines?: string;
+  entry?: string;
   specialDays?: string[];
   anniversary?: string;
   rates?: string;
