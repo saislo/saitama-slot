@@ -1,6 +1,9 @@
 import type { DayEvent } from "./types";
 
 export const eventsByDate: Record<string, DayEvent[]> = {
+  "2026-12-25": [
+    { shopId: "grandgarden-ageo", tags: [{ cat: "renew", text: "グランドオープン" }] },
+  ],
   "2026-12-24": [
     { shopId: "towers-okegawa", tags: [{ cat: "anniv", text: "周年日（2010年グランドオープン）" }] },
     { shopId: "grandgarden-yashio", tags: [{ cat: "visit", text: "スロパチガール来店S" }, { cat: "visit", text: "スロパチガール来店P" }, { cat: "event", text: "週刊りみっとくん" }, { cat: "other", text: "グランド応援女子・連日リザルト" }] },

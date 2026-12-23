@@ -26545,6 +26545,20 @@ export const pworldMaps: PworldShopMap[] = [
     ],
     images: [],
   },
+  {
+    shopId: "grandgarden-ageo",
+    pworldUrl: "https://www.p-world.co.jp/saitama/garden-ageo.htm",
+    lineUrl: "https://lin.ee/Ro3S8xBQ",
+    slotTotal: 599,
+    rates: [
+      { rate: "1000円/46枚", count: 549, machines: [] },
+      { rate: "1000円/184枚", count: 50, machines: [] },
+    ],
+    images: [
+      { src: "maps/grandgarden-ageo-1.webp", thumb: "maps/grandgarden-ageo-1-thumb.webp", label: "フロアインフォメーション（パチンコ・5円スロット）", kind: "upload", updated: "2026-12-23", width: 2048, height: 1446 },
+      { src: "maps/grandgarden-ageo-2.webp", thumb: "maps/grandgarden-ageo-2-thumb.webp", label: "スロット フロアインフォメーション（1F・2F）", kind: "upload", updated: "2026-12-23", width: 2048, height: 1446 },
+    ],
+  },
 ];
 
 export const pworldMapByShop: Record<string, PworldShopMap> = Object.fromEntries(pworldMaps.map((m) => [m.shopId, m]));
