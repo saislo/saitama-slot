@@ -3864,7 +3864,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "SHAKE BONUS TRIGGER", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/yasuda-toda-1.webp", thumb: "maps/yasuda-toda-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-18", width: 1695, height: 2400 },
+    ],
   },
   {
     shopId: "million-asaka",
@@ -4132,7 +4134,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "アニマルスロットドッチ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/yasuda-asaka-1.webp", thumb: "maps/yasuda-asaka-1-thumb.webp", label: "朝霞店フロアマップ", kind: "upload", updated: "2026-12-23", width: 2400, height: 1694 },
+    ],
   },
   {
     shopId: "palazzo-hatogaya",
@@ -5792,7 +5796,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L魔法少女にあこがれて", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/yasuda-yashio-1.webp", thumb: "maps/yasuda-yashio-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-18", width: 2150, height: 1518 },
+    ],
   },
   {
     shopId: "yasuda-misato",
@@ -5865,7 +5871,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ痛いのは嫌なので防御力に極振りしたいと思います。", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/yasuda-misato-1.webp", thumb: "maps/yasuda-misato-1-thumb.webp", label: "スロット フロアインフォメーション（46枚スロット）", kind: "upload", updated: "2026-12-16", width: 1694, height: 2400 },
+    ],
   },
   {
     shopId: "mega-koshigaya",
@@ -10081,7 +10089,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロスーパーブラックジャック", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/yasuda-higashiomiya-1.webp", thumb: "maps/yasuda-higashiomiya-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-16", width: 2152, height: 1520 },
+    ],
   },
   {
     shopId: "delpara2-yoshikawa",
@@ -24023,7 +24033,8 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/yasuda-tokorozawa-1.webp", thumb: "maps/yasuda-tokorozawa-1-thumb.webp", label: "1F", kind: "smart", updated: "2026-12-17", width: 1400, height: 990 },
+      { src: "maps/yasuda-tokorozawa-1.webp", thumb: "maps/yasuda-tokorozawa-1-thumb.webp", label: "1F", kind: "smart", updated: "2026-12-17", width: 2400, height: 1695 },
+      { src: "maps/yasuda-tokorozawa-2.webp", thumb: "maps/yasuda-tokorozawa-2-thumb.webp", label: "フロアマップ（パチンコ・スロットコーナー）", kind: "upload", updated: "2026-12-23", width: 1378, height: 1946 },
     ],
   },
   {
