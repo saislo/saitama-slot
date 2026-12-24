@@ -2,6 +2,20 @@ import type { DiaryArticle } from "./types";
 
 export const diary: DiaryArticle[] = [
   {
+    slug: "maruhan-tokorozawa-1222-result-dataneko",
+    date: "2026-12-22",
+    title: "マルハン所沢 新装開店初日×ナインピース 結果まとめ（データ猫）",
+    shopId: "maruhan-tokorozawa",
+    author: "dataneko",
+    excerpt: "12/22は新装開店初日・ナインピース・賞品入荷・ヴヴヴ2オススメ月間で抽選64人。公開機種ピックアップはLカバネリ・東京喰種・真打吉宗・マギレコ・GOD・ヴヴヴ2・SAO2・ハッピー・マイジャグ6の9機種。",
+    body: [
+      "マルハン所沢の2026年12月22日（火）は、新装開店初日・ナインピース・賞品入荷・ヴヴヴ2オススメ月間が重なり、抽選人数は64人でした。",
+      "データ猫さんの結果ポストでは、公開機種ピックアップとしてLカバネリ、東京喰種、真打吉宗、マギアレコード、GOD、ヴヴヴ2、SAO2、ハッピージャグラー、マイジャグラー6の計9機種が挙げられています。",
+      "参考：データ猫さんのXポスト（12/24）",
+      "元ポスト：https://x.com/horisi_saitama/status/2135880700561854518",
+    ],
+  },
+  {
     slug: "maruhan-kawagoe-4-day-1224",
     date: "2026-12-24",
     title: "マルハン川越 ④の日 BIG FoFo×神威の極 狙い目まとめ",
