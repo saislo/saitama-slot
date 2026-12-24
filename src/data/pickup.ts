@@ -2,6 +2,33 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-iruma",
+    date: "2026-12-23",
+    topic: "16周年日",
+    totalDiff: 44300,
+    avgDiff: 130,
+    machines: [
+      { name: "ソードアート・オンラインⅡ", detail: "全台系（10台で+37,400枚）" },
+      { name: "ネオアイムジャグラー", detail: "1/2機種" },
+      { name: "1/3機種（6機種）", detail: "青ブタ・GOD・東京喰種・ゴージャグ・マイジャグ6・北斗" },
+      { name: "2台並び", detail: "新鬼武者3〜吉宗" },
+    ],
+    notes: [
+      "抽選774人 / ピック22.0%（77/349台）",
+      "出典：イベシル（@eveshiru）・アナスロ（@kb_slot）",
+    ],
+  },
+  {
+    shopId: "maruhan-kawagoe",
+    date: "2026-12-23",
+    topic: "3のつく日・BIG THANK YOU",
+    machines: [
+      { name: "炎炎ノ消防隊", detail: "店長X考察 全台系（確定報告・示唆・データより）" },
+      { name: "3台並び", detail: "9本予想" },
+    ],
+    notes: ["出典：スロinfo埼玉（@sloinfo_saitama）"],
+  },
+  {
     shopId: "garden-kawaguchi-kitaharadai",
     date: "2026-12-20",
     topic: "RED BOOSTレポート（BASHtv）",
