@@ -414,6 +414,9 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "maruhan-washimiya", tags: [{ cat: "other", text: "店長就任日（今年ラスト）" }] },
     { shopId: "daiei-washimiya", tags: [{ cat: "event", text: "ダイエーフェニックス" }] },
     { shopId: "jandelno-kuki", tags: [{ cat: "event", text: "裏対抗" }] },
+    { shopId: "daiichi-sakado-nissai", tags: [{ cat: "visit", text: "わいぴょん来店" }, { cat: "event", text: "ダブルクロニクル謎取材" }, { cat: "event", text: "エヴァはじまり取材" }] },
+    { shopId: "newasahi-higashimatsuyama", tags: [{ cat: "visit", text: "ぱちタウンエンジェルス通常稼働（10:00〜16:00）" }] },
+    { shopId: "megabox-higashimatsuyama", tags: [{ cat: "event", text: "ぱちタウンコレクション（10:00〜22:30）" }] },
   ],
   "2026-12-25": [
     { shopId: "grandgarden-ageo", tags: [{ cat: "renew", text: "Wグランドオープン" }, { cat: "other", text: "りっちらんど上尾からリニューアル・10時OPEN予定・総台数1000台（新規会員登録12/24まで）" }] },

@@ -2,6 +2,40 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-washimiya",
+    date: "2026-12-24",
+    topic: "④の日（ダンジョン）結果追っかけ",
+    machines: [
+      { name: "戦国コレクション", detail: "全台系（2台設置）" },
+      { name: "ワールドダイスター / 聖闘士星矢 / 攻殻機動隊 / 東京リベンジャーズ", detail: "1/2×4機種（クリスマスまつわり軸）" },
+    ],
+    notes: ["12月月間推し：ヴヴヴ2", "出典：微糖@鷲宮追っかけ（https://x.com/Bitou_slot/status/2136208040001159634）"],
+  },
+  {
+    shopId: "garden-kamifukuoka",
+    date: "2026-12-24",
+    topic: "スロット増台③日目",
+    machines: [
+      { name: "バジリスクⅣ", detail: "1/2（1機種）" },
+      { name: "カバネリ海門", detail: "4台並び（1箇所）" },
+      { name: "戦国乙女5 / アイムジャグラー", detail: "3台並び（2箇所）" },
+      { name: "番長番付 / 東京喰種", detail: "2台並び（2箇所）" },
+    ],
+    notes: ["並び 28人", "出典：鬼アツ！イベシル（https://x.com/eveshiru/status/2136132092098650344）"],
+  },
+  {
+    shopId: "ageo-uno",
+    date: "2026-12-24",
+    topic: "④の付く日・毎日アゲスロ",
+    machines: [
+      { name: "LBタコスロ", detail: "全🌈（S担当つぶやき示唆）" },
+      { name: "マイジャグラーVI〜ネオアイム / LBクレア〜Lリコリコ / Lリコリコ", detail: "4台並び（3箇所）" },
+      { name: "LバジリスクⅣ / L東京リベンジャーズ / Lツインエンジェル2", detail: "単品ピックアップ（店内枠：東リベ＆ツイン2）" },
+      { name: "L甲鉄城のカバネリ海門決戦", detail: "今週の推し機種PICKUP" },
+    ],
+    notes: ["抽選 37人", "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2136105803971170428）"],
+  },
+  {
     shopId: "kitakoshigaya-uno",
     date: "2026-12-24",
     topic: "みんレポ差枚データ",
