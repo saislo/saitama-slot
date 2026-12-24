@@ -70,6 +70,7 @@ export const calendarEvents: CalEvent[] = [
   { date: "2026-12-25", kind: "anniv", title: "★パラッツォ鳩ヶ谷", detail: "22周年（SINCE 2004.12.25）", shopId: "palazzo-hatogaya" },
   { date: "2026-12-25", kind: "anniv", title: "★マルハン清河寺", detail: "18周年（2008年グランドオープン）", shopId: "maruhan-kiyokawa" },
   { date: "2026-12-25", kind: "anniv", title: "★一番舘上尾", detail: "12周年（2014年グランドオープン）", shopId: "ichibankan-ageo" },
+  { date: "2026-12-25", kind: "note", title: "聖夜決戦", detail: "東京リベンジャーズ まつわり系" },
   { date: "2026-12-27", kind: "anniv", title: "★ガーデン北戸田駅前", detail: "10周年（SINCE 2016.12.27）", shopId: "garden-kitatoda" },
   ...bdays.map(([date, title]) => ({ date, kind: "bday" as const, title })),
 ];

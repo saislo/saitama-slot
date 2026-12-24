@@ -416,7 +416,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "jandelno-kuki", tags: [{ cat: "event", text: "裏対抗" }] },
   ],
   "2026-12-25": [
-    { shopId: "grandgarden-ageo", tags: [{ cat: "renew", text: "グランドオープン" }, { cat: "other", text: "りっちらんど上尾からリニューアル・10時OPEN予定・総台数1000台（新規会員登録12/24まで）" }] },
+    { shopId: "grandgarden-ageo", tags: [{ cat: "renew", text: "Wグランドオープン" }, { cat: "other", text: "りっちらんど上尾からリニューアル・10時OPEN予定・総台数1000台（新規会員登録12/24まで）" }] },
     { shopId: "das-warabi", tags: [{ cat: "event", text: "エースプロ総力取材" }] },
     { shopId: "ds-hanazono", tags: [{ cat: "event", text: "ドリルスロット" }] },
     { shopId: "pia-kawaguchi", tags: [{ cat: "visit", text: "スロパチステーション来店取材" }] },
