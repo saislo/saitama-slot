@@ -1,3 +1,4 @@
+import { shops } from "./shops";
 import type { CalEvent } from "./types";
 
 const bdays: [string, string][] = [
@@ -73,8 +74,66 @@ export const calendarEvents: CalEvent[] = [
   ...bdays.map(([date, title]) => ({ date, kind: "bday" as const, title })),
 ];
 
-export const calendarMonths = ["2026-10", "2026-11", "2026-12"];
+export const calendarMonths = ["2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03"];
+
+type ParsedAnniversary = {
+  shopId: string;
+  name: string;
+  month: number;
+  day: number;
+  foundingYear?: number;
+  paren?: string;
+};
+
+function parseAnniversary(raw: string): Omit<ParsedAnniversary, "shopId" | "name"> | null {
+  const md = raw.match(/(\d{1,2})月(\d{1,2})日/);
+  if (!md) return null;
+  const month = Number(md[1]);
+  const day = Number(md[2]);
+  if (month < 1 || month > 12 || day < 1 || day > 31) return null;
+  const yearMatch = raw.match(/(\d{4})年/) ?? raw.match(/SINCE\s*(\d{4})/i);
+  const foundingYear = yearMatch ? Number(yearMatch[1]) : undefined;
+  const parenMatch = raw.match(/[（(]([^）)]+)[）)]/);
+  return { month, day, foundingYear, paren: parenMatch?.[1] };
+}
+
+const parsedShopAnniversaries: ParsedAnniversary[] = shops.flatMap((shop) => {
+  if (!shop.anniversary) return [];
+  const parsed = parseAnniversary(shop.anniversary);
+  if (!parsed) return [];
+  return [{ shopId: shop.id, name: shop.name, ...parsed }];
+});
+
+function anniversaryDetail(parsed: ParsedAnniversary, year: number): string {
+  if (parsed.foundingYear != null) {
+    const years = year - parsed.foundingYear;
+    if (years <= 0) return `グランドオープン（${parsed.foundingYear}年〜）`;
+    return `${years}周年（${parsed.foundingYear}年〜）`;
+  }
+  if (parsed.paren) return parsed.paren;
+  return "周年日";
+}
+
+function autoAnniversariesInMonth(ym: string): CalEvent[] {
+  const [year, month] = ym.split("-").map(Number);
+  return parsedShopAnniversaries
+    .filter((item) => item.month === month)
+    .map((item) => ({
+      date: `${ym}-${String(item.day).padStart(2, "0")}`,
+      kind: "anniv" as const,
+      title: `★${item.name}`,
+      detail: anniversaryDetail(item, year),
+      shopId: item.shopId,
+    }));
+}
 
 export function eventsInMonth(ym: string) {
-  return calendarEvents.filter((e) => e.date.startsWith(ym));
+  const curated = calendarEvents.filter((e) => e.date.startsWith(ym));
+  const curatedAnnivKeys = new Set(
+    curated.filter((e) => e.kind === "anniv" && e.shopId).map((e) => `${e.date}\0${e.shopId}`),
+  );
+  const generated = autoAnniversariesInMonth(ym).filter(
+    (e) => !curatedAnnivKeys.has(`${e.date}\0${e.shopId}`),
+  );
+  return [...curated, ...generated];
 }
