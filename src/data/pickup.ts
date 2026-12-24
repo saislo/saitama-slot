@@ -1360,6 +1360,7 @@ export const pickupReports: PickupReport[] = [
     shopId: "newdaiei3",
     date: "2026-12-23",
     topic: "旧イベント日 （3のつく日）",
+    avgDiff: -285,
     machines: [
       { name: "スロット ワールドダイスター", detail: "平均+4,518枚・勝率2/2" },
       { name: "チバリヨ2", detail: "平均+1,798枚・勝率2/6" },
@@ -1370,6 +1371,7 @@ export const pickupReports: PickupReport[] = [
       "平均G数 6,484",
       "勝率 78/206",
       "出典：みんレポ（https://min-repo.com/3545769/）",
+      "平均差枚の出典：スロレポ（https://www.slorepo.com/hall/707/）",
     ],
   },
   {
@@ -2921,6 +2923,24 @@ export const pickupReports: PickupReport[] = [
       "平均G数 2,672",
       "勝率 231/714",
       "出典：みんレポ（https://min-repo.com/3547634/）",
+    ],
+  },
+  {
+    shopId: "mizuhodai-uno",
+    date: "2026-12-23",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -45,
+    machines: [
+      { name: "Lパチスロ革命機ヴァルヴレイヴ2", detail: "平均+2,765枚・勝率4/4" },
+      { name: "真打 吉宗", detail: "平均+2,707枚・勝率3/3" },
+      { name: "L聖闘士星矢 黄金十二宮", detail: "平均+1,130枚・勝率2/3" },
+    ],
+    tails: [194, null, null, null, null, null, 253, 374, null, null, null],
+    notes: [
+      "平均G数 2,384",
+      "勝率 104/279",
+      "出典：みんレポ（https://min-repo.com/3547622/）",
+      "平均差枚の出典：スロレポ（https://www.slorepo.com/hall/254/）",
     ],
   },
 ];
