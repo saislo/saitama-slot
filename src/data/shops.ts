@@ -262,6 +262,8 @@ export const shops: Shop[] = [
   { id: "arena-fujimino", name: "アリーナふじみ野", area: "県西", city: "富士見市", address: "埼玉県富士見市ふじみ野西1丁目22-6" },
   { id: "kotobuki-nakao", name: "コトブキプラス中尾", area: "県央", city: "さいたま市", address: "埼玉県さいたま市緑区中尾370-1" },
   { id: "uhauha-kaikan", name: "ウハ・ウハ会館", area: "県東", city: "白岡市", address: "埼玉県白岡市篠津716-1" },
+  { id: "aion-iruma", name: "アイオン入間", area: "県西", city: "入間市", address: "埼玉県入間市河原町1番7号 ダイゴビル1階", hours: "10:00〜22:45", machines: "パチンコ164台 / スロット129台", entry: "10:00 並び順", specialDays: ["3のつく日", "9のつく日"], rates: "パチンコ：4円 / 200円178玉\nパチスロ：1000円/46枚" },
+  { id: "inter-square", name: "インタースクエア", area: "県東", city: "さいたま市", address: "埼玉県さいたま市岩槻区加倉3-10-27", hours: "10:00〜22:30", machines: "パチンコ228台 / スロット165台", rates: "パチスロ：1000円/47枚" },
 ];
 
 export const shopById = Object.fromEntries(shops.map((s) => [s.id, s]));
