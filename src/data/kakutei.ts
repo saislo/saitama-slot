@@ -5,6 +5,43 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-11": [],
   "2026-12": [
     {
+      date: "2026-12-24",
+      flash: true,
+      rows: [
+        {
+          shopId: "garden-kasukabe",
+          topic: "月周年日・スロトレ調査団《エニグマ》",
+          marks: [
+            { machine: "戦国乙女5", emoji: "🦒", count: 2 },
+            { machine: "戦国乙女5", emoji: "🌈", count: 3 },
+            { machine: "Lカバネリ", emoji: "🦒", count: 3 },
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "Sカバネリ", emoji: "🌈", count: 1 },
+            { machine: "東京喰種", emoji: "🦒" },
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "リコリコ", emoji: "🏆" },
+            { machine: "リコリコ", emoji: "🥈" },
+            { machine: "攻殻機動隊", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "garden-kawaguchi-kitaharadai",
+          topic: "リニューアルオープン初日",
+          marks: [
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "モンハンライズ", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "megagarden-tokorozawa",
+          topic: "月周年日・両館新装開店3日目",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈", count: 1 },
+          ],
+        },
+      ],
+    },
+    {
       date: "2026-12-23",
       flash: true,
       rows: [
