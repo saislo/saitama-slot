@@ -33,7 +33,7 @@ export function Layout() {
   return (
     <>
       <header className="top">
-        <NavLink className="brand" to="/" end aria-label="埼スロ">
+        <NavLink className="brand" to="/" end aria-label="埼スロナビ">
           <SaisloWordmark />
         </NavLink>
         <nav className="desk-nav" aria-label="メインメニュー">

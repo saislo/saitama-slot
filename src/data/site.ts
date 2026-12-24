@@ -1,8 +1,8 @@
 import { todayJst } from "../lib/dates";
 
 export const SITE = {
-  name: "埼玉パチンコ・スロット徹底調査",
-  shortName: "埼玉徹底調査",
+  name: "埼スロナビ",
+  shortName: "埼スロナビ",
   xUrl: "https://x.com/toraena_",
   xHandle: "@toraena_",
   openChatUrl:
