@@ -16116,8 +16116,8 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/garden-higashiomiya-1.webp", thumb: "maps/garden-higashiomiya-1-thumb.webp", label: "フロアマップ 1F", kind: "upload", updated: "2026-12-23", width: 4961, height: 3508 },
-      { src: "maps/garden-higashiomiya-2.webp", thumb: "maps/garden-higashiomiya-2-thumb.webp", label: "フロアマップ 2F", kind: "upload", updated: "2026-12-23", width: 4960, height: 3508 },
+      { src: "maps/garden-higashiomiya-1.webp", thumb: "maps/garden-higashiomiya-1-thumb.webp", label: "フロアインフォメーション 1F（パチンコ・5円スロット）", kind: "upload", updated: "2026-12-24", width: 4096, height: 2892 },
+      { src: "maps/garden-higashiomiya-2.webp", thumb: "maps/garden-higashiomiya-2-thumb.webp", label: "フロアインフォメーション 2F（20円スロット）", kind: "upload", updated: "2026-12-24", width: 4096, height: 2892 },
     ],
   },
   {
