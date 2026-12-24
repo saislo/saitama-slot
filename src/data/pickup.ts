@@ -2880,6 +2880,17 @@ export const pickupReports: PickupReport[] = [
       "出典：みんレポ（https://min-repo.com/3547549/）",
     ],
   },
+  {
+    shopId: "duo-sengendai",
+    date: "2026-12-23",
+    topic: "スロレポ差枚データ",
+    avgDiff: -107,
+    notes: [
+      "平均G数 1,346",
+      "勝率 68/264",
+      "出典：スロレポ（https://www.slorepo.com/hall/242/）",
+    ],
+  },
 ];
 
 export function pickupOn(date: string) {
