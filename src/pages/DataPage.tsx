@@ -45,7 +45,7 @@ export function DataPage() {
 
   useEffect(() => {
     setOpen({});
-  }, [q]);
+  }, [q, date]);
 
   return (
     <div className="wrap wide data-page">
@@ -85,13 +85,14 @@ export function DataPage() {
       </div>
       {visible.length ? (
         <div className="reports">
-          {visible.map((r) => {
+          {visible.map((r, index) => {
             const shop = shopById[r.shopId];
-            const id = `d-${r.shopId}`;
+            const reportKey = `${r.date}-${r.shopId}-${index}`;
+            const id = `d-${reportKey}`;
             const autoOpen = machineOnlyMatch(r, nq);
-            const isOpen = r.shopId in open ? open[r.shopId] : autoOpen;
+            const isOpen = reportKey in open ? open[reportKey] : autoOpen;
             return (
-              <article className="post report" id={`s-${r.shopId}`} key={r.shopId}>
+              <article className="post report" id={`s-${reportKey}`} key={reportKey}>
                 <p className="post-area">
                   {shop?.area} {shop?.city}
                 </p>
@@ -128,7 +129,7 @@ export function DataPage() {
                     </dd>
                   </div>
                 </dl>
-                <button type="button" className="report-toggle" aria-expanded={isOpen} aria-controls={id} onClick={() => setOpen((s) => ({ ...s, [r.shopId]: !isOpen }))}>
+                <button type="button" className="report-toggle" aria-expanded={isOpen} aria-controls={id} onClick={() => setOpen((s) => ({ ...s, [reportKey]: !isOpen }))}>
                   <span>{isOpen ? "詳細を閉じる" : "タップで詳細を見る"}</span>
                   <i aria-hidden="true" />
                 </button>
