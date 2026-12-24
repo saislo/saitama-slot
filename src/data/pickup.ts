@@ -2891,6 +2891,38 @@ export const pickupReports: PickupReport[] = [
       "出典：スロレポ（https://www.slorepo.com/hall/242/）",
     ],
   },
+  {
+    shopId: "mega-koshigaya",
+    date: "2026-12-23",
+    topic: "旧イベント日 （3のつく日）",
+    machines: [
+      { name: "L牙狼 闇を照らす者", detail: "平均+5,440枚・勝率1/3" },
+      { name: "スロット ワールドダイスター", detail: "平均+2,677枚・勝率2/3" },
+      { name: "沖ドキ！BLACK", detail: "平均+1,357枚・勝率2/3" },
+    ],
+    tails: [null, null, null, null, null, null, 43, 20, 94, null, null],
+    notes: [
+      "平均G数 2,413",
+      "勝率 228/668",
+      "出典：みんレポ（https://min-repo.com/3547636/）",
+    ],
+  },
+  {
+    shopId: "megagaia-iwatsuki",
+    date: "2026-12-23",
+    topic: "旧イベント日 （3のつく日）",
+    machines: [
+      { name: "L聖闘士星矢 黄金十二宮", detail: "平均+4,520枚・勝率3/4" },
+      { name: "Lパチスロ ゴジラ対エヴァンゲリオン2", detail: "平均+1,966枚・勝率3/5" },
+      { name: "スマスロ モンスターハンターライズ", detail: "平均+1,501枚・勝率3/7" },
+    ],
+    tails: [null, 191, null, null, null, null, null, 6, null, null, null],
+    notes: [
+      "平均G数 2,672",
+      "勝率 231/714",
+      "出典：みんレポ（https://min-repo.com/3547634/）",
+    ],
+  },
 ];
 
 export function pickupOn(date: string) {
