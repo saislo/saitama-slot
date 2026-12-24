@@ -1,5 +1,5 @@
 // P-WORLD（ピーワールド）埼玉の各店舗ページから取得した島図・設置構成データ。
-// 取得日: 2026-12-22（69店）、2026-12-23（追加164店）。数値・機種名・URLは P-WORLD 掲載内容をそのまま使用（未掲載の項目は省略）。
+// 取得日: 2026-12-22（69店）、2026-12-23（追加164店）、2026-12-24（島図追加29店）。数値・機種名・URLは P-WORLD 掲載内容をそのまま使用（未掲載の項目は省略）。
 import type { PworldShopMap } from "./types";
 
 export const PWORLD_CHECKED = "2026-12-22";
@@ -11018,7 +11018,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "新ハナビ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/arena-okegawa-1.webp", thumb: "maps/arena-okegawa-1-thumb.webp", label: "パチンコフロアマップ", kind: "upload", updated: "2026-12-24", width: 893, height: 545 },
+    ],
   },
   {
     shopId: "grandota-niiza",
@@ -11915,7 +11917,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "新ハナビ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/sap-gamo-1.webp", thumb: "maps/sap-gamo-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-24", width: 640, height: 452 },
+      { src: "maps/sap-gamo-2.webp", thumb: "maps/sap-gamo-2-thumb.webp", label: "スロット フロアインフォメーション（5スロ）", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "nijinomachi-kawaguchi",
@@ -11994,7 +11999,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "シャア専用パチスロ 逆襲の赤い彗星", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/nijinomachi-kawaguchi-1.webp", thumb: "maps/nijinomachi-kawaguchi-1-thumb.webp", label: "パチンコ フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 432 },
+      { src: "maps/nijinomachi-kawaguchi-2.webp", thumb: "maps/nijinomachi-kawaguchi-2-thumb.webp", label: "スロット フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 432 },
+    ],
   },
   {
     shopId: "jalan-wakaba",
@@ -12136,7 +12144,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "パチスロ 炎炎ノ消防隊", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/jalan-wakaba-1.webp", thumb: "maps/jalan-wakaba-1-thumb.webp", label: "フロアMAP", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "toho-kawagoe",
@@ -12249,7 +12259,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "SLOT劇場版魔法少女まどか☆マギカ[新編]叛逆の物語", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/toho-kawagoe-1.webp", thumb: "maps/toho-kawagoe-1-thumb.webp", label: "パチンコ エリアガイド", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+      { src: "maps/toho-kawagoe-2.webp", thumb: "maps/toho-kawagoe-2-thumb.webp", label: "スロット エリアガイド", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "concert-ageo",
@@ -12362,7 +12375,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Lパチスロ 炎炎ノ消防隊", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/concert-ageo-1.webp", thumb: "maps/concert-ageo-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 453 },
+    ],
   },
   {
     shopId: "das-warabi",
@@ -12490,7 +12505,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "SLOT劇場版 魔法少女まどか☆マギカ[前編]始まりの物語/[後編]永遠の物語", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/das-warabi-1.webp", thumb: "maps/das-warabi-1-thumb.webp", label: "フロアガイド", kind: "upload", updated: "2026-12-24", width: 640, height: 904 },
+    ],
   },
   {
     shopId: "parlor-ex-namegawa",
@@ -12647,7 +12664,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ 獣王", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/concert-kitaurawa-1.webp", thumb: "maps/concert-kitaurawa-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-24", width: 706, height: 1000 },
+    ],
   },
   {
     shopId: "lacarta-omiya-honten",
@@ -12857,7 +12876,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ウルトラミラクルジャグラー", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/newyork-saitama-1.webp", thumb: "maps/newyork-saitama-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-24", width: 640, height: 905 },
+    ],
   },
   {
     shopId: "jalan-takesato",
@@ -12951,7 +12972,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロモンキーターンV", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/jalan-takesato-1.webp", thumb: "maps/jalan-takesato-1-thumb.webp", label: "フロアMAP", kind: "upload", updated: "2026-12-24", width: 640, height: 917 },
+    ],
   },
   {
     shopId: "chinjara-kaikan",
@@ -13310,7 +13333,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ファミスタ回胴版!!", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/mobius-nishikawaguchi-1.webp", thumb: "maps/mobius-nishikawaguchi-1-thumb.webp", label: "施設案内（店内配置図）", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "skyplaza-oi",
@@ -13648,7 +13673,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "押忍!番長ZERO", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/jamfriend-asaka-1.webp", thumb: "maps/jamfriend-asaka-1-thumb.webp", label: "店内配置図", kind: "upload", updated: "2026-12-24", width: 640, height: 446 },
+    ],
   },
   {
     shopId: "nijinomachi-kitamoto",
@@ -13752,7 +13779,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Sキャッツ・アイ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/nijinomachi-kitamoto-1.webp", thumb: "maps/nijinomachi-kitamoto-1-thumb.webp", label: "パチンコ フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 431 },
+      { src: "maps/nijinomachi-kitamoto-2.webp", thumb: "maps/nijinomachi-kitamoto-2-thumb.webp", label: "スロット フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 431 },
+    ],
   },
   {
     shopId: "newhikari-honten",
@@ -15140,7 +15170,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "パチスロ バイオハザード7 レジデント イービル", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/savezone-gyoda-1.webp", thumb: "maps/savezone-gyoda-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-24", width: 640, height: 453 },
+    ],
   },
   {
     shopId: "ichibankan-ageo",
@@ -16647,7 +16679,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "アレックス ブライト", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/lacarta-urawa-1.webp", thumb: "maps/lacarta-urawa-1-thumb.webp", label: "店内配置図（12/22〜 新台入替）", kind: "upload", updated: "2026-12-24", width: 860, height: 1215 },
+    ],
   },
   {
     shopId: "garden-yonohonmachi",
@@ -16885,7 +16919,11 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L 東京喰種", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/wing-castle-1.webp", thumb: "maps/wing-castle-1-thumb.webp", label: "フロアインフォメーション（1F）", kind: "upload", updated: "2026-12-24", width: 780, height: 551 },
+      { src: "maps/wing-castle-2.webp", thumb: "maps/wing-castle-2-thumb.webp", label: "フロアインフォメーション（1F）", kind: "upload", updated: "2026-12-24", width: 780, height: 551 },
+      { src: "maps/wing-castle-3.webp", thumb: "maps/wing-castle-3-thumb.webp", label: "フロアインフォメーション（2F）", kind: "upload", updated: "2026-12-24", width: 780, height: 551 },
+    ],
   },
   {
     shopId: "kotobuki-agemine",
@@ -17395,7 +17433,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "S黄門ちゃま喝2", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/ichibankan-uchitani-1.webp", thumb: "maps/ichibankan-uchitani-1-thumb.webp", label: "店内配置図", kind: "upload", updated: "2026-12-24", width: 600, height: 842 },
+    ],
   },
   {
     shopId: "asaka-uno",
@@ -17958,7 +17998,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ 新鬼武者3", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/mgm-urawa-1.webp", thumb: "maps/mgm-urawa-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 453 },
+    ],
   },
   {
     shopId: "arena-bijogi",
@@ -18360,7 +18402,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "マジカルハロウィン~Trick or Treat!~", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/bellcity-minamiurawa-1.webp", thumb: "maps/bellcity-minamiurawa-1-thumb.webp", label: "フロアマップ1F", kind: "upload", updated: "2026-12-24", width: 842, height: 1190 },
+      { src: "maps/bellcity-minamiurawa-2.webp", thumb: "maps/bellcity-minamiurawa-2-thumb.webp", label: "フロアマップ2F", kind: "upload", updated: "2026-12-24", width: 842, height: 1190 },
+    ],
   },
   {
     shopId: "maruki-toda",
@@ -18591,7 +18636,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "麻雀格闘倶楽部参", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/slotking-minamiurawa-1.webp", thumb: "maps/slotking-minamiurawa-1-thumb.webp", label: "フロアマップ（1F）", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+      { src: "maps/slotking-minamiurawa-2.webp", thumb: "maps/slotking-minamiurawa-2-thumb.webp", label: "フロアマップ（2F）", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "scorpion-shiki",
@@ -18645,7 +18693,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "麻雀格闘倶楽部参", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/scorpion-shiki-1.webp", thumb: "maps/scorpion-shiki-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 900, height: 636 },
+    ],
   },
   {
     shopId: "super-yumeland",
@@ -19848,7 +19898,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "新ハナビ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/mu-soka-1.webp", thumb: "maps/mu-soka-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 452 },
+    ],
   },
   {
     shopId: "megagaia-iwatsuki",
@@ -20325,7 +20377,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "L 東京喰種", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/concert-iwatsuki-1.webp", thumb: "maps/concert-iwatsuki-1-thumb.webp", label: "店内案内図", kind: "upload", updated: "2026-12-24", width: 700, height: 495 },
+      { src: "maps/concert-iwatsuki-2.webp", thumb: "maps/concert-iwatsuki-2-thumb.webp", label: "店内案内図", kind: "upload", updated: "2026-12-24", width: 640, height: 453 },
+    ],
   },
   {
     shopId: "jandelno-kuki",
@@ -20489,7 +20544,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロバジリスク~甲賀忍法帖~絆2 天膳 BLACK EDITION", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/tiara-hasuda-1.webp", thumb: "maps/tiara-hasuda-1-thumb.webp", label: "FLOOR INFORMATION", kind: "upload", updated: "2026-12-24", width: 640, height: 906 },
+    ],
   },
   {
     shopId: "friend-kuki",
@@ -21633,7 +21690,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "パチスロ武装神姫", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/bonbon-edogawa-1.webp", thumb: "maps/bonbon-edogawa-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 645, height: 455 },
+    ],
   },
   {
     shopId: "uchimaki-yumeland",
@@ -24143,7 +24202,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロバジリスク~甲賀忍法帖~絆2 天膳 BLACK EDITION", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/arena-tsuruse-1.webp", thumb: "maps/arena-tsuruse-1-thumb.webp", label: "ぱちんこレイアウト", kind: "upload", updated: "2026-12-24", width: 600, height: 450 },
+      { src: "maps/arena-tsuruse-2.webp", thumb: "maps/arena-tsuruse-2-thumb.webp", label: "スロットレイアウト", kind: "upload", updated: "2026-12-24", width: 600, height: 545 },
+    ],
   },
   {
     shopId: "gopla-shintokorozawa",
@@ -25192,7 +25254,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ北斗の拳", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/lacarta-tsurugashima777-1.webp", thumb: "maps/lacarta-tsurugashima777-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 650, height: 919 },
+    ],
   },
   {
     shopId: "towers-sayamagaoka",
@@ -26036,7 +26100,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ニューパルサーDX3", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/bellcity-higashimatsuyama-1.webp", thumb: "maps/bellcity-higashimatsuyama-1-thumb.webp", label: "フロアマップ", kind: "upload", updated: "2026-12-24", width: 640, height: 562 },
+    ],
   },
   {
     shopId: "ota-sayama-pachinko",
@@ -26223,7 +26289,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ファンキージャグラー2", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/newcrown-kawagoe1-1.webp", thumb: "maps/newcrown-kawagoe1-1-thumb.webp", label: "1Fパチンコインフォメーション", kind: "upload", updated: "2026-12-24", width: 640, height: 905 },
+      { src: "maps/newcrown-kawagoe1-2.webp", thumb: "maps/newcrown-kawagoe1-2-thumb.webp", label: "1Fパチンココーナー（スロット配置）", kind: "upload", updated: "2026-12-24", width: 640, height: 905 },
+    ],
   },
   {
     shopId: "ichibankan-kawagoe-fujimino",
