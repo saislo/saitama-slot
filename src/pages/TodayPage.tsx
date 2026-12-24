@@ -148,7 +148,7 @@ export function TodayPage({ date, past = false }: { date?: string; past?: boolea
         <div className="bento">
           <Link className="bento-card bento-main" to="/kakutei">
             <small>確認済みレポート</small>
-            <b>確定報告❤︎</b>
+            <b>確定報告はこちら</b>
             <span>設定示唆とユーザー報告</span>
           </Link>
         </div>
