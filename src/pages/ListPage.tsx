@@ -2,13 +2,18 @@ import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { eventsByDate, listedDates } from "../data/events";
 import { shopById } from "../data/shops";
-import { daysInMonth, mdw, norm, startWeekday } from "../lib/dates";
+import { daysInMonth, defaultListedMonth, mdw, norm, startWeekday } from "../lib/dates";
 
 const MONTHS = ["2027-01", "2026-12", "2026-11", "2026-10"];
 
+function initialMonthIndex() {
+  const idx = MONTHS.indexOf(defaultListedMonth(MONTHS));
+  return idx >= 0 ? idx : 0;
+}
+
 export function ListPage() {
   const [q, setQ] = useState("");
-  const [monthIdx, setMonthIdx] = useState(0);
+  const [monthIdx, setMonthIdx] = useState(initialMonthIndex);
   const ym = MONTHS[monthIdx];
   const [y, m] = ym.split("-").map(Number);
 

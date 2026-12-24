@@ -9,6 +9,23 @@ export function todayJst(now = new Date()) {
   return `${y}-${m}-${d}`;
 }
 
+/** Calendar month in JST as `YYYY-MM`. Independent of the top page's 21:00 next-day switch. */
+export function currentMonthJst(now = new Date()) {
+  return todayJst(now).slice(0, 7);
+}
+
+/**
+ * Default month for a listed `YYYY-MM` set: current month if present,
+ * otherwise the latest month `<= currentMonth`, otherwise the nearest later month.
+ */
+export function defaultListedMonth(months: readonly string[], currentMonth = currentMonthJst()) {
+  if (months.includes(currentMonth)) return currentMonth;
+  const notAfter = months.filter((ym) => ym <= currentMonth);
+  if (notAfter.length) return notAfter.reduce((latest, ym) => (ym > latest ? ym : latest));
+  if (!months.length) return currentMonth;
+  return months.reduce((earliest, ym) => (ym < earliest ? ym : earliest));
+}
+
 export function msUntilNextJstMidnight(now = new Date()) {
   const jst = new Date(now.getTime() + JST_OFFSET_MS);
   const nextMidnightUtc =
