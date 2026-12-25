@@ -66,8 +66,31 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "maruhan-fukaya",
           topic: "渋沢が行く！・5のつく日",
           marks: [
-            { machine: "GOD", emoji: "🏆", note: "🥈▶🏆昇格" },
+            { machine: "GOD", emoji: "🌈", count: 1, note: "🥈▶🏆▶🌈昇格" },
             { machine: "GOD", emoji: "🎇", note: "🥉▶🥈▶🎇昇格" },
+          ],
+        },
+        {
+          shopId: "garden-kitatoda",
+          marks: [
+            { machine: "マギレコ", emoji: "🌈", count: 5, note: "全" },
+            { machine: "炎炎2", emoji: "🦒", count: 1 },
+            { machine: "東京喰種", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "garden-higashiurawa",
+          marks: [
+            { machine: "マギレコ", emoji: "🌈", count: 1 },
+            { machine: "マギレコ", emoji: "🦒", count: 1 },
+            { machine: "バジリスク4", emoji: "🌈", count: 1 },
+            { machine: "炎炎2", emoji: "🦒", count: 1 },
+            { machine: "番長番付", emoji: "🦒", count: 1 },
+            { machine: "SBJ", emoji: "🦒", count: 1 },
+            { machine: "東京喰種", emoji: "🦒", count: 1 },
+            { machine: "Lカバネリ", emoji: "🦒", count: 1 },
+            { machine: "戦国乙女5", emoji: "🦒", count: 1 },
+            { machine: "ワールドダイスター", emoji: "🦒", count: 1 },
           ],
         },
       ],
