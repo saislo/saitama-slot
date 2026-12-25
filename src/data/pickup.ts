@@ -2,6 +2,20 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-kawagoe",
+    date: "2026-12-24",
+    topic: "0・4の付く日（BIG FoFo / 神威の極🔰）",
+    pickupRate: "10.5%",
+    pickupCount: "49/467",
+    machines: [
+      { name: "L炎炎ノ消防隊2", detail: "前日全台マイナスからの据え置き示唆" },
+      { name: "ミスタージャグラー", detail: "店長X示唆「コンニャク→コン→コンたろ」" },
+      { name: "ゴーゴージャグラー3", detail: "注目並び（840〜843番台）" },
+      { name: "4台並び", detail: "6本以上" },
+    ],
+    notes: ["出典：スロinfo埼玉・スロイベ関東"],
+  },
+  {
     shopId: "daiichi-sayama",
     date: "2026-12-24",
     topic: "みんレポ差枚データ",
