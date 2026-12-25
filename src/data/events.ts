@@ -349,6 +349,12 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "kitakoshigaya-uno", tags: [{ cat: "event", text: "雷鳴の極" }] },
     { shopId: "daiichi-mizuhodai", tags: [{ cat: "event", text: "わんだふる" }] },
     { shopId: "daiichi-yashio", tags: [{ cat: "event", text: "パチエース取材魚群探査" }] },
+    { shopId: "lacarta-sayama", tags: [{ cat: "visit", text: "シータ来店" }] },
+    { shopId: "peark-kasukabe", tags: [{ cat: "event", text: "来店取材" }] },
+    { shopId: "garden-kitaasaka", tags: [{ cat: "visit", text: "ナナメ来店" }] },
+    { shopId: "maruhan-washimiya", tags: [{ cat: "event", text: "最後尾からの逆襲取材" }] },
+    { shopId: "daiichi-nishiurawa", tags: [{ cat: "event", text: "暴凶星インパクト" }] },
+    { shopId: "daiichi-sakado-nissai", tags: [{ cat: "event", text: "クラフトアニマル取材" }] },
   ],
   "2026-12-26": [
     { shopId: "das-warabi", tags: [{ cat: "event", text: "エースプロ総力取材" }] },
@@ -453,6 +459,9 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "smartgarden-musashiurawa", tags: [{ cat: "renew", text: "リニューアルオープン2日目" }, { cat: "other", text: "店長X更新" }] },
     { shopId: "concert-kitaurawa", tags: [{ cat: "anniv", text: "周年日" }] },
     { shopId: "lacarta-omiya", tags: [{ cat: "event", text: "夢羽かなえ&ゴブリン登場" }, { cat: "other", text: "6の付く日" }] },
+    { shopId: "arena-bijogi", tags: [{ cat: "visit", text: "ヤッシー取材来店" }] },
+    { shopId: "ichibankan-ageo", tags: [{ cat: "event", text: "真骨頂-極-取材" }] },
+    { shopId: "niraku-kounosu-nakai", tags: [{ cat: "event", text: "スロッター×ワールド" }] },
   ],
   "2026-12-25": [
     { shopId: "grandgarden-ageo", lottery: "452", tags: [{ cat: "renew", text: "Wグランドオープン" }, { cat: "other", text: "りっちらんど上尾からリニューアル・10時OPEN予定・総台数1000台（新規会員登録12/24まで）" }] },
@@ -531,7 +540,8 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "mgm-urawa", tags: [{ cat: "event", text: "ウラワA式来店取材" }, { cat: "event", text: "スロ金" }] },
     { shopId: "garden-higashiurawa", lottery: "70", tags: [{ cat: "event", text: "のうてんきの挑戦" }, { cat: "renew", text: "スロット増台" }] },
     { shopId: "maruhan-tokorozawa", lottery: "62", tags: [{ cat: "other", text: "抽選人数報告" }] },
-    { shopId: "daiichi-kasumigaseki", tags: [{ cat: "visit", text: "わいぴょん来店" }] },
+    { shopId: "daiichi-kasumigaseki", lottery: "31", tags: [{ cat: "visit", text: "わいぴょん来店" }] },
+    { shopId: "daiichi-sakado", lottery: "81", tags: [{ cat: "event", text: "これが、俺等の安心感" }] },
   ],
   "2026-12-24": [
     { shopId: "towers-okegawa", tags: [{ cat: "anniv", text: "周年日（2010年グランドオープン）" }] },
