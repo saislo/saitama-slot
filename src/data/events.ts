@@ -459,7 +459,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "gordon-nishikawaguchi", tags: [{ cat: "event", text: "推し機種ガチ取材" }, { cat: "event", text: "GOKUNETSU（極熱）" }, { cat: "event", text: "S級ホール調査-黒-" }] },
     { shopId: "inter-square", tags: [{ cat: "anniv", text: "周年日" }] },
     { shopId: "maruhan-kawaguchi", tags: [{ cat: "visit", text: "ワロス来店実践" }, { cat: "day", text: "5のつく日" }, { cat: "other", text: "誕生日記念日まつわり" }] },
-    { shopId: "garden-kitatoda", tags: [{ cat: "visit", text: "天草覇道ホール応援団来店" }, { cat: "renew", text: "1Fフロア新装開店" }] },
+    { shopId: "garden-kitatoda", lottery: "78", tags: [{ cat: "visit", text: "天草覇道ホール応援団来店" }, { cat: "renew", text: "1Fフロア新装開店" }] },
     { shopId: "garden-kasukabe", tags: [{ cat: "event", text: "スロトレ調査団《エニグマ》" }, { cat: "visit", text: "司芭扶来店実践" }] },
     { shopId: "grandgarden-yashio", tags: [{ cat: "event", text: "シャルアワード取材【栄光の宴】" }, { cat: "other", text: "オクトパスデー" }, { cat: "visit", text: "グランド応援女子G💚来店" }, { cat: "event", text: "玉道場" }] },
     { shopId: "lg-satte", tags: [{ cat: "renew", text: "リニューアル（1日目）" }, { cat: "event", text: "カワサキカオリのスロレポ煌" }] },

@@ -13,7 +13,17 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "Wグランドオープン",
           marks: [
             { machine: "モンハンライズ", emoji: "🦒" },
-            { machine: "モンハンライズ", emoji: "🌈", note: "朝カス" },
+            { machine: "モンハンライズ", emoji: "🌈", count: 2, note: "朝カス" },
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "バジリスク4", emoji: "🌈" },
+            { machine: "真打吉宗", emoji: "🏆" },
+          ],
+        },
+        {
+          shopId: "maruhan-kiyokawa",
+          topic: "周年日",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈" },
           ],
         },
       ],
