@@ -37,6 +37,12 @@ body {
   line-height: 1.6;
   padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px));
 }
+main,
+.foot {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
 a { color: var(--blue); }
 [hidden] { display: none !important; }
 button { font: inherit; color: inherit; cursor: pointer; }
@@ -542,11 +548,11 @@ ul.plain { list-style: none; margin: 0; padding: 8px 14px; display: grid; gap: 4
 .pw-modal-tools { display: flex; gap: 8px; margin-top: 6px; }
 .pw-modal-tools .chip { font-size: 12px; }
 
-/* 雪景色：淡い紙面でも見える氷色の粒。外すときはこのブロックと Snowfall を削除 */
+/* 雪景色：紙面の余白だけに見せる。カードやボタンより後ろ。外すときはこのブロックと Snowfall を削除 */
 .snow {
   position: fixed;
   inset: 0;
-  z-index: 15;
+  z-index: 0;
   overflow: hidden;
   pointer-events: none;
   contain: paint;

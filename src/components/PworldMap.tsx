@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import type { PworldMapImage, PworldShopMap } from "../data/types";
 import { shopName } from "../data/shops";
 
@@ -110,7 +111,7 @@ export function MapImageModal({ viewer, onClose, onIndex }: { viewer: Viewer; on
 
 function ModalBody({ viewer, img, name, onClose, onIndex }: { viewer: NonNullable<Viewer>; img: PworldMapImage; name: string; onClose: () => void; onIndex: (i: number) => void }) {
   const [zoom, setZoom] = useState(false);
-  return (
+  return createPortal(
     <div className="map-modal pw-modal" role="dialog" aria-modal="true" aria-label={`${name} の島図拡大`} onClick={onClose}>
       <div className="map-modal-card pw-modal-card" onClick={(e) => e.stopPropagation()}>
         <div className="pw-modal-head">
@@ -149,7 +150,8 @@ function ModalBody({ viewer, img, name, onClose, onIndex }: { viewer: NonNullabl
           </button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
