@@ -5,7 +5,6 @@ import { relDay } from "../lib/dates";
 import { useHomeDateJst } from "../lib/homeDate";
 import { Icons } from "./Icons";
 import { SaisloMark, SaisloWordmark } from "./SaisloMark";
-import { Snowfall } from "./Snowfall";
 
 const tabs = [
   { to: "/", label: "本日", icon: Icons.today, end: true },
@@ -33,7 +32,6 @@ export function Layout() {
 
   return (
     <>
-      <Snowfall />
       <header className="top">
         <NavLink className="brand" to="/" end aria-label="埼スロナビ">
           <SaisloWordmark />
