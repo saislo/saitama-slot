@@ -5,6 +5,20 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-11": [],
   "2026-12": [
     {
+      date: "2026-12-25",
+      flash: true,
+      rows: [
+        {
+          shopId: "grandgarden-ageo",
+          topic: "Wグランドオープン",
+          marks: [
+            { machine: "モンハンライズ", emoji: "🦒" },
+            { machine: "モンハンライズ", emoji: "🌈", note: "朝カス" },
+          ],
+        },
+      ],
+    },
+    {
       date: "2026-12-24",
       flash: true,
       rows: [
@@ -46,6 +60,11 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "まほあこ", emoji: "🌈" },
             { machine: "まほあこ", emoji: "🦒" },
             { machine: "マギレコ", emoji: "🌈" },
+            { machine: "マギレコ", emoji: "🦒" },
+            { machine: "番長番付", emoji: "🦒" },
+            { machine: "カバネリ海門", emoji: "🦒" },
+            { machine: "東リベ", emoji: "🦒" },
+            { machine: "牙狼", emoji: "🦒" },
           ],
         },
         {
@@ -67,6 +86,31 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "L炎炎2", emoji: "🦒", count: 1 },
             { machine: "L炎炎2", emoji: "🌈", count: 1 },
             { machine: "GOD", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "daiichi-sakado",
+          marks: [
+            { machine: "SAO PB", emoji: "🌈" },
+            { machine: "SAO PB", emoji: "🦒", count: 4 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 2 },
+            { machine: "カバネリ海門", emoji: "🦒", count: 2 },
+            { machine: "スト6", emoji: "🌈" },
+            { machine: "スト6", emoji: "🦒", count: 2 },
+            { machine: "GOD", emoji: "🌈" },
+            { machine: "GOD", emoji: "🦒" },
+            { machine: "真打吉宗", emoji: "🦒", count: 2 },
+            { machine: "バイオRE3", emoji: "🦒" },
+            { machine: "天膳", emoji: "🦒" },
+            { machine: "モンハンSB", emoji: "🦒" },
+            { machine: "防振り", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "ageo-uno",
+          topic: "④の付く日・パチンコ新台入替初日（抽選37人）",
+          marks: [
+            { machine: "LBタコスロ", emoji: "🌈", note: "全" },
           ],
         },
       ],
