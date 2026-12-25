@@ -2,6 +2,16 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "daiichi-sayama",
+    date: "2026-12-24",
+    topic: "みんレポ差枚データ",
+    notes: [
+      "平均G数 2,036",
+      "勝率 31/109",
+      "出典：みんレポ（https://min-repo.com/3549314/）",
+    ],
+  },
+  {
     shopId: "yasuda-misato",
     date: "2026-12-24",
     topic: "みんレポ差枚データ",
