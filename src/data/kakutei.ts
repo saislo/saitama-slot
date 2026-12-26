@@ -28,17 +28,6 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           ],
         },
         {
-          shopId: "maruhan-kamisato",
-          topic: "ナインピース発表台",
-          marks: [
-            { machine: "Sアイム", emoji: "", note: "発表台" },
-            { machine: "ネオアイム", emoji: "", note: "発表台" },
-            { machine: "ヴヴヴ2", emoji: "", note: "発表台" },
-            { machine: "東京喰種", emoji: "", note: "12:20公開" },
-            { machine: "Lカバネリ", emoji: "", note: "12:28公開" },
-          ],
-        },
-        {
           shopId: "grandgarden-yashio",
           topic: "カワムラタマシイレボリューション",
           marks: [
@@ -78,6 +67,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "ぱちタウンエンジェルス通常稼働",
           marks: [
             { machine: "スマパチファントムバレット", emoji: "🦓" },
+            { machine: "SAO", emoji: "🦒" },
           ],
         },
         {
