@@ -67,6 +67,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "ぱちタウンエンジェルス通常稼働",
           marks: [
             { machine: "スマパチファントムバレット", emoji: "🦓" },
+            { machine: "SAO", emoji: "🦒" },
           ],
         },
         {
