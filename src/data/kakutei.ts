@@ -47,6 +47,8 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "Lディスク", emoji: "🌈", count: 1 },
             { machine: "異世界かるてっと", emoji: "🌈", count: 1 },
             { machine: "Lカバネリ", emoji: "🦒" },
+            { machine: "リコリコ", emoji: "🌈" },
+            { machine: "インデックス2", emoji: "🏆" },
           ],
         },
         {
@@ -54,6 +56,35 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "店長就任日（今年ラスト）",
           marks: [
             { machine: "ヴヴヴ2", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "daiei-washimiya",
+          topic: "ダイエーフェニックス・リニューアルオープン2日目",
+          marks: [
+            { machine: "LBエヴァ", emoji: "🌈", count: 3, note: "全" },
+          ],
+        },
+        {
+          shopId: "megagarden-tokorozawa",
+          topic: "格付けスピリッツ・神谷玲子来店",
+          marks: [
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "SAO", emoji: "🏆", count: 1 },
+          ],
+        },
+        {
+          shopId: "newasahi-higashimatsuyama",
+          topic: "ぱちタウンエンジェルス通常稼働",
+          marks: [
+            { machine: "スマパチファントムバレット", emoji: "🦓" },
+          ],
+        },
+        {
+          shopId: "maruhan-kiyokawa",
+          topic: "ネガポジゴリラ・店長就任日",
+          marks: [
+            { machine: "カバネリ", emoji: "🌈" },
           ],
         },
       ],
@@ -605,7 +636,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
 };
 
 export const SETTING6 = new Set(["🌈"]);
-export const SETTING5 = new Set(["🦒", "🐸", "🎇", "🍁", "⚡️", "🍀"]);
+export const SETTING5 = new Set(["🦒", "🐸", "🎇", "🍁", "⚡️", "🍀", "🦓"]);
 export const SETTING4 = new Set(["🏆", "🥇", "🥈"]);
 
 export function markClass(emoji: string) {
