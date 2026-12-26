@@ -2,6 +2,28 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "mizuhodai-uno",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -110,
+    notes: [
+      "平均G数 2,671",
+      "勝率 94/279",
+      "出典：スロレポ（https://www.slorepo.com/hall/254/）",
+    ],
+  },
+  {
+    shopId: "kitaageo-uno",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -100,
+    notes: [
+      "平均G数 936",
+      "勝率 40/164",
+      "出典：スロレポ（https://www.slorepo.com/hall/1119/）",
+    ],
+  },
+  {
     shopId: "lacarta-omiya-honten",
     date: "2026-12-25",
     topic: "みんレポ差枚データ",
