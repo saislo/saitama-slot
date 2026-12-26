@@ -52,6 +52,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "ダイエーフェニックス・リニューアルオープン2日目",
           marks: [
             { machine: "LBエヴァ", emoji: "🌈", count: 3, note: "全" },
+            { machine: "カバネリ海門", emoji: "🌈" },
+            { machine: "真打吉宗", emoji: "🌈" },
+            { machine: "ミリオンゴッド", emoji: "🌈" },
+            { machine: "SAOⅡ", emoji: "🌈" },
+            { machine: "とある2", emoji: "🌈" },
+            { machine: "エウレカ", emoji: "🌈" },
           ],
         },
         {
