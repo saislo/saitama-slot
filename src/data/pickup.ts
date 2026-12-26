@@ -987,6 +987,25 @@ export const pickupReports: PickupReport[] = [
     ],
   },
   {
+    shopId: "inter-square",
+    date: "2026-12-25",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ バジリスク～甲賀忍法帖～Ⅳ", detail: "◯（優秀機種）" },
+      { name: "スマスロ ミリオンゴッド-神々の軌跡-", detail: "▲（注目機種）" },
+    ],
+    notes: ["出典：みんレポ"],
+  },
+  {
+    shopId: "arena-okegawa",
+    date: "2026-12-25",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロモンキーターンV", detail: "▲（注目機種）" },
+    ],
+    notes: ["出典：みんレポ"],
+  },
+  {
     shopId: "maruhan-kawagoe",
     date: "2026-12-24",
     topic: "0・4の付く日（BIG FoFo / 神威の極🔰）",
