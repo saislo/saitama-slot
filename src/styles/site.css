@@ -408,6 +408,7 @@ ul.plain { list-style: none; margin: 0; padding: 8px 14px; display: grid; gap: 4
 .kak-chips > .k6 { border-color: #8fd600; background: #f3f8e4; color: #3f6212; }
 .kak-chips > .k5 { border-color: #fda4af; background: #fff1f2; color: #9f1239; }
 .kak-chips > .k4 { border-color: #fde68a; background: #fffbeb; color: #92400e; }
+.kak-chips > .k-ann { border-color: #cbd5e1; background: #f8fafc; color: #334155; }
 .kak-chips small { font-weight: 900; }
 
 .kak-report { margin: 18px 0 12px; background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
