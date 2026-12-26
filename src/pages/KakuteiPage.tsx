@@ -73,6 +73,7 @@ export function KakuteiPage() {
         const counts: Record<string, number> = {};
         day.rows.forEach((row) =>
           row.marks.forEach((mk) => {
+            if (!mk.emoji) return;
             counts[mk.emoji] = (counts[mk.emoji] || 0) + (mk.count ?? 1);
           }),
         );

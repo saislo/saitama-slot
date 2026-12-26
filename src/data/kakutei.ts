@@ -5,6 +5,42 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-11": [],
   "2026-12": [
     {
+      date: "2026-12-26",
+      flash: true,
+      rows: [
+        {
+          shopId: "ichibankan-higashitokorozawa",
+          topic: "大改装オープン",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "grandgarden-ageo",
+          topic: "グランドオープン2日目",
+          marks: [
+            { machine: "ゴッドイーター", emoji: "🌈", count: 3, note: "全" },
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "Lカバネリ", emoji: "🌈" },
+            { machine: "マギレコ", emoji: "🌈" },
+            { machine: "シェイク", emoji: "🌈" },
+            { machine: "戦国乙女5", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "maruhan-kamisato",
+          topic: "ナインピース発表台",
+          marks: [
+            { machine: "Sアイム", emoji: "", note: "発表台" },
+            { machine: "ネオアイム", emoji: "", note: "発表台" },
+            { machine: "ヴヴヴ2", emoji: "", note: "発表台" },
+            { machine: "東京喰種", emoji: "", note: "12:20公開" },
+            { machine: "Lカバネリ", emoji: "", note: "12:28公開" },
+          ],
+        },
+      ],
+    },
+    {
       date: "2026-12-25",
       flash: true,
       rows: [
@@ -555,6 +591,7 @@ export const SETTING5 = new Set(["🦒", "🐸", "🎇", "🍁", "⚡️", "🍀
 export const SETTING4 = new Set(["🏆", "🥇", "🥈"]);
 
 export function markClass(emoji: string) {
+  if (!emoji) return "k-ann";
   if (SETTING6.has(emoji)) return "k6";
   if (SETTING5.has(emoji)) return "k5";
   return "k4";
