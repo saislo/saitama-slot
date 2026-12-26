@@ -17,12 +17,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         },
         {
           shopId: "grandgarden-ageo",
-          topic: "グランドオープン2日目",
+          topic: "グランドオープン2日目・山佐3台3機種全🌈・喰種列全・666/888番台連日🌈",
           marks: [
             { machine: "ゴッドイーター", emoji: "🌈", count: 3, note: "全・朝カス" },
             { machine: "SBJ", emoji: "🌈", count: 3, note: "全" },
             { machine: "ゼーガペイン", emoji: "🌈", count: 3, note: "全" },
-            { machine: "東京喰種", emoji: "🌈", count: 5, note: "列全" },
+            { machine: "東京喰種", emoji: "🌈", count: 5, note: "列全・666番台連日" },
             { machine: "東京喰種", emoji: "🦒", count: 2 },
             { machine: "東京喰種", emoji: "🏆", count: 3 },
             { machine: "戦国乙女5", emoji: "🌈", count: 2 },
@@ -45,7 +45,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "聖闘士星矢", emoji: "🌈", count: 1 },
             { machine: "アサルトリリィ", emoji: "🌈", count: 1 },
             { machine: "新鬼武者3", emoji: "🌈", count: 1 },
-            { machine: "シェイク", emoji: "🌈", count: 1 },
+            { machine: "シェイク", emoji: "🌈", count: 1, note: "888番台連日" },
           ],
         },
         {
