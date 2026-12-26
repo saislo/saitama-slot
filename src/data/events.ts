@@ -447,7 +447,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "peark-asaka", tags: [{ cat: "event", text: "寿司投げ取材・超塊" }, { cat: "event", text: "リアルシックス注目期間" }] },
     { shopId: "peark-matsubara", tags: [{ cat: "event", text: "ただパチ来店スケジュール" }, { cat: "event", text: "THEグルメ取材" }, { cat: "visit", text: "タカアキ来店" }, { cat: "event", text: "パチンコ大好き取材" }, { cat: "event", text: "寿司投げ取材・超塊" }] },
     { shopId: "peark-soka", lottery: "185", tags: [{ cat: "visit", text: "スロパチガール来店PS" }, { cat: "visit", text: "あいみん来店" }] },
-    { shopId: "peark-yatsuka", tags: [{ cat: "event", text: "天草覇道ホール応援団" }, { cat: "event", text: "THE最前線取材" }, { cat: "event", text: "週刊りみっとくん" }] },
+    { shopId: "peark-yatsuka", lottery: "17", tags: [{ cat: "event", text: "天草覇道ホール応援団" }, { cat: "event", text: "THE最前線取材" }, { cat: "event", text: "週刊りみっとくん" }] },
     { shopId: "peark-koshigaya", lottery: "90", tags: [{ cat: "visit", text: "スロパチガール来店S" }, { cat: "event", text: "AVA来店取材 蓮★★★" }, { cat: "event", text: "週刊りみっとくん" }] },
     { shopId: "bellcity-moroyama", lottery: "60", tags: [{ cat: "event", text: "ラスサタ応援団" }] },
     { shopId: "maruhan-kamisato", lottery: "46", tags: [{ cat: "event", text: "ナインピース" }] },
