@@ -2,6 +2,134 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "lacarta-omiya-honten",
+    date: "2026-12-25",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ ミリオンゴッド-神々の軌跡-", detail: "平均+2,713枚・勝率2/3" },
+      { name: "押忍！番長ＺＥＲＯ", detail: "平均+910枚・勝率1/2" },
+      { name: "スロット ワールドダイスター", detail: "平均+878枚・勝率2/4" },
+    ],
+    tails: [59, null, null, 99, null, null, null, 68, null, null, 84],
+    notes: [
+      "平均G数 1,136",
+      "勝率 57/223",
+      "末尾0 +59、末尾3 +99、末尾7 +68、ゾロ目 +84",
+      "出典：みんレポ（https://min-repo.com/3551257/）",
+    ],
+  },
+  {
+    shopId: "kicona-soka",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -180,
+    machines: [{ name: "Lパチスロ炎炎ノ消防隊2", detail: "優秀機種" }],
+    notes: [
+      "平均G数 2,334",
+      "勝率 66/247",
+      "出典：スロレポ（https://www.slorepo.com/hall/440/）",
+    ],
+  },
+  {
+    shopId: "megagaia-iwatsuki",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -106,
+    notes: [
+      "平均G数 1,932",
+      "勝率 233/714",
+      "出典：スロレポ（https://www.slorepo.com/hall/1014/）",
+    ],
+  },
+  {
+    shopId: "asaka-uno",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -74,
+    notes: [
+      "平均G数 1,253",
+      "勝率 49/188",
+      "出典：スロレポ（https://www.slorepo.com/hall/1157/）",
+    ],
+  },
+  {
+    shopId: "daiichi-yashio",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -107,
+    notes: [
+      "平均G数 2,461",
+      "勝率 77/240",
+      "出典：スロレポ（https://www.slorepo.com/hall/1200/）",
+    ],
+  },
+  {
+    shopId: "daiichi-nishiurawa",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -274,
+    notes: [
+      "平均G数 3,178",
+      "勝率 62/189",
+      "出典：スロレポ（https://www.slorepo.com/hall/1207/）",
+    ],
+  },
+  {
+    shopId: "jalan-kawaguchi-yabei",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -145,
+    notes: [
+      "平均G数 1,882",
+      "勝率 62/196",
+      "出典：スロレポ（https://www.slorepo.com/hall/1328/）",
+    ],
+  },
+  {
+    shopId: "maruhan-kamisato",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -81,
+    notes: [
+      "平均G数 1,321",
+      "勝率 84/326",
+      "出典：スロレポ（https://www.slorepo.com/hall/1346/）",
+    ],
+  },
+  {
+    shopId: "maruhan-iruma",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -89,
+    notes: [
+      "平均G数 2,960",
+      "勝率 125/349",
+      "出典：スロレポ（https://www.slorepo.com/hall/1349/）",
+    ],
+  },
+  {
+    shopId: "maruhan-kawagoe",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -23,
+    notes: [
+      "平均G数 2,891",
+      "勝率 163/467",
+      "出典：スロレポ（https://www.slorepo.com/hall/1360/）",
+    ],
+  },
+  {
+    shopId: "mu-kawaguchishiba",
+    date: "2026-12-25",
+    topic: "スロレポ差枚データ",
+    avgDiff: -99,
+    notes: [
+      "平均G数 1,828",
+      "勝率 80/268",
+      "出典：スロレポ（https://www.slorepo.com/hall/1826/）",
+    ],
+  },
+  {
     shopId: "maruhan-tokorozawa",
     date: "2026-12-25",
     topic: "みんレポ差枚データ",
@@ -197,7 +325,13 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均G数 2,783",
       "スロレポ勝率 144/408",
       "出典：スロレポ（https://www.slorepo.com/hall/1107/）",
+      "みんレポ総差枚 +24,660",
+      "みんレポ平均差枚 +60",
+      "みんレポ平均G数 2,984",
+      "みんレポ勝率 146/408",
+      "出典：みんレポ（https://min-repo.com/3551247/）",
     ],
+    tails: [140, 317, null, null, null, null, 459, 423, 316, null, 369],
   },
   {
     shopId: "concert-iwatsuki",
