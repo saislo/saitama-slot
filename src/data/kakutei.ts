@@ -110,7 +110,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         },
         {
           shopId: "daiei-washimiya",
-          topic: "ダイエーフェニックス・リニューアルオープン2日目",
+          topic: "ダイエーフェニックス・リニューアルオープン2日目・LBエヴァ全🌈",
           marks: [
             { machine: "LBエヴァ", emoji: "🌈", count: 3, note: "全" },
             { machine: "カバネリ海門", emoji: "🌈" },
@@ -119,6 +119,9 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "SAOⅡ", emoji: "🌈" },
             { machine: "とある2", emoji: "🌈" },
             { machine: "エウレカ", emoji: "🌈" },
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "ヴヴヴ2", emoji: "🌈" },
+            { machine: "北斗", emoji: "🌈" },
           ],
         },
         {
