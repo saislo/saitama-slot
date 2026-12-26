@@ -2,6 +2,24 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "garden-kitatoda",
+    date: "2026-12-25",
+    topic: "周年月間・1Fフロア新装開店",
+    lottery: "オンライン117人",
+    pickupRate: "10.7%",
+    pickupCount: "68/635",
+    machines: [
+      { name: "マギレコ", detail: "全🌈" },
+      { name: "GGO", detail: "全系" },
+      { name: "東京喰種×2、ToLOVEる8.7、GOD、獣王、真打吉宗、ヴヴヴ2、ヴヴヴ、マイ6、バジ4、番長番付、カバネリ海門×3、ゴージャグ、乙女5、モンキー〜L炎炎2、ファンキー、ネオアイム", detail: "3台並び（19箇所）" },
+    ],
+    notes: [
+      "並び78人",
+      "その他3台",
+      "出典：イベシル（https://x.com/eveshiru/status/2136743356797493463）",
+    ],
+  },
+  {
     shopId: "mizuhodai-uno",
     date: "2026-12-25",
     topic: "スロレポ差枚データ",
@@ -394,19 +412,28 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-washimiya",
     date: "2026-12-25",
-    topic: "みんレポ差枚データ",
+    topic: "5のつく日・対抗・スロパチ景品入荷（みんレポ差枚＋イベシル結果）",
     totalDiff: 16100,
     avgDiff: 45,
+    lottery: "52",
+    pickupRate: "16.1%",
+    pickupCount: "58/360",
     machines: [
       { name: "スマスロ シャーマンキング", detail: "平均+7,300枚・勝率2/3" },
       { name: "チバリヨ2プラス", detail: "平均+4,167枚・勝率2/3" },
       { name: "いざ！番長", detail: "平均+3,100枚・勝率1/2" },
+      { name: "GOD / アサルトリリィ", detail: "全系" },
+      { name: "乙女5", detail: "1/3" },
+      { name: "マイ6〜ゴージャグ", detail: "2台並び" },
     ],
     tails: [null, null, null, null, 483, 278, null, 325, null, 600, 708],
     notes: [
       "平均G数 2,200",
       "勝率 104/360",
       "出典：みんレポ（https://min-repo.com/3550813/）",
+      "抽選52人",
+      "その他38台",
+      "出典：イベシル（https://x.com/eveshiru/status/2136767580736221314）",
     ],
   },
   {
@@ -1026,6 +1053,37 @@ export const pickupReports: PickupReport[] = [
       { name: "スマスロモンキーターンV", detail: "▲（注目機種）" },
     ],
     notes: ["出典：みんレポ"],
+  },
+  {
+    shopId: "garden-kawaguchi-angyo",
+    date: "2026-12-24",
+    topic: "仰天月間・TRIBE来店取材・毎日全系",
+    lottery: "並び29人",
+    machines: [
+      { name: "このすば", detail: "全系" },
+      { name: "L炎炎2", detail: "1/2" },
+      { name: "SAOⅡ / 新鬼3", detail: "1/3" },
+      { name: "沖ブラ、ゴージャグ、マイ6", detail: "3台並び（3箇所）" },
+      { name: "バジ4", detail: "2台並び" },
+    ],
+    notes: [
+      "その他14台",
+      "出典：イベシル（https://x.com/eveshiru/status/2136750527430193327）",
+    ],
+  },
+  {
+    shopId: "garden-kitatoda",
+    date: "2026-12-24",
+    topic: "周年月間",
+    lottery: "オンライン55人",
+    machines: [
+      { name: "ヴヴヴ、マイ6、カバネリ海門×2", detail: "2台並び（4箇所）" },
+    ],
+    notes: [
+      "並び46人",
+      "その他21台",
+      "出典：イベシル（https://x.com/eveshiru/status/2136749424651247968）",
+    ],
   },
   {
     shopId: "maruhan-kawagoe",
@@ -1678,6 +1736,25 @@ export const pickupReports: PickupReport[] = [
     notes: ["平均G数 1,915", "勝率 102/349", "出典：スロレポ（https://www.slorepo.com/hall/1349/）"],
   },
   {
+    shopId: "garden-kawaguchi-angyo",
+    date: "2026-12-23",
+    topic: "仰天月間・オーダー来店取材・毎日全系",
+    lottery: "並び43人",
+    pickupRate: "11.5%",
+    pickupCount: "60/520",
+    machines: [
+      { name: "ヴヴヴ", detail: "全🌈" },
+      { name: "SAOⅡ / 化物語 / Lハナビ", detail: "全系" },
+      { name: "乙女5 / 禁書目録2 / L炎炎2", detail: "1/3" },
+      { name: "ファンキー〜ミラクル、マイ6、バンドリ〜邪神ちゃん", detail: "3台並び（3箇所）" },
+      { name: "ゴージャグ、東京喰種", detail: "2台並び（2箇所）" },
+    ],
+    notes: [
+      "その他23台",
+      "出典：イベシル（https://x.com/eveshiru/status/2136738233392525436）",
+    ],
+  },
+  {
     shopId: "kamifukuoka-uno",
     date: "2026-12-23",
     topic: "スロレポ差枚データ",
@@ -1740,6 +1817,27 @@ export const pickupReports: PickupReport[] = [
       { name: "ジャグガ", detail: "1/2機種候補" },
       { name: "いざ番長", detail: "1/2機種候補" },
       { name: "その他26台", detail: "単品候補" },
+    ],
+  },
+  {
+    shopId: "garden-kawaguchi-angyo",
+    date: "2026-12-22",
+    topic: "旧イベ・仰天月間・毎日全系・新装開店・裏驚愕取材",
+    lottery: "並び100人",
+    pickupRate: "12.3%",
+    pickupCount: "64/520",
+    machines: [
+      { name: "マンキン", detail: "全🌈" },
+      { name: "化物語 / アレックス", detail: "全系" },
+      { name: "新鬼3", detail: "1/2" },
+      { name: "乙女5", detail: "1/3" },
+      { name: "ミスター〜ファンキー、ネオアイム、ジャグガ、マイ6、マイ5", detail: "3台並び（5箇所）" },
+      { name: "真打吉宗〜東京喰種", detail: "2台並び" },
+      { name: "末尾ゾロ目", detail: "1/3（17台）" },
+    ],
+    notes: [
+      "その他22台",
+      "出典：イベシル（https://x.com/eveshiru/status/2136737174620086767）",
     ],
   },
   {
