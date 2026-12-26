@@ -338,7 +338,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "bellcity-higashimatsuyama", tags: [{ cat: "visit", text: "スロパチ来店 for 埼玉" }] },
     { shopId: "maruhan-kamisato", tags: [{ cat: "event", text: "ニャンバーセブン" }, { cat: "day", text: "7のつく日" }] },
     { shopId: "million-asaka", tags: [{ cat: "anniv", text: "周年" }] },
-    { shopId: "megagaia-iwatsuki", tags: [{ cat: "event", text: "割/切りサーチ来店取材" }] },
+    { shopId: "megagaia-iwatsuki", tags: [{ cat: "event", text: "割/切リサーチ来店取材（12/26・27連日取材2日目）" }, { cat: "anniv", text: "10周年月間クライマックス" }] },
     { shopId: "megagarden-tokorozawa", tags: [{ cat: "event", text: "P-WORLD公式取材 Royal" }, { cat: "visit", text: "破天荒RICO来店（スロパチガール来店&リルスロらん来店）" }] },
     { shopId: "lacarta-sakado", tags: [{ cat: "event", text: "戦極～獅子奮迅～" }] },
     { shopId: "lacarta-omiya", tags: [{ cat: "visit", text: "神谷玲子来店" }] },
