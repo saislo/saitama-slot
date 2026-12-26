@@ -38,6 +38,16 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "Lカバネリ", emoji: "", note: "12:28公開" },
           ],
         },
+        {
+          shopId: "grandgarden-yashio",
+          topic: "カワムラタマシイレボリューション",
+          marks: [
+            { machine: "ゴッドイーター", emoji: "🌈", count: 5, note: "全" },
+            { machine: "SBJ", emoji: "🌈", count: 5, note: "全" },
+            { machine: "Lディスク", emoji: "🌈", count: 1 },
+            { machine: "異世界かるてっと", emoji: "🌈", count: 1 },
+          ],
+        },
       ],
     },
     {
