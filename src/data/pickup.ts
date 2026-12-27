@@ -2,6 +2,90 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-kamisato",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "Lパチスロ喰霊-零-Re", detail: "差枚+4,800枚" },
+      { name: "スマスロ鉄拳6", detail: "差枚+3,800枚" },
+      { name: "Lアサルトリリィ", detail: "差枚+3,400枚" },
+    ],
+    tails: [null, null, 248, null, null, 563, null, 3, null, null, 271],
+    notes: [
+      "平均G数 2,836",
+      "勝率 108/326",
+      "出典：みんレポ（https://min-repo.com/3553132/）",
+    ],
+  },
+  {
+    shopId: "maruhan-iruma",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "L牙狼 闇を照らす者", detail: "差枚+5,900枚" },
+      { name: "Lパチスロ彼女、お借りします", detail: "平均+2,450枚・勝率2/2" },
+      { name: "Lパチスロ かぐや様は告らせたい", detail: "平均+2,300枚・勝率2/3" },
+    ],
+    tails: [null, 191, null, null, 89, null, null, null, 89, null, 247],
+    notes: [
+      "平均G数 3,639",
+      "勝率 127/349",
+      "出典：みんレポ（https://min-repo.com/3553118/）",
+    ],
+  },
+  {
+    shopId: "maruhan-kawagoe",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    totalDiff: 29600,
+    avgDiff: 63,
+    machines: [
+      { name: "スマスロ バイオハザード5", detail: "差枚+4,800枚" },
+      { name: "L東京喰種", detail: "平均+4,436枚・勝率23/28" },
+      { name: "スマスロ魔女と野獣", detail: "差枚+4,300枚" },
+    ],
+    tails: [179, 191, 60, 183, 309, 330, 506, null, null, null, null],
+    notes: [
+      "平均G数 5,195",
+      "勝率 184/467",
+      "出典：みんレポ（https://min-repo.com/3553110/）",
+    ],
+  },
+  {
+    shopId: "maruhan-kawaguchi",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    totalDiff: 30500,
+    avgDiff: 81,
+    machines: [
+      { name: "スマスロ やじきた道中記参る！", detail: "差枚+9,000枚" },
+      { name: "Lバンドリ！", detail: "差枚+8,500枚" },
+      { name: "ローティス", detail: "差枚+6,400枚" },
+    ],
+    tails: [389, 395, 546, 92, null, null, 81, 600, null, null, 19],
+    notes: [
+      "平均G数 4,424",
+      "勝率 153/375",
+      "出典：みんレポ（https://min-repo.com/3553109/）",
+    ],
+  },
+  {
+    shopId: "mizuhodai-uno",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ 東京リベンジャーズ", detail: "差枚+5,240枚" },
+      { name: "スロット ワールドダイスター", detail: "差枚+4,430枚" },
+      { name: "スマスロ秘宝伝", detail: "差枚+3,930枚" },
+    ],
+    tails: [null, null, null, null, null, null, null, null, 91, 140, null],
+    notes: [
+      "平均G数 4,294",
+      "勝率 101/279",
+      "出典：みんレポ（https://min-repo.com/3553103/）",
+    ],
+  },
+  {
     shopId: "maruhan-tokorozawa",
     date: "2026-12-26",
     topic: "みんレポ差枚データ",
