@@ -259,7 +259,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "雷鳴の極" }] },
     { shopId: "arena-iwatsuki", tags: [{ cat: "visit", text: "犬丸じゃじゃみ来店" }] },
     { shopId: "arena-hiratsuka", tags: [{ cat: "event", text: "桜キュイン来店×XXX取材" }] },
-    { shopId: "arena-okegawa", tags: [{ cat: "event", text: "P-WORLD公式取材 Royal" }] },
+    { shopId: "arena-okegawa", tags: [{ cat: "event", text: "P-WORLD公式取材 Royal" }, { cat: "visit", text: "小柳歩・岡田ちほ来店（こやちほダブル来店）" }, { cat: "anniv", text: "周年日" }] },
     { shopId: "arena-tsuruse", tags: [{ cat: "visit", text: "源ぴかる来店" }] },
     { shopId: "ota-shiki", tags: [{ cat: "visit", text: "工藤らぎ来店" }] },
     { shopId: "garden-kitayono", tags: [{ cat: "visit", text: "スロパチ来店in埼玉" }] },
@@ -309,7 +309,8 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "towers-iruma", tags: [{ cat: "anniv", text: "月周年日" }] },
     { shopId: "kotobuki-niiza", tags: [{ cat: "anniv", text: "月周年日" }] },
     { shopId: "prego-tokorozawa", tags: [{ cat: "anniv", text: "月周年日" }] },
-    { shopId: "daiei-kasukabe", tags: [{ cat: "anniv", text: "月周年日" }] },
+    { shopId: "daiei-kasukabe", tags: [{ cat: "anniv", text: "月周年日" }, { cat: "visit", text: "ヤルヲ来店実戦" }] },
+    { shopId: "lacarta-urawa", tags: [{ cat: "event", text: "Makoto案内人のPS予想調査" }] },
   ],
   "2026-12-27": [
     { shopId: "ds-sakado", tags: [{ cat: "event", text: "ナインピース" }] },
