@@ -294,6 +294,20 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           ],
         },
         {
+          shopId: "daiei-kodama",
+          marks: [
+            { machine: "北斗", emoji: "🌈", count: 3 },
+            { machine: "東京喰種", emoji: "🦒", count: 2 },
+            { machine: "Lカバネリ", emoji: "🌈", count: 2 },
+            { machine: "真打吉宗", emoji: "🌈" },
+            { machine: "クレア", emoji: "🌈" },
+            { machine: "ツインエンジェル2", emoji: "🦒" },
+            { machine: "GOD", emoji: "🦒" },
+            { machine: "東リベ", emoji: "🦒" },
+            { machine: "東リベ", emoji: "🏆" },
+          ],
+        },
+        {
           shopId: "jandelno-kuki",
           topic: "裏対抗",
           marks: [
