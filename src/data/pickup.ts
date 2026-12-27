@@ -2,6 +2,22 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "newhikari-honten",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロモンキーターンV", detail: "平均+1,371枚・勝率2/5" },
+      { name: "マイジャグラーV", detail: "平均+853枚・勝率4/5" },
+      { name: "真打 吉宗", detail: "平均+464枚・勝率2/2" },
+    ],
+    tails: [null, null, null, 114, null, null, null, null, 1458, null, null],
+    notes: [
+      "平均G数 2,003",
+      "勝率 35/86",
+      "出典：みんレポ（https://min-repo.com/3553225/）",
+    ],
+  },
+  {
     shopId: "megagaia-iwatsuki",
     date: "2026-12-26",
     topic: "みんレポ差枚データ",
@@ -221,6 +237,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,815",
       "勝率 77/240",
       "出典：みんレポ（https://min-repo.com/3552832/）",
+      "スロレポ平均差枚 -395",
+      "スロレポ平均G数 3,700",
+      "スロレポ勝率 77/240",
+      "出典：スロレポ（https://www.slorepo.com/hall/1200/）",
     ],
   },
   {
@@ -259,6 +279,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 4,775",
       "勝率 62/188",
       "出典：みんレポ（https://min-repo.com/3552745/）",
+      "スロレポ平均差枚 -82",
+      "スロレポ平均G数 4,744",
+      "スロレポ勝率 62/188",
+      "出典：スロレポ（https://www.slorepo.com/hall/1199/）",
     ],
   },
   {
@@ -347,6 +371,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 4,186",
       "勝率 63/189",
       "出典：みんレポ（https://min-repo.com/3552686/）",
+      "スロレポ平均差枚 -269",
+      "スロレポ平均G数 4,070",
+      "スロレポ勝率 63/189",
+      "出典：スロレポ（https://www.slorepo.com/hall/1207/）",
     ],
   },
   {
@@ -363,6 +391,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,224",
       "勝率 91/268",
       "出典：みんレポ（https://min-repo.com/3552668/）",
+      "スロレポ平均差枚 -217",
+      "スロレポ平均G数 3,106",
+      "スロレポ勝率 91/268",
+      "出典：スロレポ（https://www.slorepo.com/hall/1826/）",
     ],
   },
   {
@@ -530,6 +562,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 4,465",
       "勝率 131/400",
       "出典：みんレポ（https://min-repo.com/3552533/）",
+      "スロレポ平均差枚 -108",
+      "スロレポ平均G数 4,453",
+      "スロレポ勝率 131/400",
+      "出典：スロレポ（https://www.slorepo.com/hall/1201/）",
     ],
   },
   {
@@ -1001,6 +1037,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,540",
       "勝率 59/199",
       "出典：みんレポ（https://min-repo.com/3551589/）",
+      "スロレポ平均差枚 -446",
+      "スロレポ平均G数 3,476",
+      "スロレポ勝率 59/199",
+      "出典：スロレポ（https://www.slorepo.com/hall/1208/）",
     ],
   },
   {
