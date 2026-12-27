@@ -145,6 +145,13 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "Lカバネリ", emoji: "🦒" },
           ],
         },
+        {
+          shopId: "newasahi-higashimatsuyama",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈", count: 2 },
+            { machine: "リコリコ", emoji: "🌈" },
+          ],
+        },
       ],
     },
     {
