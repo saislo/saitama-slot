@@ -8,6 +8,7 @@ import { KakuteiPage } from "./pages/KakuteiPage";
 import { ListPage } from "./pages/ListPage";
 import { MapsPage } from "./pages/MapsPage";
 import { ShopDetailPage, ShopListPage } from "./pages/ShopPages";
+import { StaffPage } from "./pages/StaffPage";
 import { ListDatePage, TodayPage } from "./pages/TodayPage";
 
 function ListDateRoute() {
@@ -20,6 +21,7 @@ export function App() {
     <>
       <AnalyticsTracker />
       <Routes>
+        <Route path="/staff" element={<StaffPage />} />
         <Route element={<Layout />}>
           <Route path="/" element={<TodayPage />} />
           <Route path="/list" element={<ListPage />} />
