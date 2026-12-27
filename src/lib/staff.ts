@@ -2,8 +2,10 @@ import { shops } from "../data/shops";
 import type { Shop } from "../data/types";
 import { md, norm } from "./dates";
 
-/** Google Apps Script Web App URL. Empty until a live endpoint is ready. */
-export const SUBMIT_ENDPOINT = "";
+/** FormSubmit AJAX endpoint. Hash only — never put a raw email address in source. */
+export const SUBMIT_ENDPOINT = "https://formsubmit.co/ajax/a78e544a094612f0a9bdfa7f4e12a504";
+
+export const STAFF_SUBMIT_TIMEOUT_MS = 65_000;
 
 export const STAFF_SHEET_URL =
   "https://docs.google.com/spreadsheets/d/1UjDIqM2ilhBcHYs8T5jWJPM6PMIVLoRrmP5GhSPme4g/edit";
@@ -40,6 +42,7 @@ export type StaffHistoryItem = {
   tsv: string;
   line: string;
   createdAt: string;
+  submitted?: boolean;
 };
 
 export type SimpleDraft = {
@@ -85,6 +88,21 @@ export function formatJstStamp(now = new Date()) {
   const hh = String(jst.getUTCHours()).padStart(2, "0");
   const mm = String(jst.getUTCMinutes()).padStart(2, "0");
   return `${m}/${d} ${hh}:${mm}`;
+}
+
+/** JST timestamp for FormSubmit, e.g. `2026/12/28 08:50`. */
+export function formatJstDateTime(now = new Date()) {
+  const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+  const y = jst.getUTCFullYear();
+  const m = String(jst.getUTCMonth() + 1).padStart(2, "0");
+  const d = String(jst.getUTCDate()).padStart(2, "0");
+  const hh = String(jst.getUTCHours()).padStart(2, "0");
+  const mm = String(jst.getUTCMinutes()).padStart(2, "0");
+  return `${y}/${m}/${d} ${hh}:${mm}`;
+}
+
+export function staffAuthorName(author: string) {
+  return author.trim() || "匿名";
 }
 
 export function simpleDateToken(iso: string) {
@@ -238,7 +256,8 @@ export function readStaffHistory(): StaffHistoryItem[] {
         typeof item.tabLabel === "string" &&
         typeof item.tsv === "string" &&
         typeof item.line === "string" &&
-        typeof item.createdAt === "string"
+        typeof item.createdAt === "string" &&
+        (item.submitted === undefined || typeof item.submitted === "boolean")
       );
     });
   } catch {
@@ -275,27 +294,23 @@ export async function copyText(text: string) {
   return ok;
 }
 
-export async function postStaffSubmission(payload: Record<string, string | undefined>) {
-  if (!SUBMIT_ENDPOINT) return;
-  await fetch(SUBMIT_ENDPOINT, {
-    method: "POST",
-    mode: "no-cors",
-    headers: { "Content-Type": "text/plain;charset=utf-8" },
-    body: JSON.stringify(payload),
-  });
-}
-
-export function canNativeShare() {
-  return typeof navigator !== "undefined" && typeof navigator.share === "function";
-}
-
-export async function shareText(text: string) {
-  if (!canNativeShare()) return false;
+export async function postStaffSubmission(payload: Record<string, string>) {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), STAFF_SUBMIT_TIMEOUT_MS);
   try {
-    await navigator.share({ text });
-    return true;
-  } catch (err) {
-    if (err instanceof DOMException && err.name === "AbortError") return true;
-    return false;
+    const res = await fetch(SUBMIT_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload),
+      keepalive: true,
+      signal: controller.signal,
+    });
+    if (!res.ok) throw new Error("submit failed");
+    const data = (await res.json().catch(() => null)) as { success?: string | boolean } | null;
+    if (data && (data.success === false || data.success === "false")) throw new Error("submit failed");
+    return res;
+  } finally {
+    window.clearTimeout(timer);
   }
 }
+
