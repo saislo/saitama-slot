@@ -2,6 +2,41 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-kawaguchi",
+    date: "2026-12-26",
+    topic: "週末・すろぱちガールP・やばたに・亀有共闘・極上取材",
+    lottery: "312人",
+    pickupRate: "24.0%",
+    pickupCount: "90/375",
+    machines: [
+      { name: "全系（7機種）", detail: "ネオアイム・ミラクル・マイ6・天膳・SAOⅡ・ニューキン・キンハナ" },
+      { name: "沖ブラ", detail: "1/3" },
+      { name: "ガルパン〜超電磁砲2", detail: "3台並び" },
+      { name: "ドッチ〜防振り、やじきた〜化物語", detail: "2台並び" },
+    ],
+    notes: [
+      "その他11台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137153568545378652）",
+    ],
+  },
+  {
+    shopId: "maruhan-washimiya",
+    date: "2026-12-26",
+    topic: "月イチ26日",
+    pickupRate: "24.1%",
+    pickupCount: "87/360",
+    machines: [
+      { name: "全系", detail: "真打吉宗・ファンキー" },
+      { name: "番長番付・獣王・SAOⅡ・乙女5・星矢黄金・リコリコ", detail: "1/2" },
+      { name: "東京喰種", detail: "1/3" },
+      { name: "ヴヴヴ2×2、ネオアイム", detail: "2台並び" },
+    ],
+    notes: [
+      "その他33台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137145006804914391）",
+    ],
+  },
+  {
     shopId: "newhikari-honten",
     date: "2026-12-26",
     topic: "みんレポ差枚データ",
