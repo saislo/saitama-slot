@@ -118,19 +118,24 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "garden-kamifukuoka",
     date: "2026-12-27",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ差枚データ＋スロパチ来店取材",
     totalDiff: 17303,
     avgDiff: 62,
+    lottery: "オンライン抽選217",
     machines: [
       { name: "スロット ソードアート・オンラインⅡ", detail: "平均+5,147枚・勝率4/4" },
       { name: "L東京喰種", detail: "平均+4,943枚・勝率6/10" },
       { name: "L戦国乙女5 業火を穿つ宿焔の双刃", detail: "平均+2,334枚・勝率9/13" },
+      { name: "乙女5", detail: "1/2" },
+      { name: "東京喰種・カバネリ海門", detail: "6台並び（2箇所）" },
     ],
     tails: [54, 608, 453, null, null, 842, null, 199, null, 406, null],
     notes: [
       "平均G数 2,955",
       "勝率 101/279",
       "出典：みんレポ（https://min-repo.com/3554176/）",
+      "1/2 乙女5、6台並び 東京喰種・カバネリ海門の2箇所。",
+      "出典：イベシル（https://x.com/eveshiru/status/2137226261177287010）",
     ],
   },
   {
@@ -556,6 +561,98 @@ export const pickupReports: PickupReport[] = [
       "平均G数 6,408",
       "勝率 213/476",
       "出典：スロレポ（https://www.slorepo.com/hall/988/）",
+    ],
+  },
+  {
+    shopId: "maruhan-washimiya",
+    date: "2026-12-27",
+    topic: "7のつく日",
+    lottery: "340",
+    machines: [
+      { name: "ゴジエヴァ2・タコスロ", detail: "全台高稼働" },
+      { name: "Sカバネリ・番長ZERO", detail: "片方がしっかり粘られていたという見方" },
+    ],
+    notes: [
+      "全機種とニブイチ機種が複数、上2つで全体の概ね1割以上。",
+      "出典：https://x.com/999999Q9Q/status/2137223718552437012",
+    ],
+  },
+  {
+    shopId: "maruhan-kiyokawa",
+    date: "2026-12-27",
+    topic: "7のつく日",
+    lottery: "275",
+    machines: [
+      { name: "東京喰種", detail: "全台系（有馬記念に合わせた有馬パネル）" },
+    ],
+    notes: [
+      "出典：データ猫（https://x.com/horisi_saitama/status/2137204565045084208）",
+    ],
+  },
+  {
+    shopId: "maruhan-kawaguchi",
+    date: "2026-12-27",
+    topic: "7のつく日",
+    lottery: "360",
+    machines: [
+      { name: "絆2天膳", detail: "6台設置が主役、隣のLカバネリ1台と合わせて高稼働" },
+      { name: "Lカバネリ", detail: "隣の1台も高稼働" },
+      { name: "戦国乙女5", detail: "両端を除く真ん中に高稼働、末尾⑦寄せの気配" },
+    ],
+    notes: [
+      "出典：https://x.com/999999Q9Q/status/2137230527581315544",
+    ],
+  },
+  {
+    shopId: "newasahi-higashimatsuyama",
+    date: "2026-12-27",
+    topic: "イベシル結果",
+    lottery: "459",
+    machines: [
+      { name: "ヴヴヴ2・ゴージャグ・ゴージャス", detail: "全系" },
+      { name: "マイ6・東京喰種", detail: "2/3以上" },
+    ],
+    notes: [
+      "末尾⑦は2/3以上が34台。",
+      "出典：イベシル（https://x.com/eveshiru/status/2137230803872690612）",
+    ],
+  },
+  {
+    shopId: "daiichi-sakado",
+    date: "2026-12-27",
+    topic: "ギラパチ",
+    lottery: "159",
+    machines: [
+      { name: "マギレコ・タクトオーパス・Vivy", detail: "全系" },
+      { name: "ヴヴヴ", detail: "1/2" },
+    ],
+    notes: [
+      "出典：イベシル（https://x.com/eveshiru/status/2137211342516027691）",
+    ],
+  },
+  {
+    shopId: "daiichi-kasumigaseki",
+    date: "2026-12-27",
+    topic: "イベシル結果",
+    lottery: "73",
+    machines: [
+      { name: "ダイスター・Vivy", detail: "全系" },
+    ],
+    notes: [
+      "4台並び3箇所。",
+      "出典：イベシル（https://x.com/eveshiru/status/2137203308783866131）",
+    ],
+  },
+  {
+    shopId: "daiichi-mizuhodai",
+    date: "2026-12-27",
+    topic: "わんだふる・東京喰種インパクト来店取材12",
+    lottery: "52",
+    machines: [
+      { name: "リコリコ・SAOⅡ", detail: "1/2" },
+    ],
+    notes: [
+      "出典：イベシル（https://x.com/eveshiru/status/2137200711339581669）",
     ],
   },
   {
