@@ -237,6 +237,89 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "L彼女、お借りします", emoji: "🌈", note: "全" },
           ],
         },
+        {
+          shopId: "smartgarden-musashiurawa",
+          topic: "リニューアルオープン2日目・🏆37（ほか20機種）",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈", count: 3 },
+            { machine: "東京喰種", emoji: "🦒", count: 3 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 3 },
+            { machine: "カバネリ海門", emoji: "🦒", count: 2 },
+          ],
+        },
+        {
+          shopId: "garden-kitaasaka",
+          topic: "🏆15（ほか5機種）",
+          marks: [
+            { machine: "番長番付", emoji: "🌈", count: 2 },
+            { machine: "番長番付", emoji: "🦒", count: 2 },
+            { machine: "戦国乙女5", emoji: "🌈", count: 3 },
+          ],
+        },
+        {
+          shopId: "peark-soka",
+          topic: "🏆12（ほか8機種）",
+          marks: [
+            { machine: "まほあこ", emoji: "🌈", note: "金1" },
+            { machine: "カバネリ海門", emoji: "🌈" },
+            { machine: "カバネリ海門", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "garden-kitatoda",
+          topic: "🏆10（ほか2機種）",
+          marks: [
+            { machine: "マギレコ", emoji: "🌈", count: 5 },
+            { machine: "カバネリ海門", emoji: "🌈" },
+            { machine: "カバネリ海門", emoji: "🦒", count: 2 },
+          ],
+        },
+        {
+          shopId: "garden-kitayono",
+          topic: "🏆4",
+          marks: [
+            { machine: "聖闘士星矢海皇覚醒SP", emoji: "🌈", count: 3 },
+            { machine: "青ブタ", emoji: "🏆", note: "金1" },
+          ],
+        },
+        {
+          shopId: "garden-kawaguchi-kitaharadai",
+          topic: "🏆3（ほか1機種）",
+          marks: [
+            { machine: "ダリフラ", emoji: "🌈" },
+            { machine: "東京喰種", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "peark-matsubara",
+          topic: "🏆2",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "SHAKE BONUS TRIGGER", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "peark-yatsuka",
+          topic: "🏆2",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "東京喰種", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "garden-yonohonmachi",
+          topic: "🏆1",
+          marks: [
+            { machine: "戦国乙女5", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "peark-asaka",
+          topic: "🏆1",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈" },
+          ],
+        },
       ],
     },
     {
