@@ -5,6 +5,68 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-11": [],
   "2026-12": [
     {
+      date: "2026-12-27",
+      flash: true,
+      rows: [
+        {
+          shopId: "garden-kitatoda",
+          marks: [
+            { machine: "バジリスク4", emoji: "🦒", count: 2 },
+            { machine: "バジリスク4", emoji: "🌈", count: 1 },
+            { machine: "獣王", emoji: "🌈" },
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "番長番付", emoji: "🌈" },
+            { machine: "Lカバネリ", emoji: "🌈" },
+            { machine: "戦国乙女5", emoji: "🌈" },
+            { machine: "かぐや", emoji: "🏆" },
+            { machine: "ヴヴヴ2", emoji: "🌈" },
+            { machine: "天膳", emoji: "🌈" },
+            { machine: "北斗", emoji: "🌈" },
+            { machine: "カイジ", emoji: "🌈" },
+            { machine: "DMC", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "maruhan-washimiya",
+          marks: [
+            { machine: "ヴヴヴ2", emoji: "🏆" },
+          ],
+        },
+        {
+          shopId: "garden-okegawa",
+          topic: "朝カス",
+          marks: [
+            { machine: "番長番付", emoji: "🦒", count: 4 },
+            { machine: "スマスロ北斗", emoji: "🌈" },
+            { machine: "北斗転生", emoji: "🌈" },
+            { machine: "Lカバネリ", emoji: "🌈" },
+            { machine: "バジ天膳", emoji: "🌈" },
+            { machine: "アズレン", emoji: "🌈" },
+          ],
+        },
+        {
+          shopId: "grandgarden-ageo",
+          marks: [
+            { machine: "バイオ5", emoji: "🌈", count: 3, note: "全" },
+            { machine: "マギレコ", emoji: "🦒", count: 2 },
+            { machine: "マギレコ", emoji: "🌈", count: 1 },
+            { machine: "戦国乙女5", emoji: "🌈" },
+            { machine: "東京喰種", emoji: "🌈" },
+            { machine: "カバネリ", emoji: "🌈" },
+            { machine: "天膳", emoji: "🌈" },
+            { machine: "シェイク", emoji: "🌈" },
+            { machine: "番長番付", emoji: "🦒" },
+          ],
+        },
+        {
+          shopId: "slg-gyoda",
+          marks: [
+            { machine: "戦国乙女", emoji: "🌈" },
+          ],
+        },
+      ],
+    },
+    {
       date: "2026-12-26",
       flash: true,
       rows: [
