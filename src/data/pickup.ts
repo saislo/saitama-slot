@@ -2,6 +2,62 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "asaka-uno",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    totalDiff: 18480,
+    avgDiff: 98,
+    machines: [
+      { name: "スマスロ獣王", detail: "平均+2,725枚・勝率1/2" },
+      { name: "押忍!番長番付", detail: "平均+2,100枚・勝率1/3" },
+      { name: "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝", detail: "平均+1,888枚・勝率3/4" },
+    ],
+    tails: [null, 187, null, 575, 356, null, 1489, 46, null, null, 225],
+    notes: [
+      "平均G数 2,716",
+      "勝率 74/188",
+      "出典：みんレポ（https://min-repo.com/3553174/）",
+    ],
+  },
+  {
+    shopId: "kitakoshigaya-uno",
+    date: "2026-12-26",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ スーパーブラックジャック", detail: "平均+5,100枚・勝率2/2" },
+      { name: "スマスロゼーガペインETR", detail: "平均+4,640枚・勝率4/4" },
+      { name: "Lパチスロ ゴジラ対エヴァンゲリオン2", detail: "平均+3,285枚・勝率2/4" },
+    ],
+    tails: [null, null, 427, null, 590, null, null, 63, 198, null, 447],
+    notes: [
+      "平均G数 3,131",
+      "勝率 88/236",
+      "出典：みんレポ（https://min-repo.com/3553187/）",
+    ],
+  },
+  {
+    shopId: "discovery-koshigaya",
+    date: "2026-12-26",
+    topic: "スロレポ差枚データ",
+    avgDiff: -220,
+    notes: [
+      "平均G数 1,338",
+      "勝率 37/184",
+      "出典：スロレポ（https://www.slorepo.com/hall/663/）",
+    ],
+  },
+  {
+    shopId: "newdaiei",
+    date: "2026-12-26",
+    topic: "スロレポ差枚データ",
+    avgDiff: -314,
+    notes: [
+      "平均G数 2,132",
+      "勝率 35/107",
+      "出典：スロレポ（https://www.slorepo.com/hall/706/）",
+    ],
+  },
+  {
     shopId: "maruhan-kamisato",
     date: "2026-12-26",
     topic: "みんレポ差枚データ",
@@ -181,15 +237,21 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "ageo-uno",
     date: "2026-12-26",
-    topic: "スロレポ差枚データ",
+    topic: "みんレポ差枚データ",
     avgDiff: -197,
     machines: [
-      { name: "彼女、お借りします", detail: "優秀機種" },
+      { name: "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION", detail: "平均+7,245枚・勝率2/2" },
+      { name: "Lパチスロ彼女、お借りします", detail: "平均+4,130枚・勝率3/4" },
+      { name: "SHAKE BONUS TRIGGER", detail: "平均+3,005枚・勝率1/2" },
     ],
+    tails: [null, 227, null, null, null, null, 454, null, null, null, null],
     notes: [
       "平均G数 4,043",
       "勝率 145/408",
       "出典：スロレポ（https://www.slorepo.com/hall/1107/）",
+      "みんレポ平均G数 4,238",
+      "みんレポ勝率 145/408",
+      "出典：みんレポ（https://min-repo.com/3553194/）",
     ],
   },
   {
