@@ -346,6 +346,8 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "まほあこ", emoji: "🌈", note: "金1" },
             { machine: "カバネリ海門", emoji: "🌈" },
             { machine: "カバネリ海門", emoji: "🦒" },
+            { machine: "まほあこ", emoji: "🏆" },
+            { machine: "東京喰種", emoji: "🌈" },
           ],
         },
         {
@@ -355,6 +357,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "マギレコ", emoji: "🌈", count: 5 },
             { machine: "カバネリ海門", emoji: "🌈" },
             { machine: "カバネリ海門", emoji: "🦒", count: 2 },
+            { machine: "東京喰種", emoji: "🦒" },
           ],
         },
         {
