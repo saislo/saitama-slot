@@ -626,6 +626,55 @@ body.staff-mode { padding-bottom: env(safe-area-inset-bottom, 0px); }
   color: var(--ink);
 }
 .staff-page textarea { min-height: 120px; resize: vertical; line-height: 1.5; }
+.staff-author-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+}
+.staff-author-row label { font-size: 13px; font-weight: 800; white-space: nowrap; }
+.staff-author-row input { min-height: 44px; padding: 8px 12px; }
+.staff-helper { display: grid; gap: 10px; }
+.staff-simple-hall { display: grid; gap: 6px; }
+.staff-simple-hall label { font-size: 12px; font-weight: 800; color: var(--sub); }
+.staff-simple-hall input { min-height: 44px; padding: 8px 12px; }
+.staff-simple-hall-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+  display: grid;
+  gap: 2px;
+  max-height: 220px;
+  overflow: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.staff-simple-hall-list button {
+  width: 100%;
+  min-height: 48px;
+  display: grid;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  text-align: left;
+}
+.staff-simple-hall-list button:hover, .staff-simple-hall-list button:focus-visible { background: var(--bg); }
+.staff-page textarea.staff-memo { min-height: 220px; font-size: 17px; line-height: 1.55; }
+.staff-mode-toggle {
+  justify-self: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--sub);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .staff-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
 .staff-tab {
   min-height: 48px;
@@ -641,6 +690,17 @@ body.staff-mode { padding-bottom: env(safe-area-inset-bottom, 0px); }
 }
 .staff-tab[aria-selected="true"] { background: #8fd600; border-color: #8fd600; color: #12160e; }
 .staff-date-chips, .staff-inserts { display: flex; flex-wrap: wrap; gap: 8px; }
+.staff-simple .staff-date-chips {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.staff-simple .staff-date-chips .staff-chip {
+  min-height: 44px;
+  padding: 8px 4px;
+  font-size: 13px;
+  letter-spacing: -0.03em;
+}
 .staff-chip {
   min-height: 44px;
   padding: 8px 14px;
@@ -717,7 +777,7 @@ body.staff-mode { padding-bottom: env(safe-area-inset-bottom, 0px); }
 .staff-toast {
   position: fixed;
   left: 50%;
-  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  top: calc(12px + env(safe-area-inset-top, 0px));
   transform: translateX(-50%);
   z-index: 40;
   max-width: min(92vw, 420px);
@@ -726,5 +786,6 @@ body.staff-mode { padding-bottom: env(safe-area-inset-bottom, 0px); }
   background: #141810;
   color: #f5f7ef;
   font-weight: 800;
+  white-space: nowrap;
   box-shadow: var(--shadow);
 }

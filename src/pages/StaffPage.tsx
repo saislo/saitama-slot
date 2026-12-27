@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { shops } from "../data/shops";
-import { shiftDate, todayJst } from "../lib/dates";
+import { md, shiftDate, todayJst } from "../lib/dates";
 import {
+  canNativeShare,
   copyText,
   eventLine,
   eventTsv,
+  formatJstStamp,
   formatStaffDate,
   KAKUTEI_INSERTS,
   kakuteiLine,
@@ -15,11 +17,17 @@ import {
   readStaffHistory,
   readStaffUnlocked,
   searchShops,
+  shareText,
   SHOP_UPDATE_CHIPS,
   shopLine,
   shopTsv,
+  SIMPLE_INSERTS,
+  simpleDateToken,
+  simpleLine,
+  simpleTsv,
   STAFF_PASSPHRASE,
   STAFF_SHEET_URL,
+  STAFF_SIMPLE_SHEET_URL,
   STAFF_TABS,
   SUBMIT_ENDPOINT,
   writeStaffAuthor,
@@ -28,6 +36,8 @@ import {
   type StaffHistoryItem,
   type StaffTabId,
 } from "../lib/staff";
+
+type StaffMode = "simple" | "detail";
 
 function insertAtCursor(el: HTMLTextAreaElement | null, current: string, token: string, setValue: (next: string) => void) {
   if (!el) {
@@ -43,6 +53,19 @@ function insertAtCursor(el: HTMLTextAreaElement | null, current: string, token: 
     const pos = start + token.length;
     el.setSelectionRange(pos, pos);
   });
+}
+
+function insertHallName(el: HTMLTextAreaElement | null, current: string, name: string, setValue: (next: string) => void) {
+  const hall = normalizeHallName(name);
+  if (!el) {
+    const prefix = current && !/\s$/.test(current) ? " " : "";
+    setValue(`${current}${prefix}${hall}\n`);
+    return;
+  }
+  const start = el.selectionStart ?? current.length;
+  const before = current.slice(0, start);
+  const prefix = before && !/\s$/.test(before) ? " " : "";
+  insertAtCursor(el, current, `${prefix}${hall}\n`, setValue);
 }
 
 function HallPicker({
@@ -123,6 +146,51 @@ function HallPicker({
   );
 }
 
+function SimpleHallSearch({ onPick }: { onPick: (name: string) => void }) {
+  const [query, setQuery] = useState("");
+  const matches = useMemo(() => (query.trim() ? searchShops(query, 8) : []), [query]);
+
+  const pick = (name: string) => {
+    onPick(normalizeHallName(name));
+    setQuery("");
+  };
+
+  return (
+    <div className="staff-simple-hall">
+      <label htmlFor="staff-simple-hall">ホール名クイック検索</label>
+      <input
+        id="staff-simple-hall"
+        type="search"
+        value={query}
+        autoComplete="off"
+        placeholder="ホール名・エリア"
+        onChange={(e) => setQuery(e.target.value)}
+      />
+      {query.trim() ? (
+        <ul className="staff-simple-hall-list" role="listbox">
+          {matches.map((shop) => (
+            <li key={shop.id}>
+              <button type="button" onClick={() => pick(shop.name)}>
+                <b>{normalizeHallName(shop.name)}</b>
+                <small>
+                  {shop.area} · {shop.city}
+                </small>
+              </button>
+            </li>
+          ))}
+          {!matches.length ? (
+            <li>
+              <button type="button" className="staff-hall-free" onClick={() => pick(query)}>
+                「{query.trim()}」をこのまま入れる
+              </button>
+            </li>
+          ) : null}
+        </ul>
+      ) : null}
+    </div>
+  );
+}
+
 function DateField({
   id,
   value,
@@ -188,6 +256,7 @@ export function StaffPage() {
   const [unlocked, setUnlocked] = useState(() => (typeof localStorage === "undefined" ? false : readStaffUnlocked()));
   const [pass, setPass] = useState("");
   const [passError, setPassError] = useState("");
+  const [mode, setMode] = useState<StaffMode>("simple");
   const [tab, setTab] = useState<StaffTabId>("kakutei");
   const [author, setAuthor] = useState(() => (typeof localStorage === "undefined" ? "" : readStaffAuthor()));
   const [history, setHistory] = useState<StaffHistoryItem[]>(() =>
@@ -196,6 +265,10 @@ export function StaffPage() {
   const [toast, setToast] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
+  const [shareReady, setShareReady] = useState(false);
+
+  const [memo, setMemo] = useState("");
+  const memoArea = useRef<HTMLTextAreaElement>(null);
 
   const [kakDate, setKakDate] = useState(today);
   const [kakHall, setKakHall] = useState("");
@@ -214,6 +287,12 @@ export function StaffPage() {
   const [shopContent, setShopContent] = useState("");
   const [shopNote, setShopNote] = useState("");
 
+  const dateChips = [
+    { label: `今日(${md(today)})`, iso: today },
+    { label: `明日(${md(shiftDate(today, 1))})`, iso: shiftDate(today, 1) },
+    { label: `昨日(${md(shiftDate(today, -1))})`, iso: shiftDate(today, -1) },
+  ];
+
   useEffect(() => {
     document.body.classList.add("staff-mode");
     const prevTitle = document.title;
@@ -222,6 +301,7 @@ export function StaffPage() {
     robots.name = "robots";
     robots.content = "noindex,nofollow";
     document.head.appendChild(robots);
+    setShareReady(canNativeShare());
     return () => {
       document.body.classList.remove("staff-mode");
       document.title = prevTitle;
@@ -231,7 +311,7 @@ export function StaffPage() {
 
   useEffect(() => {
     if (!toast) return;
-    const timer = window.setTimeout(() => setToast(""), 2200);
+    const timer = window.setTimeout(() => setToast(""), 2600);
     return () => window.clearTimeout(timer);
   }, [toast]);
 
@@ -263,7 +343,35 @@ export function StaffPage() {
     setUnlocked(false);
   };
 
+  const insertMemo = (token: string) => {
+    const el = memoArea.current;
+    const start = el?.selectionStart ?? memo.length;
+    const before = memo.slice(0, start);
+    const needsBreak = token.startsWith("抽選") && before && !/\n$/.test(before);
+    insertAtCursor(el, memo, `${needsBreak ? "\n" : ""}${token}`, setMemo);
+  };
+
+  const currentSimple = () => {
+    const draft = {
+      submittedAt: formatJstStamp(),
+      author: author.trim(),
+      content: memo.trim(),
+    };
+    return {
+      tabLabel: "かんたん入力",
+      tsv: simpleTsv(draft),
+      line: simpleLine(draft),
+      payload: {
+        mode: "simple",
+        submittedAt: draft.submittedAt,
+        author: draft.author,
+        content: draft.content,
+      },
+    };
+  };
+
   const currentDraft = () => {
+    if (mode === "simple") return currentSimple();
     if (tab === "kakutei") {
       return {
         tabLabel: "確定報告",
@@ -326,6 +434,10 @@ export function StaffPage() {
 
   const validate = () => {
     if (!author.trim()) return "入力者名を入れてください。";
+    if (mode === "simple") {
+      if (!memo.trim()) return "メモを入れてください。";
+      return "";
+    }
     if (tab === "kakutei") {
       if (!kakDate) return "日付を選んでください。";
       if (!kakHall.trim()) return "ホール名を入れてください。";
@@ -348,7 +460,7 @@ export function StaffPage() {
     const draft = currentDraft();
     persistHistory({
       id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-      tab,
+      tab: mode === "simple" ? "simple" : tab,
       tabLabel: draft.tabLabel,
       tsv: draft.tsv,
       line: draft.line,
@@ -366,7 +478,28 @@ export function StaffPage() {
     setError("");
     const draft = remember();
     const ok = await copyText(kind === "tsv" ? draft.tsv : draft.line);
-    setToast(ok ? (kind === "tsv" ? "スプレッドシート用にコピーしました" : "LINE/チャット用にコピーしました") : "コピーできませんでした");
+    if (kind === "tsv") {
+      setToast(ok ? (mode === "simple" ? "シート用にコピーしました" : "スプレッドシート用にコピーしました") : "コピーできませんでした");
+      return;
+    }
+    setToast(ok ? "LINE・チャット用にコピーしました" : "コピーできませんでした");
+  };
+
+  const shareLine = async () => {
+    const problem = validate();
+    if (problem) {
+      setError(problem);
+      return;
+    }
+    setError("");
+    const draft = remember();
+    const shared = await shareText(draft.line);
+    if (shared) {
+      setToast("共有しました");
+      return;
+    }
+    const ok = await copyText(draft.line);
+    setToast(ok ? "LINE・チャット用にコピーしました" : "コピーできませんでした");
   };
 
   const recopy = async (item: StaffHistoryItem, kind: "tsv" | "line") => {
@@ -388,7 +521,7 @@ export function StaffPage() {
         ...draft.payload,
         tsv: draft.tsv,
         line: draft.line,
-        submittedAt: new Date().toISOString(),
+        submittedAt: "submittedAt" in draft.payload ? draft.payload.submittedAt : new Date().toISOString(),
       });
       setToast("送信しました");
     } catch {
@@ -553,12 +686,14 @@ export function StaffPage() {
     );
   }
 
+  const sheetUrl = mode === "simple" ? STAFF_SIMPLE_SHEET_URL : STAFF_SHEET_URL;
+
   return (
     <div className="staff-page">
       <header className="staff-top">
         <div>
           <p className="staff-kicker">埼スロナビ</p>
-          <h1>関係者用入力</h1>
+          <h1>{mode === "simple" ? "かんたん1枠入力" : "関係者用入力"}</h1>
         </div>
         {unlocked ? (
           <button type="button" className="staff-lock" onClick={lock}>
@@ -584,52 +719,143 @@ export function StaffPage() {
         </form>
       ) : (
         <>
-          <div className="staff-tabs" role="tablist" aria-label="入力タブ">
-            {STAFF_TABS.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                role="tab"
-                aria-selected={tab === item.id}
-                className="staff-tab"
-                onClick={() => {
-                  setTab(item.id);
-                  setError("");
+          {mode === "simple" ? (
+            <form
+              className="staff-card staff-simple"
+              onSubmit={(ev) => {
+                ev.preventDefault();
+                if (SUBMIT_ENDPOINT) void submitRemote();
+                else void copyKind("tsv");
+              }}
+            >
+              <div className="staff-author-row">
+                <label htmlFor="staff-simple-author">入力者名</label>
+                <input
+                  id="staff-simple-author"
+                  type="text"
+                  value={author}
+                  autoComplete="nickname"
+                  placeholder="例: じょにー"
+                  onChange={(e) => persistAuthor(e.target.value)}
+                />
+              </div>
+
+              <div className="staff-helper">
+                <div className="staff-date-chips">
+                  {dateChips.map((chip) => (
+                    <button
+                      key={chip.label}
+                      type="button"
+                      className="staff-chip"
+                      onClick={() => insertMemo(simpleDateToken(chip.iso))}
+                    >
+                      {chip.label}
+                    </button>
+                  ))}
+                </div>
+                <SimpleHallSearch onPick={(name) => insertHallName(memoArea.current, memo, name, setMemo)} />
+                <div className="staff-inserts">
+                  {SIMPLE_INSERTS.map((token) => (
+                    <button
+                      key={token}
+                      type="button"
+                      className="staff-chip staff-insert"
+                      onClick={() => insertMemo(token)}
+                    >
+                      {token.trim()}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="staff-field">
+                <label htmlFor="staff-memo">メモ入力枠</label>
+                <textarea
+                  id="staff-memo"
+                  ref={memoArea}
+                  className="staff-memo"
+                  rows={8}
+                  value={memo}
+                  placeholder={"例：\n12/28 マルハン鷲宮\n北斗 🌈×2\nグール 🦒\n抽選 250人"}
+                  onChange={(e) => setMemo(e.target.value)}
+                />
+                <p className="staff-help">※確定・抽選・イベント・店舗情報どれでもそのまま書いてOK（ナインピース発表台は対象外）</p>
+              </div>
+
+              {error ? <p className="staff-error">{error}</p> : null}
+              <div className="staff-actions">
+                {SUBMIT_ENDPOINT ? (
+                  <button type="submit" className="staff-primary" disabled={busy}>
+                    {busy ? "送信中…" : "送信する"}
+                  </button>
+                ) : (
+                  <button type="submit" className="staff-primary">
+                    シート用にコピー
+                  </button>
+                )}
+                <a className="staff-secondary" href={sheetUrl} target="_blank" rel="noopener">
+                  入力シートを開く
+                </a>
+                <button type="button" className="staff-secondary" onClick={() => void copyKind("line")}>
+                  LINE・チャット用にコピー
+                </button>
+                {shareReady ? (
+                  <button type="button" className="staff-secondary" onClick={() => void shareLine()}>
+                    LINEへ共有
+                  </button>
+                ) : null}
+              </div>
+            </form>
+          ) : (
+            <>
+              <div className="staff-tabs" role="tablist" aria-label="入力タブ">
+                {STAFF_TABS.map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={tab === item.id}
+                    className="staff-tab"
+                    onClick={() => {
+                      setTab(item.id);
+                      setError("");
+                    }}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+
+              <form
+                className="staff-card"
+                onSubmit={(ev) => {
+                  ev.preventDefault();
+                  if (SUBMIT_ENDPOINT) void submitRemote();
+                  else void copyKind("tsv");
                 }}
               >
-                {item.label}
-              </button>
-            ))}
-          </div>
-
-          <form
-            className="staff-card"
-            onSubmit={(ev) => {
-              ev.preventDefault();
-              if (SUBMIT_ENDPOINT) void submitRemote();
-              else void copyKind("tsv");
-            }}
-          >
-            {form}
-            {error ? <p className="staff-error">{error}</p> : null}
-            <div className="staff-actions">
-              {SUBMIT_ENDPOINT ? (
-                <button type="submit" className="staff-primary" disabled={busy}>
-                  {busy ? "送信中…" : "送信する"}
-                </button>
-              ) : (
-                <button type="submit" className="staff-primary">
-                  スプレッドシート用にコピー
-                </button>
-              )}
-              <a className="staff-secondary" href={STAFF_SHEET_URL} target="_blank" rel="noopener">
-                入力シートを開く
-              </a>
-              <button type="button" className="staff-secondary" onClick={() => void copyKind("line")}>
-                LINE/チャット用にコピー
-              </button>
-            </div>
-          </form>
+                {form}
+                {error ? <p className="staff-error">{error}</p> : null}
+                <div className="staff-actions">
+                  {SUBMIT_ENDPOINT ? (
+                    <button type="submit" className="staff-primary" disabled={busy}>
+                      {busy ? "送信中…" : "送信する"}
+                    </button>
+                  ) : (
+                    <button type="submit" className="staff-primary">
+                      スプレッドシート用にコピー
+                    </button>
+                  )}
+                  <a className="staff-secondary" href={sheetUrl} target="_blank" rel="noopener">
+                    入力シートを開く
+                  </a>
+                  <button type="button" className="staff-secondary" onClick={() => void copyKind("line")}>
+                    LINE/チャット用にコピー
+                  </button>
+                </div>
+              </form>
+            </>
+          )}
 
           <section className="staff-card staff-history">
             <h2>最近の入力履歴</h2>
@@ -656,6 +882,17 @@ export function StaffPage() {
               <p className="staff-help">まだ入力履歴はありません。</p>
             )}
           </section>
+
+          <button
+            type="button"
+            className="staff-mode-toggle"
+            onClick={() => {
+              setMode((prev) => (prev === "simple" ? "detail" : "simple"));
+              setError("");
+            }}
+          >
+            {mode === "simple" ? "詳細な3タブ入力に切り替える" : "かんたん1枠入力に戻す"}
+          </button>
         </>
       )}
       <Toast text={toast} />

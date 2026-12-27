@@ -8,6 +8,10 @@ export const SUBMIT_ENDPOINT = "";
 export const STAFF_SHEET_URL =
   "https://docs.google.com/spreadsheets/d/1UjDIqM2ilhBcHYs8T5jWJPM6PMIVLoRrmP5GhSPme4g/edit";
 
+/** Direct link to the かんたん入力 tab. */
+export const STAFF_SIMPLE_SHEET_URL =
+  "https://docs.google.com/spreadsheets/d/1UjDIqM2ilhBcHYs8T5jWJPM6PMIVLoRrmP5GhSPme4g/edit#gid=765349473";
+
 export const STAFF_PASSPHRASE = "saislo2026";
 
 export const STAFF_UNLOCK_KEY = "saitama_staff_unlocked";
@@ -21,18 +25,27 @@ export const STAFF_TABS = [
 ] as const;
 
 export type StaffTabId = (typeof STAFF_TABS)[number]["id"];
+export type StaffHistoryTabId = StaffTabId | "simple";
 
 export const KAKUTEI_INSERTS = ["🌈", "🦒", "🏆", "🥉", "×1", "×2", "×3", "×4", "×5", "（全）", "/"] as const;
+
+export const SIMPLE_INSERTS = ["🌈", "🦒", "🏆", "🥉", "×1", "×2", "×3", "×4", "×5", "（全）", "抽選 "] as const;
 
 export const SHOP_UPDATE_CHIPS = ["特定日", "周年日", "設置台数", "営業時間", "公式LINE", "その他"] as const;
 
 export type StaffHistoryItem = {
   id: string;
-  tab: StaffTabId;
+  tab: StaffHistoryTabId;
   tabLabel: string;
   tsv: string;
   line: string;
   createdAt: string;
+};
+
+export type SimpleDraft = {
+  submittedAt: string;
+  author: string;
+  content: string;
 };
 
 export type KakuteiDraft = {
@@ -64,6 +77,20 @@ export function formatStaffDate(iso: string) {
   return md(iso);
 }
 
+/** JST stamp for the かんたん入力 sheet, e.g. `12/28 08:30`. */
+export function formatJstStamp(now = new Date()) {
+  const jst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+  const m = jst.getUTCMonth() + 1;
+  const d = jst.getUTCDate();
+  const hh = String(jst.getUTCHours()).padStart(2, "0");
+  const mm = String(jst.getUTCMinutes()).padStart(2, "0");
+  return `${m}/${d} ${hh}:${mm}`;
+}
+
+export function simpleDateToken(iso: string) {
+  return `${md(iso)} `;
+}
+
 export function normalizeHallName(name: string) {
   return name.trim().replace(/^新！/, "");
 }
@@ -83,8 +110,24 @@ function tsvCell(value: string) {
   return value.replace(/\t/g, " ").replace(/\r\n/g, "\n").replace(/\n/g, " / ").trim();
 }
 
+/** Quote a TSV cell so Google Sheets keeps internal newlines on paste. */
+export function quoteTsvCell(value: string) {
+  const text = value.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  if (/[\t\n"]/.test(text)) return `"${text.replace(/"/g, '""')}"`;
+  return text;
+}
+
 export function toTsv(cells: string[]) {
   return cells.map(tsvCell).join("\t");
+}
+
+export function simpleTsv(draft: SimpleDraft) {
+  const content = draft.content.trim().replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  return [quoteTsvCell(draft.submittedAt), quoteTsvCell(draft.author.trim()), `"${content.replace(/"/g, '""')}"`].join("\t");
+}
+
+export function simpleLine(draft: SimpleDraft) {
+  return draft.content.trim();
 }
 
 export function kakuteiTsv(draft: KakuteiDraft) {
@@ -240,4 +283,19 @@ export async function postStaffSubmission(payload: Record<string, string | undef
     headers: { "Content-Type": "text/plain;charset=utf-8" },
     body: JSON.stringify(payload),
   });
+}
+
+export function canNativeShare() {
+  return typeof navigator !== "undefined" && typeof navigator.share === "function";
+}
+
+export async function shareText(text: string) {
+  if (!canNativeShare()) return false;
+  try {
+    await navigator.share({ text });
+    return true;
+  } catch (err) {
+    if (err instanceof DOMException && err.name === "AbortError") return true;
+    return false;
+  }
 }
