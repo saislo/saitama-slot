@@ -1,4 +1,5 @@
 import { Navigate, Route, Routes, useParams } from "react-router-dom";
+import { AnalyticsTracker } from "./components/AnalyticsTracker";
 import { Layout } from "./components/Layout";
 import { CalendarPage } from "./pages/CalendarPage";
 import { DataPage } from "./pages/DataPage";
@@ -16,24 +17,27 @@ function ListDateRoute() {
 
 export function App() {
   return (
-    <Routes>
-      <Route element={<Layout />}>
-        <Route path="/" element={<TodayPage />} />
-        <Route path="/list" element={<ListPage />} />
-        <Route path="/list/:date" element={<ListDateRoute />} />
-        <Route path="/shop" element={<ShopListPage />} />
-        <Route path="/shop/myhome" element={<ShopListPage myhomeOnly />} />
-        <Route path="/shop/:id" element={<ShopDetailPage />} />
-        <Route path="/diary" element={<DiaryListPage />} />
-        <Route path="/diary/:slug" element={<DiaryDetailPage />} />
-        <Route path="/data" element={<DataPage />} />
-        <Route path="/kakutei" element={<KakuteiPage />} />
-        <Route path="/kakutei/:month" element={<KakuteiPage />} />
-        <Route path="/calendar" element={<CalendarPage />} />
-        <Route path="/calendar/:month" element={<CalendarPage />} />
-        <Route path="/maps" element={<MapsPage />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Route>
-    </Routes>
+    <>
+      <AnalyticsTracker />
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path="/" element={<TodayPage />} />
+          <Route path="/list" element={<ListPage />} />
+          <Route path="/list/:date" element={<ListDateRoute />} />
+          <Route path="/shop" element={<ShopListPage />} />
+          <Route path="/shop/myhome" element={<ShopListPage myhomeOnly />} />
+          <Route path="/shop/:id" element={<ShopDetailPage />} />
+          <Route path="/diary" element={<DiaryListPage />} />
+          <Route path="/diary/:slug" element={<DiaryDetailPage />} />
+          <Route path="/data" element={<DataPage />} />
+          <Route path="/kakutei" element={<KakuteiPage />} />
+          <Route path="/kakutei/:month" element={<KakuteiPage />} />
+          <Route path="/calendar" element={<CalendarPage />} />
+          <Route path="/calendar/:month" element={<CalendarPage />} />
+          <Route path="/maps" element={<MapsPage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Route>
+      </Routes>
+    </>
   );
 }
