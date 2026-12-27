@@ -1,0 +1,147 @@
+:root {
+  color-scheme: dark;
+  --bg: #10140c;
+  --bg-2: #171d12;
+  --card: #1c2416;
+  --ink: #f4f7ec;
+  --sub: #c5d0b0;
+  --line: #33402a;
+  --lime: #8fd600;
+  --on-lime: #12160e;
+  --danger: #fb7185;
+  --ok: #bef264;
+  --shadow: 0 16px 40px rgba(0, 0, 0, .28);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(900px 280px at 10% -10%, rgba(143, 214, 0, .16), transparent 55%),
+    var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+
+.shell {
+  width: min(560px, 100%);
+  margin: 0 auto;
+  padding: max(18px, env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom));
+  display: grid;
+  gap: 14px;
+}
+.lock-shell { min-height: 100dvh; align-content: center; }
+.loading, .lead, .hint, .empty, .muted, .history-meta { color: var(--sub); }
+.eyebrow { margin: 0; color: var(--lime); font-size: 13px; font-weight: 800; letter-spacing: .08em; }
+h1 { margin: 2px 0 0; font-size: 28px; line-height: 1.2; }
+h2 { margin: 0 0 6px; font-size: 18px; }
+.lead { margin: 10px 0 0; }
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.stack { display: grid; gap: 14px; }
+.stack.tight { gap: 8px; }
+label, .label, legend {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 800;
+}
+fieldset { margin: 0; padding: 0; border: 0; }
+input, textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-2);
+  padding: 13px 14px;
+  font-size: 16px;
+}
+textarea { min-height: 180px; resize: vertical; }
+input::placeholder, textarea::placeholder { color: #8b9878; }
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.choice, .chip, .emoji, .primary, .ghost {
+  min-height: 48px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  font-weight: 800;
+}
+.choice[aria-pressed="true"], .chip.on {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--on-lime);
+}
+.choice:last-child { grid-column: 1 / -1; }
+.date-iso { color: var(--sub); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.date-row, .emoji-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip, .emoji { min-width: 72px; padding: 0 14px; }
+.emoji { min-width: 48px; font-size: 22px; }
+.primary {
+  width: 100%;
+  border: 0;
+  background: var(--lime);
+  color: var(--on-lime);
+  font-size: 18px;
+}
+.primary:disabled { opacity: .65; }
+.ghost {
+  min-height: 36px;
+  padding: 0 12px;
+  background: transparent;
+  color: var(--sub);
+  font-size: 13px;
+  font-weight: 700;
+}
+.error { margin: 0; color: var(--danger); font-weight: 800; }
+.success, .notice {
+  margin: 0;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(143, 214, 0, .12);
+  color: var(--ok);
+  font-weight: 800;
+}
+.history ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+.history li {
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+}
+.history-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(143, 214, 0, .16);
+  color: var(--lime);
+  font-size: 12px;
+  font-weight: 800;
+}
+.status { margin-left: auto; font-size: 12px; font-weight: 800; }
+.status-sent { color: var(--ok); }
+.status-accepted, .status-sending { color: #fde68a; }
+.status-failed { color: var(--danger); }
+.history-hall { margin: 8px 0 0; font-weight: 900; }
+.history-body, .history-meta { margin: 4px 0 0; }
+.history-body { overflow-wrap: anywhere; }

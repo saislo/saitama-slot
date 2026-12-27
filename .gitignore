@@ -2,3 +2,7 @@ node_modules
 dist
 .DS_Store
 *.local
+staff-form/node_modules
+staff-form/.next
+staff-form/.pglite
+staff-form/out
