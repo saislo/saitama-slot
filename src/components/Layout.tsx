@@ -85,6 +85,7 @@ export function Layout() {
         <div className="foot-notice">
           <p>掲載内容は各ホールの告知などの公開情報をもとに作成しており、変更になる場合があります。ホールの公式情報ではありません。</p>
           <p>各ホールのHPやSNS等で最終確認することを推奨します。</p>
+          <p>当サイトでは利用状況の把握のためGoogleアナリティクスを使用しています。アクセス情報の収集にCookieを使用しますが、個人を特定する情報は含まれません。</p>
         </div>
         <p className="foot-links">
           <a href={SITE.xUrl} target="_blank" rel="noopener">
