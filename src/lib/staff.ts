@@ -14,9 +14,7 @@ export const STAFF_SHEET_URL =
 export const STAFF_SIMPLE_SHEET_URL =
   "https://docs.google.com/spreadsheets/d/1UjDIqM2ilhBcHYs8T5jWJPM6PMIVLoRrmP5GhSPme4g/edit#gid=765349473";
 
-export const STAFF_PASSPHRASE = "saislo2026";
-
-export const STAFF_UNLOCK_KEY = "saitama_staff_unlocked";
+export const STAFF_KEY_STORAGE = "saitama_staff_key";
 export const STAFF_AUTHOR_KEY = "saitama_staff_author";
 export const STAFF_HISTORY_KEY = "saitama_staff_history";
 
@@ -211,18 +209,17 @@ export function shopLine(draft: ShopDraft) {
   return lines.filter(Boolean).join("\n");
 }
 
-export function readStaffUnlocked() {
+export function readStaffKey() {
   try {
-    return localStorage.getItem(STAFF_UNLOCK_KEY) === "1";
+    return localStorage.getItem(STAFF_KEY_STORAGE) || "";
   } catch {
-    return false;
+    return "";
   }
 }
 
-export function writeStaffUnlocked(unlocked: boolean) {
+export function writeStaffKey(staffKey: string) {
   try {
-    if (unlocked) localStorage.setItem(STAFF_UNLOCK_KEY, "1");
-    else localStorage.removeItem(STAFF_UNLOCK_KEY);
+    localStorage.setItem(STAFF_KEY_STORAGE, staffKey);
   } catch {
     /* keep in-memory */
   }

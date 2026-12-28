@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { shops } from "../data/shops";
 import { md, shiftDate, todayJst } from "../lib/dates";
 import {
@@ -15,7 +15,7 @@ import {
   postStaffSubmission,
   readStaffAuthor,
   readStaffHistory,
-  readStaffUnlocked,
+  readStaffKey,
   searchShops,
   SHOP_UPDATE_CHIPS,
   shopLine,
@@ -25,13 +25,12 @@ import {
   simpleLine,
   simpleTsv,
   staffAuthorName,
-  STAFF_PASSPHRASE,
   STAFF_SHEET_URL,
   STAFF_SIMPLE_SHEET_URL,
   STAFF_TABS,
   writeStaffAuthor,
   writeStaffHistory,
-  writeStaffUnlocked,
+  writeStaffKey,
   type StaffHistoryItem,
   type StaffTabId,
 } from "../lib/staff";
@@ -245,6 +244,23 @@ function AuthorField({ value, onChange }: { value: string; onChange: (next: stri
   );
 }
 
+function StaffKeyField({ value, onChange }: { value: string; onChange: (next: string) => void }) {
+  return (
+    <div className="staff-field">
+      <label htmlFor="staff-key">あなたの合言葉</label>
+      <input
+        id="staff-key"
+        type="password"
+        value={value}
+        autoComplete="off"
+        placeholder="合言葉を入力"
+        onChange={(e) => onChange(e.target.value)}
+      />
+      <p className="staff-help">合言葉はえなトラさんから受け取ったものを入れてください。</p>
+    </div>
+  );
+}
+
 function Toast({ text }: { text: string }) {
   if (!text) return null;
   return (
@@ -256,17 +272,19 @@ function Toast({ text }: { text: string }) {
 
 function SubmitActions({
   busy,
+  canSubmit,
   sheetUrl,
   onCopy,
 }: {
   busy: boolean;
+  canSubmit: boolean;
   sheetUrl: string;
   onCopy: () => void;
 }) {
   return (
     <>
       <div className="staff-actions">
-        <button type="submit" className="staff-primary" disabled={busy}>
+        <button type="submit" className="staff-primary" disabled={busy || !canSubmit}>
           {busy ? SUBMIT_BUSY : "送信する"}
         </button>
       </div>
@@ -284,11 +302,9 @@ function SubmitActions({
 
 export function StaffPage() {
   const today = todayJst();
-  const [unlocked, setUnlocked] = useState(() => (typeof localStorage === "undefined" ? false : readStaffUnlocked()));
-  const [pass, setPass] = useState("");
-  const [passError, setPassError] = useState("");
   const [mode, setMode] = useState<StaffMode>("simple");
   const [tab, setTab] = useState<StaffTabId>("kakutei");
+  const [staffKey, setStaffKey] = useState(() => (typeof localStorage === "undefined" ? "" : readStaffKey()));
   const [author, setAuthor] = useState(() => (typeof localStorage === "undefined" ? "" : readStaffAuthor()));
   const [history, setHistory] = useState<StaffHistoryItem[]>(() =>
     typeof localStorage === "undefined" ? [] : readStaffHistory(),
@@ -351,6 +367,14 @@ export function StaffPage() {
     setSuccess("");
   };
 
+  const persistStaffKey = (next: string) => {
+    setStaffKey(next);
+    writeStaffKey(next);
+    setSuccess("");
+  };
+
+  const canSubmit = staffKey.trim().length > 0;
+
   const persistHistory = (item: StaffHistoryItem) => {
     const next = [item, ...history.filter((row) => row.tsv !== item.tsv || row.tab !== item.tab)].slice(0, 10);
     setHistory(next);
@@ -359,23 +383,6 @@ export function StaffPage() {
 
   const markEdited = () => {
     setSuccess("");
-  };
-
-  const unlock = (ev: FormEvent) => {
-    ev.preventDefault();
-    if (pass.trim() !== STAFF_PASSPHRASE) {
-      setPassError("合言葉が違います。");
-      return;
-    }
-    writeStaffUnlocked(true);
-    setUnlocked(true);
-    setPass("");
-    setPassError("");
-  };
-
-  const lock = () => {
-    writeStaffUnlocked(false);
-    setUnlocked(false);
   };
 
   const insertMemo = (token: string) => {
@@ -560,6 +567,12 @@ export function StaffPage() {
 
   const submitRemote = async () => {
     if (busy) return;
+    const enteredKey = staffKey.trim();
+    if (!enteredKey) {
+      setError("合言葉を入れてください。");
+      setSuccess("");
+      return;
+    }
     const problem = validate();
     if (problem) {
       setError(problem);
@@ -577,6 +590,7 @@ export function StaffPage() {
         author: staffAuthorName(author),
         mode: submitModeLabel(),
         content: submitContent(),
+        staffKey: enteredKey,
         _subject: `[埼スロナビ入力] ${enteredAuthor || "関係者"} (${submittedAt})`,
         _captcha: "false",
         _template: "table",
@@ -755,189 +769,175 @@ export function StaffPage() {
           <p className="staff-kicker">埼スロナビ</p>
           <h1>{mode === "simple" ? "かんたん1枠入力" : "関係者用入力"}</h1>
         </div>
-        {unlocked ? (
-          <button type="button" className="staff-lock" onClick={lock}>
-            ロック
-          </button>
-        ) : null}
       </header>
 
-      {!unlocked ? (
-        <form className="staff-card staff-gate" onSubmit={unlock}>
-          <label htmlFor="staff-pass">合言葉</label>
-          <input
-            id="staff-pass"
-            type="password"
-            value={pass}
-            autoComplete="current-password"
-            onChange={(e) => setPass(e.target.value)}
-          />
-          {passError ? <p className="staff-error">{passError}</p> : null}
-          <button type="submit" className="staff-primary">
-            入力画面を開く
-          </button>
+      <section className="staff-card">
+        <StaffKeyField
+          value={staffKey}
+          onChange={(next) => {
+            persistStaffKey(next);
+            markEdited();
+          }}
+        />
+      </section>
+
+      {mode === "simple" ? (
+        <form
+          className="staff-card staff-simple"
+          onSubmit={(ev) => {
+            ev.preventDefault();
+            void submitRemote();
+          }}
+        >
+          <div className="staff-author-row">
+            <label htmlFor="staff-simple-author">入力者名</label>
+            <input
+              id="staff-simple-author"
+              type="text"
+              value={author}
+              autoComplete="nickname"
+              placeholder="空欄なら匿名"
+              onChange={(e) => {
+                persistAuthor(e.target.value);
+                markEdited();
+              }}
+            />
+          </div>
+
+          <div className="staff-helper">
+            <div className="staff-date-chips">
+              {dateChips.map((chip) => (
+                <button
+                  key={chip.label}
+                  type="button"
+                  className="staff-chip"
+                  onClick={() => {
+                    insertMemo(simpleDateToken(chip.iso));
+                    markEdited();
+                  }}
+                >
+                  {chip.label}
+                </button>
+              ))}
+            </div>
+            <SimpleHallSearch
+              onPick={(name) => {
+                insertHallName(memoArea.current, memo, name, setMemo);
+                markEdited();
+              }}
+            />
+            <div className="staff-inserts">
+              {SIMPLE_INSERTS.map((token) => (
+                <button
+                  key={token}
+                  type="button"
+                  className="staff-chip staff-insert"
+                  onClick={() => {
+                    insertMemo(token);
+                    markEdited();
+                  }}
+                >
+                  {token.trim()}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="staff-field">
+            <label htmlFor="staff-memo">メモ入力枠</label>
+            <textarea
+              id="staff-memo"
+              ref={memoArea}
+              className="staff-memo"
+              rows={8}
+              value={memo}
+              placeholder={"例：\n12/28 マルハン鷲宮\n北斗 🌈×2\nグール 🦒\n抽選 250人"}
+              onChange={(e) => {
+                setMemo(e.target.value);
+                markEdited();
+              }}
+            />
+            <p className="staff-help">※確定・抽選・イベント・店舗情報どれでもそのまま書いてOK（ナインピース発表台は対象外）</p>
+          </div>
+
+          {success ? <p className="staff-success" role="status">{success}</p> : null}
+          {error ? <p className="staff-error">{error}</p> : null}
+          <SubmitActions busy={busy} canSubmit={canSubmit} sheetUrl={sheetUrl} onCopy={() => void copyFallback()} />
         </form>
       ) : (
         <>
-          {mode === "simple" ? (
-            <form
-              className="staff-card staff-simple"
-              onSubmit={(ev) => {
-                ev.preventDefault();
-                void submitRemote();
-              }}
-            >
-              <div className="staff-author-row">
-                <label htmlFor="staff-simple-author">入力者名</label>
-                <input
-                  id="staff-simple-author"
-                  type="text"
-                  value={author}
-                  autoComplete="nickname"
-                  placeholder="空欄なら匿名"
-                  onChange={(e) => {
-                    persistAuthor(e.target.value);
-                    markEdited();
-                  }}
-                />
-              </div>
-
-              <div className="staff-helper">
-                <div className="staff-date-chips">
-                  {dateChips.map((chip) => (
-                    <button
-                      key={chip.label}
-                      type="button"
-                      className="staff-chip"
-                      onClick={() => {
-                        insertMemo(simpleDateToken(chip.iso));
-                        markEdited();
-                      }}
-                    >
-                      {chip.label}
-                    </button>
-                  ))}
-                </div>
-                <SimpleHallSearch
-                  onPick={(name) => {
-                    insertHallName(memoArea.current, memo, name, setMemo);
-                    markEdited();
-                  }}
-                />
-                <div className="staff-inserts">
-                  {SIMPLE_INSERTS.map((token) => (
-                    <button
-                      key={token}
-                      type="button"
-                      className="staff-chip staff-insert"
-                      onClick={() => {
-                        insertMemo(token);
-                        markEdited();
-                      }}
-                    >
-                      {token.trim()}
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              <div className="staff-field">
-                <label htmlFor="staff-memo">メモ入力枠</label>
-                <textarea
-                  id="staff-memo"
-                  ref={memoArea}
-                  className="staff-memo"
-                  rows={8}
-                  value={memo}
-                  placeholder={"例：\n12/28 マルハン鷲宮\n北斗 🌈×2\nグール 🦒\n抽選 250人"}
-                  onChange={(e) => {
-                    setMemo(e.target.value);
-                    markEdited();
-                  }}
-                />
-                <p className="staff-help">※確定・抽選・イベント・店舗情報どれでもそのまま書いてOK（ナインピース発表台は対象外）</p>
-              </div>
-
-              {success ? <p className="staff-success" role="status">{success}</p> : null}
-              {error ? <p className="staff-error">{error}</p> : null}
-              <SubmitActions busy={busy} sheetUrl={sheetUrl} onCopy={() => void copyFallback()} />
-            </form>
-          ) : (
-            <>
-              <div className="staff-tabs" role="tablist" aria-label="入力タブ">
-                {STAFF_TABS.map((item) => (
-                  <button
-                    key={item.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={tab === item.id}
-                    className="staff-tab"
-                    onClick={() => {
-                      setTab(item.id);
-                      setError("");
-                      setSuccess("");
-                    }}
-                  >
-                    {item.label}
-                  </button>
-                ))}
-              </div>
-
-              <form
-                className="staff-card"
-                onSubmit={(ev) => {
-                  ev.preventDefault();
-                  void submitRemote();
+          <div className="staff-tabs" role="tablist" aria-label="入力タブ">
+            {STAFF_TABS.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                aria-selected={tab === item.id}
+                className="staff-tab"
+                onClick={() => {
+                  setTab(item.id);
+                  setError("");
+                  setSuccess("");
                 }}
               >
-                {form}
-                {success ? <p className="staff-success" role="status">{success}</p> : null}
-                {error ? <p className="staff-error">{error}</p> : null}
-                <SubmitActions busy={busy} sheetUrl={sheetUrl} onCopy={() => void copyFallback()} />
-              </form>
-            </>
-          )}
+                {item.label}
+              </button>
+            ))}
+          </div>
 
-          <section className="staff-card staff-history">
-            <h2>最近の入力履歴</h2>
-            {history.length ? (
-              <ul>
-                {history.map((item) => (
-                  <li key={item.id}>
-                    <small>
-                      {item.tabLabel} · {formatStaffDate(todayJst(new Date(item.createdAt)))}
-                      {item.submitted ? <span className="staff-sent-badge">送信済み</span> : null}
-                    </small>
-                    <p>{item.line}</p>
-                    <div className="staff-history-actions">
-                      <button type="button" onClick={() => void recopy(item, "tsv")}>
-                        TSV再コピー
-                      </button>
-                      <button type="button" onClick={() => void recopy(item, "line")}>
-                        LINE再コピー
-                      </button>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="staff-help">まだ入力履歴はありません。</p>
-            )}
-          </section>
-
-          <button
-            type="button"
-            className="staff-mode-toggle"
-            onClick={() => {
-              setMode((prev) => (prev === "simple" ? "detail" : "simple"));
-              setError("");
-              setSuccess("");
+          <form
+            className="staff-card"
+            onSubmit={(ev) => {
+              ev.preventDefault();
+              void submitRemote();
             }}
           >
-            {mode === "simple" ? "詳細な3タブ入力に切り替える" : "かんたん1枠入力に戻す"}
-          </button>
+            {form}
+            {success ? <p className="staff-success" role="status">{success}</p> : null}
+            {error ? <p className="staff-error">{error}</p> : null}
+            <SubmitActions busy={busy} canSubmit={canSubmit} sheetUrl={sheetUrl} onCopy={() => void copyFallback()} />
+          </form>
         </>
       )}
+
+      <section className="staff-card staff-history">
+        <h2>最近の入力履歴</h2>
+        {history.length ? (
+          <ul>
+            {history.map((item) => (
+              <li key={item.id}>
+                <small>
+                  {item.tabLabel} · {formatStaffDate(todayJst(new Date(item.createdAt)))}
+                  {item.submitted ? <span className="staff-sent-badge">送信済み</span> : null}
+                </small>
+                <p>{item.line}</p>
+                <div className="staff-history-actions">
+                  <button type="button" onClick={() => void recopy(item, "tsv")}>
+                    TSV再コピー
+                  </button>
+                  <button type="button" onClick={() => void recopy(item, "line")}>
+                    LINE再コピー
+                  </button>
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="staff-help">まだ入力履歴はありません。</p>
+        )}
+      </section>
+
+      <button
+        type="button"
+        className="staff-mode-toggle"
+        onClick={() => {
+          setMode((prev) => (prev === "simple" ? "detail" : "simple"));
+          setError("");
+          setSuccess("");
+        }}
+      >
+        {mode === "simple" ? "詳細な3タブ入力に切り替える" : "かんたん1枠入力に戻す"}
+      </button>
       <Toast text={toast} />
     </div>
   );
