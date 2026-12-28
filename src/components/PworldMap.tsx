@@ -122,7 +122,7 @@ function ModalBody({ viewer, img, name, onClose, onIndex }: { viewer: NonNullabl
           </span>
         </div>
         <div className={`pw-modal-img${zoom ? " is-zoom" : ""}`} onClick={() => setZoom((v) => !v)}>
-          <img src={assetUrl(img.src)} alt={`${name} ${img.label}`} width={img.width} height={img.height} style={zoom ? { width: Math.max(img.width, 1100) } : undefined} />
+          <img src={assetUrl(img.src)} alt={`${name} ${img.label}`} width={img.width} height={img.height} loading="lazy" decoding="async" style={zoom ? { width: Math.max(img.width, 1100) } : undefined} />
         </div>
         <div className="pw-modal-tools">
           <button type="button" className="chip" aria-pressed={zoom} onClick={() => setZoom((v) => !v)}>
