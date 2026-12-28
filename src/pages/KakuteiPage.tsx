@@ -1,14 +1,33 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { KakuteiReportForm } from "../components/KakuteiReportForm";
 import { kakuteiByMonth, markClass } from "../data/kakutei";
 import { shopById } from "../data/shops";
 import { AREAS } from "../data/types";
-import { md, weekday } from "../lib/dates";
+import { daysInMonth, md, mdw, norm, parseDate, weekday } from "../lib/dates";
 import { useMyhome } from "../lib/myhome";
 
 const MONTHS = ["2026-10", "2026-11", "2026-12"];
 const PREF_KEY = "saitama_area";
+
+function monthBounds(ym: string) {
+  const [y, m] = ym.split("-").map(Number);
+  const last = String(daysInMonth(y, m)).padStart(2, "0");
+  return { min: `${ym}-01`, max: `${ym}-${last}` };
+}
+
+function dateSearchText(iso: string) {
+  const { y, m, d } = parseDate(iso);
+  const mm = String(m).padStart(2, "0");
+  const dd = String(d).padStart(2, "0");
+  return [iso, `${y}${mm}${dd}`, `${m}/${d}`, `${mm}/${dd}`, `${m}-${d}`, `${mm}-${dd}`, `${m}月${d}日`, `${y}年${m}月${d}日`, md(iso), mdw(iso), weekday(iso)].join(" ");
+}
+
+function rowSearchText(shopId: string, topic: string | undefined, marks: { machine: string; emoji: string; note?: string }[]) {
+  const shop = shopById[shopId];
+  const markText = marks.map((mk) => `${mk.machine} ${mk.emoji} ${mk.note ?? ""}`).join(" ");
+  return `${shop?.name ?? ""} ${shop?.area ?? ""} ${shop?.city ?? ""} ${(shop?.aliases ?? []).join(" ")} ${topic ?? ""} ${markText}`;
+}
 
 export function KakuteiPage() {
   const { month } = useParams();
@@ -16,10 +35,20 @@ export function KakuteiPage() {
   const ym = MONTHS.includes(month ?? "") ? month! : "2026-12";
   const my = useMyhome();
   const [area, setArea] = useState(() => localStorage.getItem(PREF_KEY) || "");
+  const [pickedDate, setPickedDate] = useState("");
+  const [q, setQ] = useState("");
   const days = kakuteiByMonth[ym] ?? [];
+  const dateOptions = useMemo(() => [...days].map((day) => day.date).sort((a, b) => (a < b ? 1 : -1)), [days]);
+  const { min, max } = monthBounds(ym);
+  const nq = norm(q);
+
+  useEffect(() => {
+    setPickedDate("");
+  }, [ym]);
 
   const filteredDays = useMemo(() => {
     return days
+      .filter((day) => !pickedDate || day.date === pickedDate)
       .map((day) => ({
         ...day,
         rows: day.rows.filter((row) => {
@@ -27,17 +56,30 @@ export function KakuteiPage() {
           if (!shop) return false;
           if (area === "マイホ") return my.has(row.shopId);
           if (area && shop.area !== area) return false;
-          return true;
+          if (!nq) return true;
+          if (norm(dateSearchText(day.date)).includes(nq)) return true;
+          return norm(rowSearchText(row.shopId, row.topic, row.marks)).includes(nq);
         }),
       }))
       .filter((d) => d.rows.length);
-  }, [days, area, my]);
+  }, [days, area, my, pickedDate, nq]);
+
+  const hitCount = filteredDays.reduce((n, day) => n + day.rows.length, 0);
+  const selectDates = pickedDate && !dateOptions.includes(pickedDate) ? [pickedDate, ...dateOptions] : dateOptions;
+  const pickedHasReports = !pickedDate || days.some((day) => day.date === pickedDate);
+
+  function clearDate() {
+    setPickedDate("");
+  }
 
   return (
     <div className="wrap kak-page">
       <div className="mast mast-plain">
         <div className="mast-text">
           <h1>埼玉確定報告</h1>
+          <div className="mast-sub">
+            <span className="count">{hitCount}件</span>
+          </div>
         </div>
       </div>
       <div className="month-tabs">
@@ -63,6 +105,54 @@ export function KakuteiPage() {
             </button>
           ))}
         </div>
+      </div>
+      {days.length > 0 ? (
+        <div className="kak-date-filter">
+          <label htmlFor="kak-date-select">日付で絞り込む</label>
+          <div className="chips kak-date-chips" role="tablist" aria-label="日付">
+            <button type="button" className="chip" aria-pressed={!pickedDate} onClick={clearDate}>
+              すべての日付
+            </button>
+            {dateOptions.map((dt) => (
+              <button key={dt} type="button" className="chip" aria-pressed={pickedDate === dt} onClick={() => setPickedDate(dt)}>
+                {md(dt)}({weekday(dt)})
+              </button>
+            ))}
+          </div>
+          <select id="kak-date-select" value={pickedDate} onChange={(e) => setPickedDate(e.target.value)}>
+            <option value="">すべての日付</option>
+            {selectDates.map((dt) => (
+              <option key={dt} value={dt}>
+                {dateOptions.includes(dt) ? `${md(dt)}(${weekday(dt)})` : dt}
+              </option>
+            ))}
+          </select>
+          <div className="kak-date-pick">
+            <input
+              id="kak-date-input"
+              type="date"
+              min={min}
+              max={max}
+              value={pickedDate}
+              onChange={(e) => setPickedDate(e.target.value)}
+              aria-label="日付を選ぶ"
+            />
+            <button type="button" className="kak-date-clear" onClick={clearDate} disabled={!pickedDate}>
+              クリア
+            </button>
+          </div>
+        </div>
+      ) : null}
+      <div className="search">
+        <label htmlFor="kak-q">店名・機種名・日付で探す</label>
+        <input
+          id="kak-q"
+          type="search"
+          placeholder="例: マルハン、カバネリ、12/27"
+          autoComplete="off"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+        />
       </div>
       <p className="kak-key">
         <span>🌈 設定6</span>
@@ -128,11 +218,17 @@ export function KakuteiPage() {
       {days.length === 0 ? <p className="empty">この月の確定報告はまだありません。</p> : null}
       {days.length > 0 && filteredDays.length === 0 ? (
         <p className="empty">
-          {area === "マイホ" && my.ids.length === 0
-            ? "店舗情報で店の★を押すとここに出ます"
-            : area === "マイホ"
-              ? "登録したマイホに、この月の確定報告はありません。"
-              : "この条件のお店はありません。"}
+          {pickedDate && !pickedHasReports
+            ? "この日付の確定報告はありません。"
+            : area === "マイホ" && my.ids.length === 0
+              ? "店舗情報で店の★を押すとここに出ます"
+              : area === "マイホ"
+                ? pickedDate
+                  ? "登録したマイホに、この日付の確定報告はありません。"
+                  : "登録したマイホに、この月の確定報告はありません。"
+                : pickedDate
+                  ? "この日付の条件に合うお店はありません。"
+                  : "この条件のお店はありません。"}
         </p>
       ) : null}
       <KakuteiReportForm />

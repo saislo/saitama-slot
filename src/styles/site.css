@@ -393,6 +393,34 @@ ul.plain { list-style: none; margin: 0; padding: 8px 14px; display: grid; gap: 4
 .map-modal-card { width: min(920px, 100%); max-height: calc(100dvh - 32px); overflow: auto; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px; }
 .map-modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 
+.kak-date-filter { display: grid; gap: 8px; margin: 0 0 12px; }
+.kak-date-filter label { display: block; font-weight: 800; font-size: 13px; }
+.kak-date-chips .chip { min-height: 44px; font-size: 16px; padding: 8px 14px; }
+.kak-date-filter select,
+.kak-date-pick input[type="date"] {
+  width: 100%;
+  min-height: 44px;
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+}
+.kak-date-pick { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: stretch; }
+.kak-date-clear {
+  min-height: 44px;
+  min-width: 72px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 800;
+}
+.kak-date-clear:disabled { opacity: .45; }
 .kak-key { display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 0 0 12px; font-size: 12px; color: var(--sub); }
 .kak-day { margin-bottom: 14px; background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
 .kak-day .dnum { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; margin: 0; padding: 10px 14px; background: #141810; color: #fff; }
