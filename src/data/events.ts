@@ -418,6 +418,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "daiei-washimiya", lottery: "125", tags: [{ cat: "event", text: "クライマックスチャレンジ" }, { cat: "renew", text: "グランドリニューアル" }] },
     { shopId: "concert-hasuda", tags: [{ cat: "anniv", text: "周年日" }] },
     { shopId: "maruhan-fukaya", tags: [{ cat: "gift", text: "醤油・砂糖販売会" }] },
+    { shopId: "ageo-uno", lottery: "61", tags: [{ cat: "other", text: "抽選人数報告" }] },
   ],
   "2026-12-27": [
     { shopId: "ds-sakado", tags: [{ cat: "event", text: "ナインピース" }] },
