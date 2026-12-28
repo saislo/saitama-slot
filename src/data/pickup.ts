@@ -2,6 +2,27 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "daiei-washimiya",
+    date: "2026-12-26",
+    topic: "月イチ周年日・ダイエーフェニックス",
+    lottery: "170（オンライン）",
+    pickupRate: "11.3%",
+    pickupCount: "60/528",
+    machines: [
+      { name: "LBエヴァ", detail: "全系" },
+      { name: "ToLOVEる", detail: "1/2" },
+      { name: "エウレカART", detail: "1/3" },
+      { name: "北斗", detail: "3台並び" },
+      { name: "東京喰種・ミスター", detail: "2台並び" },
+    ],
+    notes: [
+      "その他46台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137460397611557084）",
+      "確定：LBエヴァ🌈×3（全）、カバネリ海門・真打吉宗・ミリオンゴッド・SAOⅡ・とある2・エウレカ・東京喰種・ヴヴヴ2・北斗🌈",
+      "出典：鷲宮れぽーと（https://x.com/slotaireport/status/2137137316196167710）",
+    ],
+  },
+  {
     shopId: "peark-soka",
     date: "2026-12-27",
     topic: "みんレポ差枚データ",
@@ -2244,12 +2265,18 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kiyokawa",
     date: "2026-12-26",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ差枚データ＋スロパチ景品入荷",
     avgDiff: -134,
+    lottery: "154",
+    pickupRate: "11.4%",
+    pickupCount: "33/289",
     machines: [
       { name: "L主役は銭形5", detail: "平均+8,800枚・勝率1/2" },
       { name: "Lパチスロガールズ＆パンツァー 最終章", detail: "差枚+4,100枚" },
       { name: "Lパチスロからくりサーカス", detail: "平均+3,733枚・勝率2/3" },
+      { name: "からくり・ゴージャグ", detail: "全系" },
+      { name: "カバネリ海門", detail: "1/2" },
+      { name: "ネオアイム", detail: "1/3" },
     ],
     tails: [null, 538, null, null, null, 100, null, null, 710, null, null],
     notes: [
@@ -2259,6 +2286,8 @@ export const pickupReports: PickupReport[] = [
       "みんレポ平均G数 4,196",
       "みんレポ勝率 96/289",
       "出典：みんレポ（https://min-repo.com/3552872/）",
+      "その他8台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137140902158373199）",
     ],
   },
   {
@@ -3263,7 +3292,12 @@ export const pickupReports: PickupReport[] = [
       { name: "新台・増台", detail: "バジリスクⅣ（ミッション完了）・とある2（1/2）・ゴエモン・カンスケ・ToLOVEる・アズレン・虚構推理" },
       { name: "メイン・準メイン", detail: "東京喰種・カバネリ海門・ミリオンゴッド・ヴヴヴ2・北斗・真打吉宗・SAOⅡ・獣王" },
     ],
-    notes: ["確定🌈報告13機種", "出典：鷲宮れぽーと（https://x.com/slotaireport/status/2136496796994310483）"],
+    notes: [
+      "確定🌈報告13機種",
+      "出典：鷲宮れぽーと（https://x.com/slotaireport/status/2136496796994310483）",
+      "全系 東リベ、1/2 L炎炎2・ToLOVEる・禁書目録2、2台並び6箇所、その他50台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137455326584856778）",
+    ],
   },
   {
     shopId: "maruhan-fukaya",
@@ -6740,6 +6774,7 @@ export const pickupReports: PickupReport[] = [
     shopId: "mu-kawaguchishiba",
     date: "2026-12-23",
     topic: "旧イベント日 （3のつく日）",
+    lottery: "96",
     machines: [
       { name: "スマスロ ミリオンゴッド-神々の軌跡-", detail: "平均+4,506枚・勝率2/3" },
       { name: "Lパチスロ炎炎ノ消防隊2", detail: "平均+1,919枚・勝率2/3" },
@@ -6750,6 +6785,8 @@ export const pickupReports: PickupReport[] = [
       "平均G数 2,897",
       "勝率 87/268",
       "出典：みんレポ（https://min-repo.com/3546526/）",
+      "その他6台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137447514643272015）",
     ],
   },
   {
