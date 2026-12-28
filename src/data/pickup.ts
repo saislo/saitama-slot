@@ -1835,7 +1835,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "kitakoshigaya-uno",
     date: "2026-12-26",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -21,
     machines: [
       { name: "スマスロ スーパーブラックジャック", detail: "平均+5,100枚・勝率2/2" },
       { name: "スマスロゼーガペインETR", detail: "平均+4,640枚・勝率4/4" },
@@ -1846,6 +1847,11 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,131",
       "勝率 88/236",
       "出典：みんレポ（https://min-repo.com/3553187/）",
+      "スロレポ平均差枚 -21",
+      "スロレポ平均G数 3,111",
+      "スロレポ勝率 88/236",
+      "スロレポ優秀：ゼーガペインETR、ゴジラ対エヴァンゲリオン 2",
+      "出典：スロレポ（https://www.slorepo.com/hall/1120/）",
     ],
   },
   {
@@ -1868,6 +1874,17 @@ export const pickupReports: PickupReport[] = [
       "平均G数 2,132",
       "勝率 35/107",
       "出典：スロレポ（https://www.slorepo.com/hall/706/）",
+    ],
+  },
+  {
+    shopId: "kitaageo-uno",
+    date: "2026-12-26",
+    topic: "スロレポ差枚データ",
+    avgDiff: 73,
+    notes: [
+      "平均G数 1,546",
+      "勝率 60/164",
+      "出典：スロレポ（https://www.slorepo.com/hall/1119/）",
     ],
   },
   {
@@ -1955,7 +1972,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "mizuhodai-uno",
     date: "2026-12-26",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -237,
     machines: [
       { name: "スマスロ 東京リベンジャーズ", detail: "差枚+5,240枚" },
       { name: "スロット ワールドダイスター", detail: "差枚+4,430枚" },
@@ -1966,6 +1984,10 @@ export const pickupReports: PickupReport[] = [
       "平均G数 4,294",
       "勝率 101/279",
       "出典：みんレポ（https://min-repo.com/3553103/）",
+      "スロレポ平均差枚 -237",
+      "スロレポ平均G数 4,195",
+      "スロレポ勝率 98/279",
+      "出典：スロレポ（https://www.slorepo.com/hall/254/）",
     ],
   },
   {
@@ -3190,7 +3212,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kawaguchi",
     date: "2026-12-25",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -14,
     machines: [
       { name: "Lパチスロ炎炎ノ消防隊2", detail: "平均+4,300枚・勝率3/3" },
       { name: "Lパチスロ彼女、お借りします", detail: "平均+3,800枚・勝率1/2" },
@@ -3202,6 +3225,11 @@ export const pickupReports: PickupReport[] = [
       "勝率 143/375",
       "末尾2 +359、末尾4 +330、末尾6 +205、末尾7 +114",
       "出典：みんレポ（https://min-repo.com/3550916/）",
+      "スロレポ平均差枚 -14",
+      "スロレポ平均G数 2,912",
+      "スロレポ勝率 143/375",
+      "スロレポ優秀：Lパチスロ炎炎ノ消防隊2",
+      "出典：スロレポ（https://www.slorepo.com/hall/1359/）",
     ],
   },
   {
