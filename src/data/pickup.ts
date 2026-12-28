@@ -2,6 +2,79 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    "shopId": "garden-kitatoda",
+    "date": "2026-12-27",
+    "topic": "周年日",
+    "lottery": "オンライン2,529人",
+    "pickupRate": "16.3%",
+    "pickupCount": "104/635",
+    "machines": [
+      {
+        "name": "バジ4・かのかり",
+        "detail": "全系（2機種）"
+      },
+      {
+        "name": "かぐや",
+        "detail": "1/3"
+      },
+      {
+        "name": "番長番付",
+        "detail": "3台並び（1箇所）"
+      },
+      {
+        "name": "東京喰種×2・マイ6×3・カバネリ海門×3・ゴージャグ〜マイ6・ゼーガペイン・モンハンSB",
+        "detail": "2台並び（11箇所）"
+      }
+    ],
+    "notes": [
+      "並び1,020人",
+      "その他60台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137512435863187492）"
+    ]
+  },
+  {
+    "shopId": "garden-kawaguchi-angyo",
+    "date": "2026-12-27",
+    "topic": "仰天月間・仰天GARDEN〜団結〜2日目・至高極・毎日全系",
+    "lottery": "並び195人",
+    "pickupRate": "19.0%",
+    "pickupCount": "99/520",
+    "machines": [
+      {
+        "name": "リコリコ・ヨルムン",
+        "detail": "全🌈（2機種）"
+      },
+      {
+        "name": "獣王",
+        "detail": "全系（1機種）"
+      },
+      {
+        "name": "ゴージャグ・真打吉宗・マギレコ",
+        "detail": "1/2（3機種）"
+      },
+      {
+        "name": "GOD・L炎炎2",
+        "detail": "1/3（2機種）"
+      },
+      {
+        "name": "沖ブラ",
+        "detail": "7台並び（1箇所）"
+      },
+      {
+        "name": "番長番付・東京喰種",
+        "detail": "3台並び（2箇所）"
+      },
+      {
+        "name": "沖ゴ・ジャグガ・カバネリ",
+        "detail": "2台並び（3箇所）"
+      }
+    ],
+    "notes": [
+      "その他32台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137516350872678761）"
+    ]
+  },
+  {
     shopId: "grandgarden-ageo",
     date: "2026-12-26",
     topic: "グランドオープン②日目",

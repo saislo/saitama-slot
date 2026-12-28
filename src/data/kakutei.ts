@@ -9,6 +9,33 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
       flash: true,
       rows: [
         {
+          "shopId": "smartgarden-musashiurawa",
+          "marks": [
+            {
+              "machine": "バジリスク4",
+              "emoji": "🌈",
+              "count": 6,
+              "note": "全・朝カス"
+            },
+            {
+              "machine": "Lカバネリ",
+              "emoji": "🌈"
+            },
+            {
+              "machine": "ヴヴヴ2",
+              "emoji": "🌈"
+            },
+            {
+              "machine": "SBJ",
+              "emoji": "🌈"
+            },
+            {
+              "machine": "ダンバイン",
+              "emoji": "🦒"
+            }
+          ]
+        },
+        {
           shopId: "garden-kitayono",
           marks: [
             { machine: "番長番付", emoji: "🌈", note: "全" },

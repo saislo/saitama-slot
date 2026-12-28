@@ -2,6 +2,22 @@ import type { DiaryArticle } from "./types";
 
 export const diary: DiaryArticle[] = [
   {
+    "slug": "ichibankan-higashitokorozawa-1229-warikiri-mk",
+    "date": "2026-12-28",
+    "title": "12/29 一番舘東所沢 大改装オープン4日目×裏割/切リサーチ取材初開催 狙い目まとめ",
+    "shopId": "ichibankan-higashitokorozawa",
+    "author": "mk",
+    "excerpt": "大改装オープン4日目にスロットジャーナルの裏割/切リサーチ取材が初開催。MKさんは全台系と1/2の仕掛けに期待。",
+    "body": [
+      "一番舘東所沢の2026年12月29日（火）は、12/26の大改装オープンから4日目です。スロットジャーナルの裏割/切リサーチ取材が初開催となります。",
+      "MKさんは、大改装オープンからの勢いが続いているところに初開催の取材が重なるため、朝から参加したい日としています。",
+      "仕掛け予想として、全台系では全🌈と全🦒🌈の両方に期待し、1/2では半🌈・半🦒🌈の可能性も挙げています。",
+      "大改装により総台数は800台、スロットは375台から510台へ増台されています。",
+      "参考：MKさんのXポスト（12/28）",
+      "元ポスト：https://x.com/mai97817898/status/2137529636771004424"
+    ]
+  },
+  {
     slug: "maruhan-tokorozawa-1229-digslot-mk",
     date: "2026-12-28",
     title: "12/29 マルハン所沢 ディグスロ×BIG THANK YOU 狙い目まとめ",
