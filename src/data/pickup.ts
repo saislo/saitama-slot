@@ -2,6 +2,70 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "garden-kamifukuoka",
+    date: "2026-12-28",
+    topic: "シャルミッション参【極選】・庭の日",
+    lottery: "並び159人",
+    pickupRate: "13.9%",
+    pickupCount: "39/279",
+    machines: [
+      { name: "無職転生・獣王・かのかり・マギレコ・ミラクル・マイ6・いせかる", detail: "全系（7機種）" },
+      { name: "GOD・番長番付", detail: "1/2（2機種）" },
+      { name: "乙女5・リコリコ", detail: "3台並び（2箇所）" },
+    ],
+    notes: [
+      "出典：イベシル（https://x.com/eveshiru/status/2137585315246473243）",
+    ],
+  },
+  {
+    shopId: "newasahi-higashimatsuyama",
+    date: "2026-12-28",
+    topic: "グランドオープン3日目・12時開店",
+    lottery: "353",
+    pickupRate: "38.2%",
+    pickupCount: "138/361",
+    machines: [
+      { name: "ヴヴヴ2・マイ6・ネオアイム・ハッピー・スタハナ・東京喰種", detail: "1/2（6機種）" },
+    ],
+    notes: [
+      "出典：イベシル（https://x.com/eveshiru/status/2137567829151076431）",
+    ],
+  },
+  {
+    shopId: "ageo-uno",
+    date: "2026-12-28",
+    topic: "アゲスロ結果速報",
+    lottery: "61",
+    machines: [
+      { name: "モンキーターンV・タクトオーパス・レヴュースタァライト・頭文字D 2nd・バイオRE:3・ドッチ・ルパン三世", detail: "列1/2（7箇所）" },
+    ],
+    notes: [
+      "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2137553181018382347）",
+    ],
+  },
+  {
+    shopId: "maruhan-washimiya",
+    date: "2026-12-28",
+    topic: "8のつく日",
+    machines: [
+      { name: "マギレコ", detail: "注目" },
+    ],
+    notes: [
+      "出典：https://x.com/999999Q9Q/status/2137590923265765519",
+    ],
+  },
+  {
+    shopId: "maruhan-kawaguchi",
+    date: "2026-12-28",
+    topic: "周年月間・カレーの日",
+    machines: [
+      { name: "レヴュースタァライト", detail: "キャラ誕合わせで丸ごと、という見方" },
+    ],
+    notes: [
+      "出典：https://x.com/999999Q9Q/status/2137596423629865320",
+    ],
+  },
+  {
     shopId: "maruki-toda",
     date: "2026-12-28",
     topic: "みんレポ差枚データ",
@@ -602,10 +666,16 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "daiichi-sakado",
     date: "2026-12-28",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ差枚データ＋これが、俺等の安心感",
     totalDiff: 1490,
     avgDiff: 4,
+    lottery: "並び174人",
+    pickupRate: "11.7%",
+    pickupCount: "47/400",
     machines: [
+      { name: "マギレコ・スト6・DUOアンコール", detail: "全系（3機種）" },
+      { name: "真打吉宗", detail: "1/2" },
+      { name: "ネオアイム・マイ5", detail: "3台並び（2箇所）" },
       { name: "L邪神ちゃんドロップキック", detail: "平均+4,070枚・勝率1/2" },
       { name: "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝", detail: "平均+3,883枚・勝率3/4" },
       { name: "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION", detail: "差枚+3,488枚" },
@@ -615,6 +685,8 @@ export const pickupReports: PickupReport[] = [
       "平均G数 8,572",
       "勝率 151/400",
       "出典：みんレポ（https://min-repo.com/3555964/）",
+      "全系 マギレコ・スト6・DUOアンコール、1/2 真打吉宗、3台並び ネオアイム・マイ5。その他26台。",
+      "出典：イベシル（https://x.com/eveshiru/status/2137580645534859360）",
     ],
   },
   {
@@ -798,10 +870,16 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "daiichi-kasumigaseki",
     date: "2026-12-28",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ差枚データ＋毎日そこにある安心感",
     totalDiff: 42192,
     avgDiff: 212,
+    lottery: "並び51人",
+    pickupRate: "10.0%",
+    pickupCount: "20/199",
     machines: [
+      { name: "いざ番長・新鬼3", detail: "全系（2機種）" },
+      { name: "リコリコ", detail: "1/3" },
+      { name: "ゴージャグ", detail: "3台並び（1箇所）" },
       { name: "スマスロ スーパーブラックジャック", detail: "差枚+7,627枚" },
       { name: "L戦国乙女４ 戦乱に閃く炯眼の軍師", detail: "差枚+6,418枚" },
       { name: "スマスロ新鬼武者3", detail: "平均+5,977枚・勝率1/2" },
@@ -811,6 +889,8 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,595",
       "勝率 70/199",
       "出典：みんレポ（https://min-repo.com/3556179/）",
+      "全系 いざ番長・新鬼3、1/3 リコリコ、3台並び ゴージャグ。その他11台。",
+      "出典：イベシル（https://x.com/eveshiru/status/2137575912455725484）",
     ],
   },
   {
