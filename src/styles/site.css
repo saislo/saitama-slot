@@ -62,6 +62,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: #f5f7ef;
 }
 .brand { display: flex; align-items: center; gap: 8px; min-width: 0; text-decoration: none; color: #f5f7ef; }
+.saislo-mark-picture { display: contents; }
 .brand-mark { flex: none; width: auto; height: 42px; display: block; border-radius: 12px; }
 .brand-copy { display: grid; line-height: 1.15; }
 .brand-copy small { font-size: 11px; color: #d9e7b8; font-weight: 700; }
