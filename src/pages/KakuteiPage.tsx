@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { KakuteiReportForm } from "../components/KakuteiReportForm";
-import { kakuteiByMonth, markClass } from "../data/kakutei";
+import { formatKakCount, groupKakMarks, groupMarkClass, kakuteiByMonth, kakuteiDaysForPage } from "../data/kakutei";
 import { shopById } from "../data/shops";
 import { AREAS } from "../data/types";
 import { md, mdw, msUntilNextJstMidnight, norm, parseDate, shiftDate, todayJst, weekday } from "../lib/dates";
@@ -38,9 +38,7 @@ function useTodayJst() {
 }
 
 function allKakuteiDays() {
-  return Object.values(kakuteiByMonth)
-    .flat()
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+  return kakuteiDaysForPage(Object.values(kakuteiByMonth).flat()).sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
 function dateSearchText(iso: string) {
@@ -50,9 +48,9 @@ function dateSearchText(iso: string) {
   return [iso, `${y}${mm}${dd}`, `${m}/${d}`, `${mm}/${dd}`, `${m}-${d}`, `${mm}-${dd}`, `${m}月${d}日`, `${y}年${m}月${d}日`, md(iso), mdw(iso), weekday(iso)].join(" ");
 }
 
-function rowSearchText(shopId: string, topic: string | undefined, marks: { machine: string; emoji: string; note?: string }[]) {
+function rowSearchText(shopId: string, topic: string | undefined, marks: { machine: string; emoji: string; count?: number; note?: string }[]) {
   const shop = shopById[shopId];
-  const markText = marks.map((mk) => `${mk.machine} ${mk.emoji} ${mk.note ?? ""}`).join(" ");
+  const markText = marks.map((mk) => `${mk.machine} ${mk.emoji} ${formatKakCount(mk.count)} ${mk.note ?? ""}`).join(" ");
   return `${shop?.name ?? ""} ${shop?.area ?? ""} ${shop?.city ?? ""} ${(shop?.aliases ?? []).join(" ")} ${topic ?? ""} ${markText}`;
 }
 
@@ -66,7 +64,7 @@ export function KakuteiPage() {
   const [area, setArea] = useState(() => localStorage.getItem(PREF_KEY) || "");
   const [pickedDate, setPickedDate] = useState("");
   const [q, setQ] = useState("");
-  const monthDays = kakuteiByMonth[ym] ?? [];
+  const monthDays = kakuteiDaysForPage(kakuteiByMonth[ym] ?? []);
   const allDays = useMemo(() => allKakuteiDays(), []);
   const dateOptions = useMemo(() => allDays.map((day) => day.date), [allDays]);
   const nq = norm(q);
@@ -238,13 +236,17 @@ export function KakuteiPage() {
                     </span>
                     <div className="kak-foot">
                       <ul className="kak-chips">
-                        {row.marks.map((mk, i) => (
-                          <li className={markClass(mk.emoji)} key={`${mk.machine}-${mk.emoji}-${i}`}>
-                            {mk.machine}
-                            <span>
-                              {mk.emoji}
-                              {mk.count && mk.count > 1 ? <small>×{mk.count}</small> : null}
-                              {mk.note ? <small>（{mk.note}）</small> : null}
+                        {groupKakMarks(row.marks).map((group, gi) => (
+                          <li className={groupMarkClass(group.marks)} key={`${group.machine}-${gi}`}>
+                            {group.machine}
+                            <span className="kak-mark-bits">
+                              {group.marks.map((mk, i) => (
+                                <span key={`${mk.emoji}-${i}`}>
+                                  {mk.emoji}
+                                  {formatKakCount(mk.count) ? <small>{formatKakCount(mk.count)}</small> : null}
+                                </span>
+                              ))}
+                              {group.notes.length ? <small>（{group.notes.join("・")}）</small> : null}
                             </span>
                           </li>
                         ))}

@@ -1,4 +1,4 @@
-import type { KakDay } from "./types";
+import type { KakDay, KakMark, KakRow } from "./types";
 
 export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-10": [],
@@ -38,7 +38,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         {
           shopId: "garden-kitayono",
           marks: [
-            { machine: "番長番付", emoji: "🌈", note: "全" },
+            { machine: "番長番付", emoji: "🌈", count: 12, note: "全" },
           ],
         },
         {
@@ -128,7 +128,6 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           marks: [
             { machine: "Lカバネリ", emoji: "🥇" },
             { machine: "東京喰種", emoji: "🥈", note: "有馬パネル" },
-            { machine: "ハピジャグ", emoji: "🥈" },
           ],
         },
         {
@@ -171,7 +170,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "grandgarden-ageo",
           marks: [
             { machine: "東京喰種", emoji: "🌈", count: 17, note: "全" },
-            { machine: "東京喰種", emoji: "🦒", count: 18 },
+            { machine: "東京喰種", emoji: "🦒", count: 18, note: "全" },
             { machine: "魔法少女にあこがれて", emoji: "🌈", count: 3, note: "全" },
             { machine: "モンハンライズ", emoji: "🌈", count: 2 },
             { machine: "モンハンライズ", emoji: "🦒", count: 1 },
@@ -268,7 +267,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "末尾7、ゾロ目が強め",
           marks: [
             { machine: "マギレコ", emoji: "🌈", count: 8, note: "全" },
-            { machine: "マギレコ", emoji: "🦒", count: 8 },
+            { machine: "マギレコ", emoji: "🦒", count: 8, note: "全" },
             { machine: "バイオ5", emoji: "🌈", count: 3, note: "全" },
             { machine: "防振り", emoji: "🌈", count: 3, note: "全" },
             { machine: "戦国乙女5", emoji: "🌈", count: 2 },
@@ -424,7 +423,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         {
           shopId: "ageo-uno",
           marks: [
-            { machine: "ゼーガペイン", emoji: "🌈", note: "全" },
+            { machine: "ゼーガペイン", emoji: "🌈", count: 3, note: "全" },
           ],
         },
         {
@@ -583,7 +582,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "ゴッドイーター", emoji: "🌈", count: 3, note: "全・朝カス" },
             { machine: "SBJ", emoji: "🌈", count: 3, note: "全" },
             { machine: "ゼーガペイン", emoji: "🌈", count: 3, note: "全" },
-            { machine: "山佐3台3機種", emoji: "🌈", note: "全" },
+            { machine: "山佐3台3機種", emoji: "🌈", count: 3, note: "全" },
             { machine: "東京喰種", emoji: "🌈", count: 5, note: "列全・666番台連日" },
             { machine: "東京喰種", emoji: "🦒", count: 2 },
             { machine: "東京喰種", emoji: "🏆", count: 3 },
@@ -808,7 +807,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         {
           shopId: "ageo-uno",
           marks: [
-            { machine: "L彼女、お借りします", emoji: "🌈", note: "全" },
+            { machine: "L彼女、お借りします", emoji: "🌈", count: 4, note: "全" },
           ],
         },
         {
@@ -1209,7 +1208,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "ageo-uno",
           topic: "④の付く日・パチンコ新台入替初日（抽選37人）",
           marks: [
-            { machine: "LBタコスロ", emoji: "🌈", note: "全" },
+            { machine: "LBタコスロ", emoji: "🌈", count: 2, note: "全" },
           ],
         },
       ],
@@ -1273,7 +1272,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "ageo-uno",
           topic: "3のつく日・新台入替初日（抽選55人）",
           marks: [
-            { machine: "モグモグ風林火山", emoji: "🌈", note: "全" },
+            { machine: "モグモグ風林火山", emoji: "🌈", count: 3, note: "全" },
           ],
         },
       ],
@@ -1327,9 +1326,9 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "東京喰種", emoji: "🦒", count: 2 },
             { machine: "東京喰種", emoji: "🏆", count: 2 },
             { machine: "マギレコ", emoji: "🌈", count: 2, note: "全" },
-            { machine: "マギレコ", emoji: "🦒", count: 2 },
+            { machine: "マギレコ", emoji: "🦒", count: 2, note: "全" },
             { machine: "ツインエンジェル2", emoji: "🌈", count: 1, note: "全" },
-            { machine: "ツインエンジェル2", emoji: "🦒", count: 1 },
+            { machine: "ツインエンジェル2", emoji: "🦒", count: 1, note: "全" },
             { machine: "GOD", emoji: "🌈", count: 1 },
             { machine: "獣王", emoji: "🦒", count: 1 },
             { machine: "リコリコ", emoji: "🦒", count: 1 },
@@ -1437,8 +1436,8 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "ageo-uno",
           topic: "1のつく日・超キノコ狩り2nd",
           marks: [
-            { machine: "SAO", emoji: "🌈", note: "全" },
-            { machine: "モンスターハンターライズ", emoji: "🌈", note: "全" },
+            { machine: "SAO", emoji: "🌈", count: 3, note: "全" },
+            { machine: "モンスターハンターライズ", emoji: "🌈", count: 3, note: "全" },
           ],
         },
       ],
@@ -1455,4 +1454,62 @@ export function markClass(emoji: string) {
   if (SETTING6.has(emoji)) return "k6";
   if (SETTING5.has(emoji)) return "k5";
   return "k4";
+}
+
+const JUGGLER_PATTERN =
+  /ジャグラー|マイジャグ|マイ[456]|ネオアイム|アイムジャグラー|アイム(?!ス)|ファンキー|ゴージャグ|ゴーゴージャグ|ハピジャグ|ハッピー.?ジャグ|ハッピージャグラー|ジャグラーガールズ|ジャグガ|ガールズ|ミスタージャグラー|ウルトラミラクルジャグラー|ミラクルジャグラー|ウルミラ|ジャグ系/;
+
+export function isJugglerMachine(machine: string) {
+  return JUGGLER_PATTERN.test(machine.replace(/\s/g, ""));
+}
+
+export function kakuteiMarksForPage(marks: KakMark[]) {
+  return marks.filter((mk) => !isJugglerMachine(mk.machine));
+}
+
+export function kakuteiRowsForPage(rows: KakRow[]) {
+  return rows
+    .map((row) => ({ ...row, marks: kakuteiMarksForPage(row.marks) }))
+    .filter((row) => row.marks.length > 0);
+}
+
+export function kakuteiDaysForPage(days: KakDay[]) {
+  return days
+    .map((day) => ({ ...day, rows: kakuteiRowsForPage(day.rows) }))
+    .filter((day) => day.rows.length > 0);
+}
+
+export type KakMarkGroup = {
+  machine: string;
+  marks: KakMark[];
+  notes: string[];
+};
+
+export function groupKakMarks(marks: KakMark[]): KakMarkGroup[] {
+  const groups: KakMarkGroup[] = [];
+  for (const mk of marks) {
+    const last = groups[groups.length - 1];
+    if (last && last.machine === mk.machine) {
+      last.marks.push(mk);
+      if (mk.note && !last.notes.includes(mk.note)) last.notes.push(mk.note);
+      continue;
+    }
+    groups.push({
+      machine: mk.machine,
+      marks: [mk],
+      notes: mk.note ? [mk.note] : [],
+    });
+  }
+  return groups;
+}
+
+export function groupMarkClass(marks: KakMark[]) {
+  if (marks.some((mk) => SETTING6.has(mk.emoji))) return "k6";
+  if (marks.some((mk) => SETTING5.has(mk.emoji))) return "k5";
+  if (marks.some((mk) => mk.emoji)) return "k4";
+  return "k-ann";
+}
+
+export function formatKakCount(count?: number) {
+  return typeof count === "number" && count >= 1 ? `×${count}` : "";
 }
