@@ -154,7 +154,6 @@ export function KakuteiPage() {
           onChange={(e) => setQ(e.target.value)}
         />
       </div>
-      <p className="hit-count">{hitCount ? `${hitCount}件` : days.length ? "0件" : null}</p>
       <p className="kak-key">
         <span>🌈 設定6</span>
         <span>🦒🐸🎇🍁⚡️🍀 設定5以上</span>
