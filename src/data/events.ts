@@ -327,6 +327,12 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "daiei-kodama", tags: [{ cat: "event", text: "集大成チャレンジ来店取材" }] },
     { shopId: "arena-fujimino", tags: [{ cat: "event", text: "2026ファイナルカウントダウン取材" }] },
     { shopId: "pachinko-kisai", tags: [{ cat: "event", text: "スロットモンスター（干支モン）" }] },
+    { shopId: "sds-kamisato", tags: [{ cat: "visit", text: "まりも来店" }, { cat: "other", text: "Thank you" }] },
+    { shopId: "sds-kumagaya", tags: [{ cat: "other", text: "Thank you" }] },
+    { shopId: "ds-hanazono", tags: [{ cat: "anniv", text: "14周年" }] },
+    { shopId: "ds-sugito", tags: [{ cat: "other", text: "Thank you" }] },
+    { shopId: "ds-sakado", tags: [{ cat: "other", text: "Thank you" }] },
+    { shopId: "sds-kounosu", tags: [{ cat: "other", text: "Thank you" }] },
   ],
   "2026-12-28": [
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "雷鳴の極" }] },
