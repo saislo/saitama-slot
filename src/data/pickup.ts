@@ -216,7 +216,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "mizuhodai-uno",
     date: "2026-12-27",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -195,
     machines: [
       { name: "Lパチスロ かぐや様は告らせたい", detail: "平均+4,627枚・勝率3/3" },
       { name: "スマスロ マギアレコード 魔法少女まどか☆マギカ外伝", detail: "平均+2,870枚・勝率1/3" },
@@ -227,6 +228,11 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,627",
       "勝率 92/279",
       "出典：みんレポ（https://min-repo.com/3554855/）",
+      "スロレポ平均差枚 -195",
+      "スロレポ平均G数 3,574",
+      "スロレポ勝率 91/279",
+      "スロレポ優秀：Lパチスロ かぐや様は告らせたい、スマスロ マギアレコード 魔法少女まどか☆マギカ外伝、スマスロ獣王",
+      "出典：スロレポ（https://www.slorepo.com/hall/254/）",
     ],
   },
   {
@@ -262,7 +268,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "daiichi-yashio",
     date: "2026-12-27",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -126,
     machines: [
       { name: "Lパチスロ ゴジラ対エヴァンゲリオン2", detail: "平均+3,713枚・勝率3/3" },
       { name: "スマスロ 攻殻機動隊", detail: "平均+2,549枚・勝率3/4" },
@@ -273,6 +280,11 @@ export const pickupReports: PickupReport[] = [
       "平均G数 3,787",
       "勝率 72/240",
       "出典：みんレポ（https://min-repo.com/3554742/）",
+      "スロレポ平均差枚 -126",
+      "スロレポ平均G数 3,711",
+      "スロレポ勝率 72/240",
+      "スロレポ優秀：ゴジラ対エヴァンゲリオン 2",
+      "出典：スロレポ（https://www.slorepo.com/hall/1200/）",
     ],
   },
   {
@@ -345,7 +357,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "ageo-uno",
     date: "2026-12-27",
-    topic: "アゲスロ結果速報＋みんレポ差枚データ",
+    topic: "アゲスロ結果速報＋みんレポ・スロレポ差枚データ",
+    avgDiff: -289,
     lottery: "63",
     machines: [
       { name: "LゼーガペインETR", detail: "全🌈" },
@@ -362,6 +375,11 @@ export const pickupReports: PickupReport[] = [
       "みんレポ平均G数 3,796",
       "みんレポ勝率 135/408",
       "出典：みんレポ（https://min-repo.com/3555059/）",
+      "スロレポ平均差枚 -289",
+      "スロレポ平均G数 3,657",
+      "スロレポ勝率 132/408",
+      "スロレポ優秀：ゼーガペインETR",
+      "出典：スロレポ（https://www.slorepo.com/hall/1107/）",
     ],
   },
   {
@@ -880,7 +898,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "newdaiei3",
     date: "2026-12-27",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
+    avgDiff: -148,
     machines: [
       { name: "L牙狼 闇を照らす者", detail: "平均+4,628枚・勝率1/2" },
       { name: "真打 吉宗", detail: "平均+4,069枚・勝率2/3" },
@@ -891,6 +910,11 @@ export const pickupReports: PickupReport[] = [
       "平均G数 5,472",
       "勝率 75/206",
       "出典：みんレポ（https://min-repo.com/3554380/）",
+      "スロレポ平均差枚 -148",
+      "スロレポ平均G数 5,330",
+      "スロレポ勝率 75/206",
+      "スロレポ優秀：真打 吉宗、スロット ソードアート・オンラインⅡ、押忍！番長番付",
+      "出典：スロレポ（https://www.slorepo.com/hall/707/）",
     ],
   },
   {
@@ -1586,7 +1610,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "daiichi-kasumigaseki",
     date: "2026-12-27",
-    topic: "みんレポ差枚データ＋イベシル結果",
+    topic: "みんレポ・スロレポ差枚データ＋イベシル結果",
+    avgDiff: -257,
     lottery: "73",
     machines: [
       { name: "ダイスター・Vivy", detail: "全系" },
@@ -1601,6 +1626,11 @@ export const pickupReports: PickupReport[] = [
       "平均G数 4,193",
       "勝率 66/199",
       "出典：みんレポ（https://min-repo.com/3554462/）",
+      "スロレポ平均差枚 -257",
+      "スロレポ平均G数 4,140",
+      "スロレポ勝率 66/199",
+      "スロレポ優秀：スマスロ 攻殻機動隊",
+      "出典：スロレポ（https://www.slorepo.com/hall/1208/）",
     ],
   },
   {
