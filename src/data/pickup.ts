@@ -1432,6 +1432,27 @@ export const pickupReports: PickupReport[] = [
     ],
   },
   {
+    shopId: "garden-okegawa",
+    date: "2026-12-27",
+    topic: "周年日",
+    lottery: "並び197人",
+    pickupRate: "17.8%",
+    pickupCount: "56/314",
+    machines: [
+      { name: "ヴヴヴ・アズレン", detail: "全系（2機種）" },
+      { name: "バジ4・マギレコ", detail: "1/2（2機種）" },
+      { name: "モンキー・マイ5", detail: "1/3（2機種）" },
+      { name: "天膳", detail: "その他全系（1機種）" },
+      { name: "東京喰種〜番長番付", detail: "8台並び（1箇所）" },
+      { name: "天膳〜リコリコ・モンハン〜乙女5", detail: "4台並び（2箇所）" },
+      { name: "真打吉宗・カバネリ海門", detail: "2台並び（2箇所）" },
+    ],
+    notes: [
+      "その他18台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137581573604327867）",
+    ],
+  },
+  {
     shopId: "peark-soka",
     date: "2026-12-27",
     topic: "みんレポ差枚データ",
