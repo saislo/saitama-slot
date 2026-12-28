@@ -4,16 +4,43 @@ import { KakuteiReportForm } from "../components/KakuteiReportForm";
 import { kakuteiByMonth, markClass } from "../data/kakutei";
 import { shopById } from "../data/shops";
 import { AREAS } from "../data/types";
-import { daysInMonth, md, mdw, norm, parseDate, weekday } from "../lib/dates";
+import { md, mdw, msUntilNextJstMidnight, norm, parseDate, shiftDate, todayJst, weekday } from "../lib/dates";
 import { useMyhome } from "../lib/myhome";
 
 const MONTHS = ["2026-10", "2026-11", "2026-12"];
 const PREF_KEY = "saitama_area";
+const RECENT_DAYS = 3;
 
-function monthBounds(ym: string) {
-  const [y, m] = ym.split("-").map(Number);
-  const last = String(daysInMonth(y, m)).padStart(2, "0");
-  return { min: `${ym}-01`, max: `${ym}-${last}` };
+function useTodayJst() {
+  const [today, setToday] = useState(() => todayJst());
+
+  useEffect(() => {
+    let timer = 0;
+    const sync = () => {
+      window.clearTimeout(timer);
+      setToday(todayJst());
+      timer = window.setTimeout(sync, msUntilNextJstMidnight() + 50);
+    };
+    const onVisible = () => {
+      if (document.visibilityState === "visible") sync();
+    };
+    sync();
+    document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("focus", onVisible);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("focus", onVisible);
+    };
+  }, []);
+
+  return today;
+}
+
+function allKakuteiDays() {
+  return Object.values(kakuteiByMonth)
+    .flat()
+    .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
 function dateSearchText(iso: string) {
@@ -34,21 +61,28 @@ export function KakuteiPage() {
   const nav = useNavigate();
   const ym = MONTHS.includes(month ?? "") ? month! : "2026-12";
   const my = useMyhome();
+  const today = useTodayJst();
+  const recentFrom = shiftDate(today, -RECENT_DAYS);
   const [area, setArea] = useState(() => localStorage.getItem(PREF_KEY) || "");
   const [pickedDate, setPickedDate] = useState("");
   const [q, setQ] = useState("");
-  const days = kakuteiByMonth[ym] ?? [];
-  const dateOptions = useMemo(() => [...days].map((day) => day.date).sort((a, b) => (a < b ? 1 : -1)), [days]);
-  const { min, max } = monthBounds(ym);
+  const monthDays = kakuteiByMonth[ym] ?? [];
+  const allDays = useMemo(() => allKakuteiDays(), []);
+  const dateOptions = useMemo(() => allDays.map((day) => day.date), [allDays]);
   const nq = norm(q);
-
-  useEffect(() => {
-    setPickedDate("");
-  }, [ym]);
+  const searching = Boolean(nq);
+  const defaultRecent = !pickedDate && !searching;
+  const dateMin = dateOptions.length ? dateOptions[dateOptions.length - 1] : today;
+  const dateMax = dateOptions.length ? (dateOptions[0] > today ? dateOptions[0] : today) : today;
 
   const filteredDays = useMemo(() => {
-    return days
-      .filter((day) => !pickedDate || day.date === pickedDate)
+    const source = pickedDate || searching ? allDays : monthDays;
+    return source
+      .filter((day) => {
+        if (pickedDate) return day.date === pickedDate;
+        if (searching) return true;
+        return day.date >= recentFrom;
+      })
       .map((day) => ({
         ...day,
         rows: day.rows.filter((row) => {
@@ -62,14 +96,19 @@ export function KakuteiPage() {
         }),
       }))
       .filter((d) => d.rows.length);
-  }, [days, area, my, pickedDate, nq]);
+  }, [allDays, monthDays, area, my, pickedDate, nq, searching, recentFrom]);
 
   const hitCount = filteredDays.reduce((n, day) => n + day.rows.length, 0);
   const selectDates = pickedDate && !dateOptions.includes(pickedDate) ? [pickedDate, ...dateOptions] : dateOptions;
-  const pickedHasReports = !pickedDate || days.some((day) => day.date === pickedDate);
+  const pickedHasReports = !pickedDate || allDays.some((day) => day.date === pickedDate);
+  const defaultDateLabel = searching ? "すべての日付" : "3日前まで";
 
   function clearDate() {
     setPickedDate("");
+  }
+
+  function pickDate(next: string) {
+    setPickedDate(next);
   }
 
   return (
@@ -84,7 +123,7 @@ export function KakuteiPage() {
       </div>
       <div className="month-tabs">
         {MONTHS.map((m) => (
-          <Link key={m} to={`/kakutei/${m}`} aria-current={ym === m ? "true" : undefined} onClick={(e) => { e.preventDefault(); nav(`/kakutei/${m}`); }}>
+          <Link key={m} to={`/kakutei/${m}`} aria-current={ym === m ? "true" : undefined} onClick={(e) => { e.preventDefault(); setPickedDate(""); nav(`/kakutei/${m}`); }}>
             {Number(m.slice(5))}月
           </Link>
         ))}
@@ -106,21 +145,21 @@ export function KakuteiPage() {
           ))}
         </div>
       </div>
-      {days.length > 0 ? (
+      {allDays.length > 0 ? (
         <div className="kak-date-filter">
           <label htmlFor="kak-date-select">日付で絞り込む</label>
           <div className="chips kak-date-chips" role="tablist" aria-label="日付">
             <button type="button" className="chip" aria-pressed={!pickedDate} onClick={clearDate}>
-              すべての日付
+              {defaultDateLabel}
             </button>
             {dateOptions.map((dt) => (
-              <button key={dt} type="button" className="chip" aria-pressed={pickedDate === dt} onClick={() => setPickedDate(dt)}>
+              <button key={dt} type="button" className="chip" aria-pressed={pickedDate === dt} onClick={() => pickDate(dt)}>
                 {md(dt)}({weekday(dt)})
               </button>
             ))}
           </div>
-          <select id="kak-date-select" value={pickedDate} onChange={(e) => setPickedDate(e.target.value)}>
-            <option value="">すべての日付</option>
+          <select id="kak-date-select" value={pickedDate} onChange={(e) => pickDate(e.target.value)}>
+            <option value="">{defaultDateLabel}</option>
             {selectDates.map((dt) => (
               <option key={dt} value={dt}>
                 {dateOptions.includes(dt) ? `${md(dt)}(${weekday(dt)})` : dt}
@@ -131,10 +170,10 @@ export function KakuteiPage() {
             <input
               id="kak-date-input"
               type="date"
-              min={min}
-              max={max}
+              min={dateMin}
+              max={dateMax}
               value={pickedDate}
-              onChange={(e) => setPickedDate(e.target.value)}
+              onChange={(e) => pickDate(e.target.value)}
               aria-label="日付を選ぶ"
             />
             <button type="button" className="kak-date-clear" onClick={clearDate} disabled={!pickedDate}>
@@ -154,6 +193,9 @@ export function KakuteiPage() {
           onChange={(e) => setQ(e.target.value)}
         />
       </div>
+      {defaultRecent ? (
+        <p className="kak-recent-note">※ 3日前までを表示中（過去分は日付検索・キーワード検索から探せます）</p>
+      ) : null}
       <p className="kak-key">
         <span>🌈 設定6</span>
         <span>🦒🐸🎇🍁⚡️🍀 設定5以上</span>
@@ -215,8 +257,8 @@ export function KakuteiPage() {
           </section>
         );
       })}
-      {days.length === 0 ? <p className="empty">この月の確定報告はまだありません。</p> : null}
-      {days.length > 0 && filteredDays.length === 0 ? (
+      {!searching && !pickedDate && monthDays.length === 0 ? <p className="empty">この月の確定報告はまだありません。</p> : null}
+      {filteredDays.length === 0 && (searching || pickedDate || monthDays.length > 0) ? (
         <p className="empty">
           {pickedDate && !pickedHasReports
             ? "この日付の確定報告はありません。"
@@ -225,10 +267,14 @@ export function KakuteiPage() {
               : area === "マイホ"
                 ? pickedDate
                   ? "登録したマイホに、この日付の確定報告はありません。"
-                  : "登録したマイホに、この月の確定報告はありません。"
+                  : defaultRecent
+                    ? "登録したマイホに、直近3日の確定報告はありません。"
+                    : "登録したマイホに、条件に合う確定報告はありません。"
                 : pickedDate
                   ? "この日付の条件に合うお店はありません。"
-                  : "この条件のお店はありません。"}
+                  : defaultRecent
+                    ? "直近3日の条件に合う確定報告はありません。"
+                    : "この条件のお店はありません。"}
         </p>
       ) : null}
       <KakuteiReportForm />
