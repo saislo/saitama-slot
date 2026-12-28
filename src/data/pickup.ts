@@ -2,6 +2,52 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "grandgarden-ageo",
+    date: "2026-12-26",
+    topic: "グランドオープン②日目",
+    lottery: "並び339人",
+    machines: [
+      { name: "獣王・シェイク・まほあこ・スタァライト・ななつま・SBJ・GE・ゼーガペイン", detail: "全系（8機種）" },
+      { name: "東京喰種", detail: "列全" },
+      { name: "ネオアイム×2", detail: "3台並び（2箇所）" },
+      { name: "ファンキー・マイ6・ネオアイム×3・Vivy〜かのかり", detail: "2台並び（6箇所）" },
+    ],
+    notes: [
+      "その他62台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137465490436174226）",
+    ],
+  },
+  {
+    shopId: "garden-kawaguchi-angyo",
+    date: "2026-12-26",
+    topic: "仰天月間・仰天GARDEN〜団結〜・毎日全系",
+    lottery: "並び189人",
+    pickupRate: "12.8%",
+    pickupCount: "67/520",
+    machines: [
+      { name: "マンキン", detail: "全🌈" },
+      { name: "Lハナビ", detail: "全系" },
+      { name: "SAOⅡ・星矢黄金・GOD・新鬼3", detail: "1/3" },
+      { name: "ひぐらし祭2〜LB不二子", detail: "6台並び" },
+      { name: "リコリコ・沖ゴ", detail: "2台並び（2箇所）" },
+    ],
+    notes: [
+      "その他39台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137495618406719839）",
+    ],
+  },
+  {
+    shopId: "garden-kitatoda",
+    date: "2026-12-26",
+    topic: "周年月間",
+    lottery: "オンライン385人",
+    notes: [
+      "並び242人",
+      "その他16台",
+      "出典：イベシル（https://x.com/eveshiru/status/2137490418871001356）",
+    ],
+  },
+  {
     shopId: "daiei-washimiya",
     date: "2026-12-26",
     topic: "月イチ周年日・ダイエーフェニックス",
