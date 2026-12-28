@@ -78,9 +78,19 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "asaka-uno",
     date: "2026-12-27",
-    topic: "スロレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
     avgDiff: -89,
+    machines: [
+      { name: "スマスロ スーパーリオエース2", detail: "平均+2,565枚・勝率1/2" },
+      { name: "スマスロ バジリスク～甲賀忍法帖～Ⅳ", detail: "平均+1,477枚・勝率1/3" },
+      { name: "スロットVivy‐Fluorite Eye’s Song‐", detail: "平均+1,387枚・勝率1/3" },
+    ],
+    tails: [null, 135, null, 305, null, 133, null, 128, null, 676, 137],
     notes: [
+      "旧イベント日（1のつく日、20日）",
+      "平均G数 1,896",
+      "勝率 56/188",
+      "出典：みんレポ（https://min-repo.com/3554761/）",
       "スロレポ平均差枚 -89",
       "スロレポ平均G数 1,872",
       "スロレポ勝率 53/188",
