@@ -2,6 +2,73 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    shopId: "maruhan-iruma",
+    date: "2026-12-27",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "L南国育ち SPECIAL", detail: "平均+3,750枚・勝率2/2" },
+      { name: "スマスロ 攻殻機動隊", detail: "平均+3,067枚・勝率2/3" },
+      { name: "スマスロ モンスターハンターライズ:サンブレイク", detail: "平均+2,200枚・勝率4/4" },
+    ],
+    tails: [null, null, null, 51, null, null, 689, null, 920, null, 294],
+    notes: [
+      "旧イベント日（7のつく日）",
+      "平均G数 5,919",
+      "勝率 142/349",
+      "出典：みんレポ（https://min-repo.com/3555037/）",
+    ],
+  },
+  {
+    shopId: "maruhan-kamisato",
+    date: "2026-12-27",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "Lパチスロ革命機ヴァルヴレイヴ", detail: "平均+2,600枚・勝率3/3" },
+      { name: "スマスロ リコリス・リコイル", detail: "平均+2,300枚・勝率4/5" },
+      { name: "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION", detail: "平均+2,033枚・勝率2/3" },
+    ],
+    tails: [null, null, null, null, 1038, null, 9, null, null, null, null],
+    notes: [
+      "旧イベント日（7のつく日）",
+      "平均G数 4,166",
+      "勝率 124/326",
+      "出典：みんレポ（https://min-repo.com/3555028/）",
+    ],
+  },
+  {
+    shopId: "newyork-p1",
+    date: "2026-12-27",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "SアイムジャグラーＥＸ", detail: "平均+438枚・勝率2/2" },
+      { name: "ゴーゴージャグラー３", detail: "平均+375枚・勝率1/3" },
+      { name: "ネオアイムジャグラーEX", detail: "平均-10枚・勝率2/4" },
+    ],
+    tails: [null, null, null, null, null, null, 73, 167, null, null, null],
+    notes: [
+      "旧イベント日（日曜日）",
+      "平均G数 1,588",
+      "勝率 10/36",
+      "出典：みんレポ（https://min-repo.com/3554977/）",
+    ],
+  },
+  {
+    shopId: "megagaia-iwatsuki",
+    date: "2026-12-27",
+    topic: "みんレポ差枚データ",
+    machines: [
+      { name: "スマスロ とある魔術の禁書目録2", detail: "平均+2,508枚・勝率3/4" },
+      { name: "SHAKE BONUS TRIGGER", detail: "平均+2,203枚・勝率3/3" },
+      { name: "スマスロ 沖ドキ!DUO アンコール", detail: "平均+2,103枚・勝率7/8" },
+    ],
+    tails: [null, 133, null, null, null, null, 70, 123, null, 155, null],
+    notes: [
+      "平均G数 4,160",
+      "勝率 271/714",
+      "出典：みんレポ（https://min-repo.com/3554953/）",
+    ],
+  },
+  {
     shopId: "mizuhodai-uno",
     date: "2026-12-27",
     topic: "みんレポ差枚データ",
@@ -74,17 +141,24 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kawagoe",
     date: "2026-12-27",
-    topic: "スロレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ",
     avgDiff: -152,
     machines: [
       { name: "L戦国乙女5 業火を穿つ宿焔の双刃", detail: "優秀機種" },
+      { name: "L戦国乙女5 業火を穿つ宿焔の双刃", detail: "平均+4,433枚・勝率10/15" },
+      { name: "スマスロ モンスターハンターライズ", detail: "平均+2,240枚・勝率3/5" },
+      { name: "SHAKE BONUS TRIGGER", detail: "平均+1,800枚・勝率2/2" },
     ],
+    tails: [null, 119, 134, null, null, null, 106, null, null, null, 51],
     notes: [
       "スロレポ平均差枚 -152",
       "スロレポ平均G数 5,113",
       "スロレポ勝率 175/467",
       "スロレポ優秀：L戦国乙女5 業火を穿つ宿焔の双刃",
       "出典：スロレポ（https://www.slorepo.com/hall/1360/）",
+      "みんレポ平均G数 5,890",
+      "みんレポ勝率 175/467",
+      "出典：みんレポ（https://min-repo.com/3555027/）",
     ],
   },
   {
@@ -118,16 +192,23 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "ageo-uno",
     date: "2026-12-27",
-    topic: "アゲスロ結果速報",
+    topic: "アゲスロ結果速報＋みんレポ差枚データ",
     lottery: "63",
     machines: [
       { name: "LゼーガペインETR", detail: "全🌈" },
       { name: "L甲鉄城のカバネリ 海門決戦", detail: "特定箇所仕掛け（1箇所）" },
+      { name: "スマスロゼーガペインETR", detail: "平均+5,370枚・勝率2/3" },
+      { name: "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION", detail: "平均+3,650枚・勝率2/2" },
+      { name: "Lアズールレーン THE ANIMATION", detail: "平均+1,827枚・勝率3/3" },
     ],
+    tails: [null, null, 379, null, null, null, null, null, null, 204, null],
     notes: [
       "その他 14台",
       "S担当つぶやき示唆「(｡>﹏<｡) ｲﾀﾀ」→ゼーガペイン全🌈",
       "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2137193926297899195）",
+      "みんレポ平均G数 3,796",
+      "みんレポ勝率 135/408",
+      "出典：みんレポ（https://min-repo.com/3555059/）",
     ],
   },
   {
@@ -376,6 +457,11 @@ export const pickupReports: PickupReport[] = [
       "平均G数 2,622",
       "勝率 40/85",
       "出典：みんレポ（https://min-repo.com/3554510/）",
+      "スロレポ平均差枚 +152",
+      "スロレポ平均G数 2,509",
+      "スロレポ勝率 40/85",
+      "スロレポ優秀：末尾8",
+      "出典：スロレポ（https://www.slorepo.com/hall/564/）",
     ],
   },
   {
@@ -1275,15 +1361,22 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kawaguchi",
     date: "2026-12-27",
-    topic: "7のつく日",
+    topic: "7のつく日＋みんレポ差枚データ",
     lottery: "360",
     machines: [
       { name: "絆2天膳", detail: "6台設置が主役、隣のLカバネリ1台と合わせて高稼働" },
       { name: "Lカバネリ", detail: "隣の1台も高稼働" },
       { name: "戦国乙女5", detail: "両端を除く真ん中に高稼働、末尾⑦寄せの気配" },
+      { name: "スマスロバジリスク～甲賀忍法帖～絆2 天膳 BLACK EDITION", detail: "平均+3,500枚・勝率6/6" },
+      { name: "Lダーリン・イン・ザ・フランキス", detail: "平均+2,950枚・勝率1/2" },
+      { name: "スマスロ タコスロ", detail: "平均+2,450枚・勝率2/2" },
     ],
+    tails: [null, null, null, null, null, null, 811, 32, null, null, 631],
     notes: [
       "出典：https://x.com/999999Q9Q/status/2137230527581315544",
+      "みんレポ平均G数 5,659",
+      "みんレポ勝率 136/375",
+      "出典：みんレポ（https://min-repo.com/3555026/）",
     ],
   },
   {
