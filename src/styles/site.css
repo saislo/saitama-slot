@@ -689,18 +689,6 @@ body.staff-mode { padding-bottom: env(safe-area-inset-bottom, 0px); }
 }
 .staff-kicker { margin: 0; font-size: 12px; font-weight: 800; color: #d9e7b8; }
 .staff-top h1 { margin: 2px 0 0; font-size: 22px; font-weight: 900; line-height: 1.25; }
-.staff-lock {
-  flex: none;
-  min-height: 44px;
-  min-width: 72px;
-  padding: 8px 12px;
-  border: 1px solid #3f4a32;
-  border-radius: 12px;
-  background: #1b2115;
-  color: #f5f7ef;
-  font-size: 14px;
-  font-weight: 800;
-}
 .staff-card {
   display: grid;
   gap: 14px;
@@ -710,14 +698,14 @@ body.staff-mode { padding-bottom: env(safe-area-inset-bottom, 0px); }
   border-radius: 18px;
   box-shadow: var(--shadow);
 }
-.staff-gate label, .staff-field label, .staff-hall label, .staff-label {
+.staff-field label, .staff-hall label, .staff-label {
   display: grid;
   gap: 6px;
   font-size: 13px;
   font-weight: 800;
 }
 .staff-field, .staff-hall { display: grid; gap: 8px; position: relative; }
-.staff-field small, .staff-hall small, .staff-gate small { font-weight: 600; color: var(--sub); }
+.staff-field small, .staff-hall small { font-weight: 600; color: var(--sub); }
 .staff-page input, .staff-page textarea {
   width: 100%;
   min-height: 48px;
