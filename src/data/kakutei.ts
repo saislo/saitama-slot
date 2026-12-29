@@ -14,8 +14,10 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "番長番付", emoji: "🦒", count: 1 },
             { machine: "カイジ", emoji: "🌈", count: 1 },
             { machine: "北斗転生", emoji: "🦒", count: 1 },
+            { machine: "北斗転生", emoji: "🌈", count: 1 },
             { machine: "異世界かるてっと", emoji: "🌈", count: 1 },
             { machine: "ゴッドイーター", emoji: "🌈", count: 1 },
+            { machine: "SBJ", emoji: "🌈", count: 1 },
           ],
         },
         {
