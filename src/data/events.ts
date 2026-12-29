@@ -305,7 +305,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "niraku-kounosu-nakai", lottery: "200", tags: [{ cat: "event", text: "ニラクリサーチ" }] },
     { shopId: "niraku-hanyu", lottery: "200超", tags: [{ cat: "event", text: "ニラクリサーチ" }] },
     { shopId: "newasahi-higashimatsuyama", lottery: "315", tags: [{ cat: "other", text: "12/29からOPEN 11:00・ピンク抽選券は10:00締切" }] },
-    { shopId: "maruhan-kawagoe", tags: [{ cat: "other", text: "こども店長" }, { cat: "other", text: "BIG THANK YOU" }, { cat: "gift", text: "賞品入荷" }] },
+    { shopId: "maruhan-kawagoe", lottery: "400", tags: [{ cat: "other", text: "こども店長" }, { cat: "other", text: "BIG THANK YOU" }, { cat: "gift", text: "賞品入荷" }] },
     { shopId: "maruhan-iruma", lottery: "209", tags: [{ cat: "anniv", text: "周年月間" }, { cat: "event", text: "やばたにえん" }, { cat: "gift", text: "賞品入荷" }] },
     { shopId: "maruhan-kiyokawa", lottery: "227", tags: [{ cat: "event", text: "やばたにえん" }, { cat: "anniv", text: "18周年月間" }, { cat: "gift", text: "賞品入荷" }, { cat: "gift", text: "販売会（たまご・16:00）" }] },
     { shopId: "maruhan-kawaguchi", tags: [{ cat: "anniv", text: "周年月間" }, { cat: "other", text: "BIG THANK YOU" }, { cat: "event", text: "撃斬牙狼取材（初開催）" }] },
