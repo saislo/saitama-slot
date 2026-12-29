@@ -26,6 +26,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "GOD", emoji: "🏆", count: 1 },
           ],
         },
+        {
+          shopId: "maruhan-kiyokawa",
+          marks: [
+            { machine: "リコリコ", emoji: "🏆", count: 1 },
+          ],
+        },
       ],
     },
     {
