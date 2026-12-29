@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from "react";
-import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
+import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { SITE } from "../data/site";
 import { relDay } from "../lib/dates";
 import { useHomeDateJst } from "../lib/homeDate";
@@ -89,6 +89,9 @@ export function Layout() {
           <p>各ホールのHPやSNS等で最終確認することを推奨します。</p>
           <p>当サイトでは利用状況の把握のためGoogleアナリティクスを使用しています。アクセス情報の収集にCookieを使用しますが、個人を特定する情報は含まれません。</p>
         </div>
+        <p className="foot-contact">
+          <Link to="/contact">修正のご連絡・改善のご要望はこちら</Link>
+        </p>
         <p className="foot-links">
           <a href={SITE.xUrl} target="_blank" rel="noopener">
             X {SITE.xHandle}
