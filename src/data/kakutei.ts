@@ -97,6 +97,68 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             }
           ]
         },
+        {
+          shopId: "grandgarden-yashio",
+          marks: [
+            { machine: "炎炎2", emoji: "🌈", count: 5 },
+            { machine: "炎炎2", emoji: "🏆", count: 5 },
+            { machine: "モンハンライズ", emoji: "🌈", count: 2 },
+            { machine: "モンハンライズ", emoji: "🦒", count: 2 },
+            { machine: "獣王", emoji: "🌈", count: 1 },
+            { machine: "獣王", emoji: "🦒", count: 2 },
+            { machine: "リコリコ", emoji: "🦒", count: 1 },
+            { machine: "真打吉宗", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "garden-nishiurawa",
+          marks: [
+            { machine: "東リベ", emoji: "🌈", count: 3, note: "合同" },
+          ],
+        },
+        {
+          shopId: "daiichi-sakado",
+          marks: [
+            { machine: "SAO PB", emoji: "🌈", count: 1 },
+            { machine: "SAO PB", emoji: "🦒", count: 1 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 2 },
+            { machine: "カバネリ海門", emoji: "🦒", count: 2 },
+            { machine: "GOD", emoji: "🌈", count: 1 },
+            { machine: "GOD", emoji: "🦒", count: 3 },
+            { machine: "戦コレ6", emoji: "🌈", count: 1 },
+            { machine: "戦コレ6", emoji: "🦒", count: 3 },
+            { machine: "リコリコ", emoji: "🌈", count: 1 },
+            { machine: "リコリコ", emoji: "🦒", count: 2 },
+            { machine: "獣王", emoji: "🌈", count: 1 },
+            { machine: "獣王", emoji: "🦒", count: 2 },
+            { machine: "SAOⅡ", emoji: "🌈", count: 1 },
+            { machine: "乙女5", emoji: "🦒", count: 1 },
+            { machine: "バジ4", emoji: "🦒", count: 1 },
+            { machine: "真打吉宗", emoji: "🦒", count: 1 },
+            { machine: "番長番付", emoji: "🦒", count: 1 },
+            { machine: "ラグナドール", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "daiichi-kasumigaseki",
+          marks: [
+            { machine: "まほあこ", emoji: "🌈", count: 1 },
+            { machine: "まほあこ", emoji: "🦒", count: 1 },
+            { machine: "乙女5", emoji: "🌈", count: 1 },
+            { machine: "ヴヴヴ2", emoji: "🌈", count: 1 },
+            { machine: "番長番付", emoji: "🦒", count: 1 },
+            { machine: "マギレコ", emoji: "🦒", count: 1 },
+            { machine: "カバネリ海門", emoji: "🦒", count: 1 },
+            { machine: "スト6", emoji: "🦒", count: 1 },
+            { machine: "やじきた", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "ageo-uno",
+          marks: [
+            { machine: "ゴッドイーター", emoji: "🌈", count: 3, note: "全" },
+          ],
+        },
       ],
     },
     {

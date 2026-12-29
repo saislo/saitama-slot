@@ -321,7 +321,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "megagarden-tokorozawa", lottery: "211", tags: [{ cat: "visit", text: "BBAの孫来店（いむちゃんねる）" }] },
     { shopId: "garden-kawaguchi-kitaharadai", tags: [{ cat: "visit", text: "リルスロ大集合（あむむ・のあ・ももち・らん・わむ来店）" }, { cat: "event", text: "リアルホール取材" }] },
     { shopId: "garden-kitaasaka", lottery: "110", tags: [{ cat: "event", text: "サンスポホール取材 白の共鳴" }, { cat: "gift", text: "白だし入荷" }] },
-    { shopId: "garden-nishiurawa", tags: [{ cat: "visit", text: "ゆうちゃろ来店" }, { cat: "event", text: "東西戦（東浦和×西浦和合同）" }] },
+    { shopId: "garden-nishiurawa", lottery: "150", tags: [{ cat: "visit", text: "ゆうちゃろ来店" }, { cat: "event", text: "東西戦（東浦和×西浦和合同）" }] },
     { shopId: "garden-higashiurawa", tags: [{ cat: "event", text: "東西戦（東浦和×西浦和合同）" }, { cat: "gift", text: "ニイチク松阪牛・黒毛和牛販売会（16:00〜）" }] },
     { shopId: "arena-iwatsuki", tags: [{ cat: "visit", text: "小柳歩取材来店" }] },
     { shopId: "daiichi-nishiurawa", tags: [{ cat: "event", text: "感謝取材！" }, { cat: "event", text: "感謝取材3DAYS" }, { cat: "event", text: "ミリオンゴッドWEEK" }] },
