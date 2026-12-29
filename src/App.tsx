@@ -8,6 +8,7 @@ const CalendarPage = lazy(() => import("./pages/CalendarPage").then((m) => ({ de
 const DataPage = lazy(() => import("./pages/DataPage").then((m) => ({ default: m.DataPage })));
 const DiaryDetailPage = lazy(() => import("./pages/DiaryPages").then((m) => ({ default: m.DiaryDetailPage })));
 const DiaryListPage = lazy(() => import("./pages/DiaryPages").then((m) => ({ default: m.DiaryListPage })));
+const ContactPage = lazy(() => import("./pages/ContactPage").then((m) => ({ default: m.ContactPage })));
 const KakuteiPage = lazy(() => import("./pages/KakuteiPage").then((m) => ({ default: m.KakuteiPage })));
 const ListPage = lazy(() => import("./pages/ListPage").then((m) => ({ default: m.ListPage })));
 const MapsPage = lazy(() => import("./pages/MapsPage").then((m) => ({ default: m.MapsPage })));
@@ -145,6 +146,14 @@ export function App() {
             element={
               <LazyPage>
                 <MapsPage />
+              </LazyPage>
+            }
+          />
+          <Route
+            path="/contact"
+            element={
+              <LazyPage>
+                <ContactPage />
               </LazyPage>
             }
           />
