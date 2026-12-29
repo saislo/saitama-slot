@@ -1712,6 +1712,22 @@ export const pickupReports: PickupReport[] = [
     ],
   },
   {
+    shopId: "garden-higashiurawa",
+    date: "2026-12-26",
+    topic: "スロパチ来店取材🟦🔰・スロパチ連戦初日・スロット増台2日目",
+    lottery: "並び125人（抽選140人）",
+    machines: [
+      { name: "リコリコ・北斗", detail: "6台並び【197-202】" },
+      { name: "サンブレイク・乙女5", detail: "6台並び【477-482】" },
+      { name: "L炎炎2〜天膳〜バジ4", detail: "6台並び【146-151】" },
+      { name: "攻殻機動隊〜化物語〜東リベ", detail: "6台並び【384-389】" },
+    ],
+    notes: [
+      "6台並び×5（投稿本文で確認できた4箇所を掲載）",
+      "出典：ikechinpachislo（https://x.com/ikechinpachislo/status/2137722774198350091）",
+    ],
+  },
+  {
     shopId: "garden-kitatoda",
     date: "2026-12-26",
     topic: "周年月間",
