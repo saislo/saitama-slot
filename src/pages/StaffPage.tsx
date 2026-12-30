@@ -13,6 +13,7 @@ import {
   kakuteiTsv,
   normalizeHallName,
   postStaffSubmission,
+  FormSubmitError,
   readStaffAuthor,
   readStaffHistory,
   readStaffKey,
@@ -39,7 +40,7 @@ type StaffMode = "simple" | "detail";
 
 const SUBMIT_OK = "✅ 送信完了！スプレッドシート記録＆埼スロナビに自動反映されます。";
 const SUBMIT_FAIL = "送信に失敗しました。少し待って再度押すか、下の『コピー』で手動貼付してください。";
-const SUBMIT_BUSY = "送信中…（10〜30秒ほどかかります）";
+const SUBMIT_BUSY = "送信中…（最大2分ほどかかる場合があります）";
 
 function insertAtCursor(el: HTMLTextAreaElement | null, current: string, token: string, setValue: (next: string) => void) {
   if (!el) {
@@ -598,8 +599,16 @@ export function StaffPage() {
       remember(true);
       clearSubmittedFields();
       setSuccess(SUBMIT_OK);
-    } catch {
-      setError(SUBMIT_FAIL);
+    } catch (err) {
+      if (err instanceof FormSubmitError && err.kind === "timeout") {
+        setError("送信先からの応答がありません。送信済みの可能性もあるため、再送する前に確認するか、下の『コピー』で内容を控えてください。");
+      } else if (err instanceof FormSubmitError && err.kind === "rejected") {
+        setError("受付サービスが送信を受け付けませんでした。管理者にお知らせください。下の『コピー』で手動貼付してください。");
+      } else if (err instanceof FormSubmitError && err.kind === "network") {
+        setError("送信先との通信に失敗しました。送信済みの可能性もあるため、再送する前に確認するか、下の『コピー』で内容を控えてください。");
+      } else {
+        setError(SUBMIT_FAIL);
+      }
     } finally {
       setBusy(false);
     }

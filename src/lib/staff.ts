@@ -5,7 +5,7 @@ import { md, norm } from "./dates";
 /** FormSubmit AJAX endpoint. Hash only — never put a raw email address in source. */
 export const SUBMIT_ENDPOINT = "https://formsubmit.co/ajax/a78e544a094612f0a9bdfa7f4e12a504";
 
-export const STAFF_SUBMIT_TIMEOUT_MS = 65_000;
+export const STAFF_SUBMIT_TIMEOUT_MS = 120_000;
 
 export const STAFF_SHEET_URL =
   "https://docs.google.com/spreadsheets/d/1UjDIqM2ilhBcHYs8T5jWJPM6PMIVLoRrmP5GhSPme4g/edit";
@@ -291,23 +291,62 @@ export async function copyText(text: string) {
   return ok;
 }
 
-export async function postStaffSubmission(payload: Record<string, string>) {
+export type SubmitErrorKind = "timeout" | "network" | "rejected" | "invalid";
+
+export class FormSubmitError extends Error {
+  readonly kind: SubmitErrorKind;
+
+  constructor(kind: SubmitErrorKind) {
+    super("submit failed: " + kind);
+    this.name = "FormSubmitError";
+    this.kind = kind;
+  }
+}
+
+// Do not retry automatically: FormSubmit may deliver a submission even when
+// the browser loses the response, and a second POST would create a duplicate.
+export async function postFormSubmit(payload: Record<string, string>, timeoutMs: number) {
   const controller = new AbortController();
-  const timer = window.setTimeout(() => controller.abort(), STAFF_SUBMIT_TIMEOUT_MS);
-  try {
-    const res = await fetch(SUBMIT_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(payload),
-      keepalive: true,
-      signal: controller.signal,
-    });
-    if (!res.ok) throw new Error("submit failed");
+  const body = JSON.stringify(payload);
+  let rejectTimeout: (reason: FormSubmitError) => void = () => {};
+  const timeout = new Promise<never>((_, reject) => {
+    rejectTimeout = reject;
+  });
+  const timer = window.setTimeout(() => {
+    rejectTimeout(new FormSubmitError("timeout"));
+    controller.abort();
+  }, timeoutMs);
+
+  const send = async () => {
+    let res: Response;
+    try {
+      res = await fetch(SUBMIT_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body,
+        // Browsers limit the combined body size of in-flight keepalive requests to 64 KiB.
+        keepalive: new TextEncoder().encode(body).length <= 60_000,
+        referrerPolicy: "strict-origin-when-cross-origin",
+        signal: controller.signal,
+      });
+    } catch {
+      throw new FormSubmitError(controller.signal.aborted ? "timeout" : "network");
+    }
+    if (!res.ok) throw new FormSubmitError("network");
     const data = (await res.json().catch(() => null)) as { success?: string | boolean } | null;
-    if (data && (data.success === false || data.success === "false")) throw new Error("submit failed");
+    if (!data || typeof data !== "object") throw new FormSubmitError("invalid");
+    if (data.success === false || data.success === "false") throw new FormSubmitError("rejected");
+    if (data.success !== true && data.success !== "true") throw new FormSubmitError("invalid");
     return res;
+  };
+
+  try {
+    return await Promise.race([send(), timeout]);
   } finally {
     window.clearTimeout(timer);
   }
 }
 
+export async function postStaffSubmission(payload: Record<string, string>) {
+  return postFormSubmit(payload, STAFF_SUBMIT_TIMEOUT_MS);
+}

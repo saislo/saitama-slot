@@ -1,4 +1,4 @@
-import { SUBMIT_ENDPOINT } from "./staff";
+import { postFormSubmit } from "./staff";
 
 export const CONTACT_KINDS = ["情報の間違い", "改善のご要望", "その他"] as const;
 export type ContactKind = (typeof CONTACT_KINDS)[number];
@@ -6,7 +6,7 @@ export type ContactKind = (typeof CONTACT_KINDS)[number];
 export const CONTACT_CONTENT_MAX = 2000;
 export const CONTACT_COOLDOWN_MS = 30_000;
 export const CONTACT_COOLDOWN_KEY = "saitama_contact_last_sent";
-export const CONTACT_SUBMIT_TIMEOUT_MS = 65_000;
+export const CONTACT_SUBMIT_TIMEOUT_MS = 120_000;
 
 export const CONTACT_OK = "送信しました。ご連絡ありがとうございます！";
 export const CONTACT_FAIL = "送信できませんでした。少し待ってから、もう一度お試しください。";
@@ -49,21 +49,5 @@ export function contactCooldownRemaining(now = Date.now()) {
 }
 
 export async function postContactSubmission(payload: Record<string, string>) {
-  const controller = new AbortController();
-  const timer = window.setTimeout(() => controller.abort(), CONTACT_SUBMIT_TIMEOUT_MS);
-  try {
-    const res = await fetch(SUBMIT_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(payload),
-      keepalive: true,
-      signal: controller.signal,
-    });
-    if (!res.ok) throw new Error("submit failed");
-    const data = (await res.json().catch(() => null)) as { success?: string | boolean } | null;
-    if (data && (data.success === false || data.success === "false")) throw new Error("submit failed");
-    return res;
-  } finally {
-    window.clearTimeout(timer);
-  }
+  return postFormSubmit(payload, CONTACT_SUBMIT_TIMEOUT_MS);
 }
