@@ -44,6 +44,18 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "ヴヴヴ2", emoji: "🌈", count: 2 },
           ],
         },
+        {
+          shopId: "grandgarden-yashio",
+          marks: [
+            { machine: "聖闘士星矢", emoji: "🦒", count: 6 },
+            { machine: "聖闘士星矢", emoji: "🌈", count: 2 },
+            { machine: "真打吉宗", emoji: "🦒", count: 2 },
+            { machine: "真打吉宗", emoji: "🌈", count: 1 },
+            { machine: "Sペルソナ5", emoji: "🌈", count: 1 },
+            { machine: "SギアスC.C.", emoji: "🦒", count: 1 },
+            { machine: "このすば", emoji: "🦒", count: 1 },
+          ],
+        },
       ],
     },
     {
