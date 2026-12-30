@@ -339,8 +339,8 @@ export const pickupReports: PickupReport[] = [
         "detail": "1/2（並びと重複）"
       },
       {
-        "name": "4台並び",
-        "detail": "10箇所"
+        "name": "いせかる〜シェイク・ネオアイム・マイ5・GOD・バジ4×2・ToLOVEる〜マンキン・ゴジエヴァ2〜スト6・かのかり〜SBJ・Vivy〜乙女4",
+        "detail": "4台並び（10箇所）"
       },
       {
         "name": "末尾⓪",
@@ -385,6 +385,7 @@ export const pickupReports: PickupReport[] = [
       "平均G数 5,998",
       "勝率 154/400",
       "出典：みんレポ（https://min-repo.com/3559991/）",
+      "イベシル：並び311人",
       "出典：イベシル（https://x.com/eveshiru/status/2138315290261987503）"
     ]
   },
@@ -495,6 +496,10 @@ export const pickupReports: PickupReport[] = [
       {
         "name": "カバネリ海門",
         "detail": "1/3（1機種）"
+      },
+      {
+        "name": "ネオアイム",
+        "detail": "3台並び（1箇所）"
       },
       {
         "name": "マギレコ〜東京喰種",
@@ -2284,6 +2289,10 @@ export const pickupReports: PickupReport[] = [
     "lottery": "73",
     "machines": [
       {
+        "name": "Lうみねこのなく頃に2",
+        "detail": "全🌈（1機種）"
+      },
+      {
         "name": "L東京喰種",
         "detail": "特定箇所仕掛け"
       }
@@ -2353,8 +2362,12 @@ export const pickupReports: PickupReport[] = [
         "detail": "全系（1機種）"
       },
       {
-        "name": "ドラハナ・スタハナ・ニューキン・東京喰種など",
-        "detail": "1/3"
+        "name": "ネオアイム",
+        "detail": "1/2（1機種）"
+      },
+      {
+        "name": "マイ6・ハッピー・ドラハナ・スタハナ・ニューキン・東京喰種",
+        "detail": "1/3（6機種）"
       },
       {
         "name": "番長番付・沖ゴ・カバネリ海門・北斗転生・バジリスク4",
@@ -2584,6 +2597,7 @@ export const pickupReports: PickupReport[] = [
       "勝率 157/349",
       "出典：みんレポ（https://min-repo.com/3558850/）",
       "出典：データ猫（https://x.com/horisi_saitama/status/2138180805348438122）",
+      "出典：MK（https://x.com/mai97817898/status/2138265015212015899）",
       "スロレポ平均差枚 +259",
       "スロレポ平均G数 4,338",
       "スロレポ勝率 157/349",
@@ -2960,6 +2974,7 @@ export const pickupReports: PickupReport[] = [
       "3台並び9本以上、末尾③⑨経由、店長Xがポイント",
       "単品計18台",
       "出典：データ猫（https://x.com/horisi_saitama/status/2138180663174160814）",
+      "出典：MK（https://x.com/mai97817898/status/2138266301667954728）",
       "スロレポ平均差枚 -210",
       "スロレポ平均G数 4,276",
       "スロレポ勝率 170/467",
@@ -3245,7 +3260,8 @@ export const pickupReports: PickupReport[] = [
       "その他12台",
       "出典：イベシル（https://x.com/eveshiru/status/2138192569448444040）",
       "データ猫：初開催のやばたにえんでは、入間と同じ北斗・ゴージャグの全台系と、ジャグラー中心の1/2・1/3がポイント。単品は計11台。",
-      "出典：データ猫（https://x.com/horisi_saitama/status/2138257529360744736）"
+      "出典：データ猫（https://x.com/horisi_saitama/status/2138257529360744736）",
+      "出典：MK（https://x.com/mai97817898/status/2138265400533987427）"
     ]
   },
   {
@@ -8007,6 +8023,7 @@ export const pickupReports: PickupReport[] = [
       "ニブイチ8機種以上、末尾②⑧、店長Xがポイント",
       "単品計33台",
       "出典：データ猫（https://x.com/horisi_saitama/status/2138177090679939306）",
+      "出典：MK（https://x.com/mai97817898/status/2138264381938860206）",
     ],
   },
   {
@@ -8449,6 +8466,8 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（7のつく日）",
       "単品計22台",
       "出典：データ猫（https://x.com/horisi_saitama/status/2137402492233343354）",
+      "出典：データ猫（https://x.com/horisi_saitama/status/2138261701296328969）",
+      "出典：MK（https://x.com/mai97817898/status/2138262064330334340）",
       "平均G数 5,919",
       "勝率 142/349",
       "出典：みんレポ（https://min-repo.com/3555037/）",
@@ -8561,6 +8580,7 @@ export const pickupReports: PickupReport[] = [
     notes: [
       "単品候補：Lカバネリ（582・586）・乙女5（666・668）・SAO2（734・736）ほか",
       "出典：データ猫（https://x.com/horisi_saitama/status/2137402725927387358）",
+      "出典：MK（https://x.com/mai97817898/status/2138263206288093348）",
       "平均G数 4,735",
       "勝率 106/310",
       "出典：みんレポ（https://min-repo.com/3554848/）",
@@ -8635,6 +8655,7 @@ export const pickupReports: PickupReport[] = [
       "店内配分10％以上、全系、1/2系、末尾⑦、店長Xがポイント",
       "単品計42台",
       "出典：データ猫（https://x.com/horisi_saitama/status/2138176152082555168）",
+      "出典：MK（https://x.com/mai97817898/status/2138262648177537510）",
     ],
   },
   {

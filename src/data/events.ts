@@ -153,6 +153,8 @@ export const eventsByDate: Record<string, DayEvent[]> = {
   "2027-01-04": [
     { shopId: "maruhan-kiyokawa", tags: [{ cat: "event", text: "雷鳴の極" }] },
     { shopId: "lg-ageo", tags: [{ cat: "event", text: "天下無双" }] },
+    { shopId: "megagaia-iwatsuki", tags: [{ cat: "visit", text: "GOBOTEN来店取材" }] },
+    { shopId: "peark-soka", tags: [{ cat: "visit", text: "サキドリ来店取材" }] },
   ],
   "2027-01-03": [
     { shopId: "maruhan-tokorozawa", tags: [{ cat: "event", text: "業火の極" }] },
@@ -162,6 +164,17 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "newasahi-higashimatsuyama", tags: [{ cat: "other", text: "11:00〜22:00営業（抽選10:00締切・店頭入場抽選）" }] },
     { shopId: "lacarta-omiya", tags: [{ cat: "gift", text: "総付景品配布" }] },
     { shopId: "garden-kamifukuoka", tags: [{ cat: "visit", text: "規格外来店取材" }, { cat: "gift", text: "総付景品 みかん配布" }] },
+    { shopId: "megagarden-tokorozawa", tags: [{ cat: "event", text: "ロイヤル取材" }, { cat: "visit", text: "上乗恋さん交流会" }] },
+    { shopId: "peark-soka", tags: [{ cat: "visit", text: "スロぱちガール来店取材" }] },
+    { shopId: "peark-shinden", tags: [{ cat: "visit", text: "来店取材あり" }] },
+    { shopId: "peark-kasukabe", tags: [{ cat: "visit", text: "来店取材有" }] },
+    { shopId: "garden-nishiurawa", tags: [{ cat: "visit", text: "橘リノさん来店" }, { cat: "visit", text: "サヤカさん来店" }] },
+    { shopId: "daiichi-kasumigaseki", tags: [{ cat: "visit", text: "しのけんさん来店" }] },
+    { shopId: "arena-tsuruse", tags: [{ cat: "visit", text: "阿波みなみさん取材来店" }] },
+    { shopId: "arena-fujimino", tags: [{ cat: "visit", text: "岡田ちほさん取材来店" }] },
+    { shopId: "jamfriend-asaka", tags: [{ cat: "visit", text: "スロパチ来店取材for埼玉" }] },
+    { shopId: "arena-hiratsuka", tags: [{ cat: "visit", text: "犬丸じゃじゃみさん取材来店" }] },
+    { shopId: "chinjara-kaikan", tags: [{ cat: "event", text: "全員集合取材" }] },
   ],
   "2027-01-02": [
     { shopId: "asuka-sugito", tags: [{ cat: "event", text: "飛鳥進化論" }] },
@@ -210,6 +223,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "peark-shinden", tags: [{ cat: "visit", text: "来店取材あり" }] },
     { shopId: "peark-soka", tags: [{ cat: "visit", text: "スロぱちガール来店PS" }] },
     { shopId: "peark-yatsuka", tags: [{ cat: "visit", text: "フラゲ来店取材" }, { cat: "event", text: "草加JACK合同取材" }] },
+    { shopId: "daiichi-sakado-nissai", tags: [{ cat: "event", text: "NEW YEAR取材" }] },
     { shopId: "smartgarden-musashiurawa", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" }] },
     { shopId: "newasahi-higashimatsuyama", tags: [{ cat: "other", text: "11:00〜22:00営業（抽選10:00締切・店頭入場抽選）" }] },
     { shopId: "lacarta-omiya", tags: [{ cat: "gift", text: "総付景品配布" }] },
@@ -438,6 +452,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "ageo-uno", lottery: "73", tags: [{ cat: "other", text: "抽選人数報告" }] },
     { shopId: "newasahi-higashimatsuyama", lottery: "254", tags: [{ cat: "other", text: "抽選人数報告" }] },
     { shopId: "newcrown-kawagoe2", lottery: "25", tags: [{ cat: "other", text: "抽選人数報告" }] },
+    { shopId: "daiichi-kasumigaseki", lottery: "並び53", tags: [{ cat: "other", text: "抽選人数報告" }] },
   ],
   "2026-12-29": [
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "ナインピース" }] },
