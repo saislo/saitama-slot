@@ -323,10 +323,29 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "daiichi-sakado",
     "date": "2026-12-30",
-    "topic": "みんレポ差枚データ",
+    "topic": "みんレポ差枚データ＋スロパチガール来店S",
     "totalDiff": 47492,
     "avgDiff": 119,
+    "lottery": "420",
+    "pickupRate": "17.7%",
+    "pickupCount": "71/400",
     "machines": [
+      {
+        "name": "マンキン・SBJ・Vivy",
+        "detail": "全系（3機種）"
+      },
+      {
+        "name": "バジリスク4",
+        "detail": "1/2（並びと重複）"
+      },
+      {
+        "name": "4台並び",
+        "detail": "10箇所"
+      },
+      {
+        "name": "末尾⓪",
+        "detail": "ハーフ（24台）"
+      },
       {
         "name": "L邪神ちゃんドロップキック",
         "detail": "平均+4,546枚・勝率1/2・▲（注目機種）"
@@ -365,7 +384,8 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（1のつく日、8のつく日）",
       "平均G数 5,998",
       "勝率 154/400",
-      "出典：みんレポ（https://min-repo.com/3559991/）"
+      "出典：みんレポ（https://min-repo.com/3559991/）",
+      "出典：イベシル（https://x.com/eveshiru/status/2138315290261987503）"
     ]
   },
   {
@@ -463,8 +483,23 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "daiichi-kasumigaseki",
     "date": "2026-12-30",
-    "topic": "みんレポ差枚データ",
+    "topic": "みんレポ差枚データ＋イベシル結果",
+    "lottery": "並び53人",
+    "pickupRate": "10.0%",
+    "pickupCount": "20/199",
     "machines": [
+      {
+        "name": "ゴジエヴァ2・ラグナドール",
+        "detail": "全系（2機種）"
+      },
+      {
+        "name": "カバネリ海門",
+        "detail": "1/3（1機種）"
+      },
+      {
+        "name": "マギレコ〜東京喰種",
+        "detail": "2台並び"
+      },
       {
         "name": "スロット ソードアート・オンラインⅡ",
         "detail": "平均+5,511枚・勝率3/3・☆（優秀機種）"
@@ -503,7 +538,8 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（1のつく日、6のつく日）",
       "平均G数 3,687",
       "勝率 65/199",
-      "出典：みんレポ（https://min-repo.com/3559955/）"
+      "出典：みんレポ（https://min-repo.com/3559955/）",
+      "出典：イベシル（https://x.com/eveshiru/status/2138302499429941406）"
     ]
   },
   {
@@ -2239,6 +2275,94 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均G数 1,979",
       "スロレポ勝率 73/257",
       "出典：スロレポ（https://www.slorepo.com/hall/566/）"
+    ]
+  },
+  {
+    "shopId": "ageo-uno",
+    "date": "2026-12-30",
+    "topic": "末尾⑥",
+    "lottery": "73",
+    "machines": [
+      {
+        "name": "L東京喰種",
+        "detail": "特定箇所仕掛け"
+      }
+    ],
+    "notes": [
+      "末尾⑥（21台）",
+      "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138276572981539160）"
+    ]
+  },
+  {
+    "shopId": "daiei-washimiya",
+    "date": "2026-12-30",
+    "topic": "リニューアル週間・裏挑戦",
+    "machines": [
+      {
+        "name": "北斗・とある2",
+        "detail": "1/2（2機種）"
+      },
+      {
+        "name": "ミリオンゴッド・バジリスクⅣ・MHRサンブレ・エウレカ",
+        "detail": "1/3（4機種）"
+      }
+    ],
+    "notes": [
+      "出典：鷲宮れぽーと（https://x.com/slotaireport/status/2138314040510390437）"
+    ]
+  },
+  {
+    "shopId": "garden-kamifukuoka",
+    "date": "2026-12-30",
+    "topic": "オレンジ狩り",
+    "lottery": "並び180人",
+    "pickupRate": "27.2%",
+    "pickupCount": "76/279",
+    "machines": [
+      {
+        "name": "ダイスター・いざ番長・アズレン・ゴッドイーター・SBJ",
+        "detail": "全系（5機種）"
+      },
+      {
+        "name": "リコリコ・番長番付",
+        "detail": "1/2（2機種）"
+      },
+      {
+        "name": "沖ゴ〜アレックス",
+        "detail": "BOX全"
+      },
+      {
+        "name": "乙女5×2、カバネリ海門",
+        "detail": "3台並び（3箇所）"
+      }
+    ],
+    "notes": [
+      "出典：イベシル（https://x.com/eveshiru/status/2138304803843563630）"
+    ]
+  },
+  {
+    "shopId": "newasahi-higashimatsuyama",
+    "date": "2026-12-30",
+    "topic": "グランドオープン5日目",
+    "lottery": "254",
+    "pickupRate": "30.4%",
+    "pickupCount": "110/361",
+    "machines": [
+      {
+        "name": "マギレコ",
+        "detail": "全系（1機種）"
+      },
+      {
+        "name": "ドラハナ・スタハナ・ニューキン・東京喰種など",
+        "detail": "1/3"
+      },
+      {
+        "name": "番長番付・沖ゴ・カバネリ海門・北斗転生・バジリスク4",
+        "detail": "2台並び（5箇所）"
+      }
+    ],
+    "notes": [
+      "出典：イベシル（https://x.com/eveshiru/status/2138300009842106376）"
     ]
   },
   {
