@@ -2,6 +2,130 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    "shopId": "maruhan-kamisato",
+    "date": "2026-12-29",
+    "topic": "みんレポ差枚データ",
+    "machines": [
+      {
+        "name": "スロット ソードアート・オンラインⅡ",
+        "detail": "平均+7,660枚・勝率5/5・☆（優秀機種）"
+      },
+      {
+        "name": "スマスロ新鬼武者3",
+        "detail": "平均+3,733枚・勝率2/3・▲（注目機種）"
+      }
+    ],
+    "tails": [
+      170,
+      421,
+      null,
+      null,
+      263,
+      null,
+      null,
+      null,
+      null,
+      null,
+      65
+    ],
+    "notes": [
+      "平均G数 2,863",
+      "勝率 101/326",
+      "出典：みんレポ（https://min-repo.com/3558829/）"
+    ]
+  },
+  {
+    "shopId": "kitakoshigaya-uno",
+    "date": "2026-12-29",
+    "topic": "みんレポ差枚データ",
+    "machines": [
+      {
+        "name": "パチスロ ディスクアップ２",
+        "detail": "平均+2,720枚・勝率2/2・☆（優秀機種）"
+      },
+      {
+        "name": "スマスロ サンダーV",
+        "detail": "平均+2,115枚・勝率2/2・◯（優秀機種）"
+      },
+      {
+        "name": "L戦国乙女5 業火を穿つ宿焔の双刃",
+        "detail": "平均+2,025枚・勝率2/4・▲（注目機種）"
+      },
+      {
+        "name": "ファンキージャグラー２ＫＴ",
+        "detail": "平均+1,142枚・勝率4/5・◯（優秀機種）"
+      },
+      {
+        "name": "スマスロ新鬼武者3",
+        "detail": "平均+1,035枚・勝率1/2・▲（注目機種）"
+      }
+    ],
+    "tails": [
+      156,
+      717,
+      null,
+      99,
+      null,
+      92,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "notes": [
+      "平均G数 3,767",
+      "勝率 81/236",
+      "出典：みんレポ（https://min-repo.com/3558811/）"
+    ]
+  },
+  {
+    "shopId": "megagaia-iwatsuki",
+    "date": "2026-12-29",
+    "topic": "みんレポ差枚データ",
+    "machines": [
+      {
+        "name": "スマスロ ミリオンゴッド-神々の軌跡-",
+        "detail": "平均+1,893枚・勝率11/24・▲（注目機種）"
+      },
+      {
+        "name": "アレックス ブライト",
+        "detail": "平均+1,740枚・勝率2/2・◯（優秀機種）"
+      },
+      {
+        "name": "スマスロ北斗の拳 転生の章2",
+        "detail": "平均+1,542枚・勝率4/6・▲（注目機種）"
+      },
+      {
+        "name": "L東京喰種",
+        "detail": "平均+1,532枚・勝率27/40・▲（注目機種）"
+      },
+      {
+        "name": "スマスロ サンダーV",
+        "detail": "平均+807枚・勝率3/3・◯（優秀機種）"
+      }
+    ],
+    "tails": [
+      null,
+      null,
+      null,
+      null,
+      56,
+      36,
+      48,
+      95,
+      null,
+      8,
+      null
+    ],
+    "notes": [
+      "旧イベント日（9のつく日）",
+      "平均G数 4,518",
+      "勝率 288/714",
+      "出典：みんレポ（https://min-repo.com/3558773/）"
+    ]
+  },
+  {
     "shopId": "kitaageo-uno",
     "date": "2026-12-29",
     "topic": "みんレポ差枚データ",
@@ -584,7 +708,7 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "ageo-uno",
     "date": "2026-12-29",
-    "topic": "アゲスロ結果速報",
+    "topic": "アゲスロ結果速報＋みんレポ差枚データ",
     "machines": [
       {
         "name": "ゴッドイーター リザレクション",
@@ -597,11 +721,43 @@ export const pickupReports: PickupReport[] = [
       {
         "name": "聖闘士星矢 黄金十二宮",
         "detail": "1/2（1機種）"
+      },
+      {
+        "name": "A-SLOT+ ディスクアップ ULTRAREMIX",
+        "detail": "平均+2,040枚・勝率2/2・☆（優秀機種）"
+      },
+      {
+        "name": "スマスロ ゴッドイーター リザレクション",
+        "detail": "平均+1,217枚・勝率2/3・▲（注目機種）"
+      },
+      {
+        "name": "Lパチスロうみねこのなく頃に2",
+        "detail": "平均+965枚・勝率2/2・◯（優秀機種）"
+      },
+      {
+        "name": "スマスロ タコスロ",
+        "detail": "平均+815枚・勝率2/2・◯（優秀機種）"
       }
+    ],
+    "tails": [
+      192,
+      null,
+      null,
+      null,
+      null,
+      307,
+      null,
+      null,
+      164,
+      321,
+      null
     ],
     "notes": [
       "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2137911134250520800）",
-      "出典：おきらく（https://x.com/okiraku_slo/status/2137938615837847784）"
+      "出典：おきらく（https://x.com/okiraku_slo/status/2137938615837847784）",
+      "平均G数 3,810",
+      "勝率 159/408",
+      "出典：みんレポ（https://min-repo.com/3558821/）"
     ],
     "lottery": "54"
   },
