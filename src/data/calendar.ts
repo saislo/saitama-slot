@@ -76,6 +76,7 @@ export const calendarEvents: CalEvent[] = [
   { date: "2026-12-27", kind: "anniv", title: "★ガーデン北戸田駅前", detail: "10周年（SINCE 2016.12.27）", shopId: "garden-kitatoda" },
   { date: "2026-12-31", kind: "note", title: "スーパーライブガーデン行田 営業時間", detail: "年末年始の営業案内：12/31は10:00〜20:00（12/28〜30、1/1〜3は10:00〜22:45）", shopId: "slg-gyoda" },
   { date: "2026-12-31", kind: "note", title: "ライブガーデン上尾 営業時間", detail: "年末年始の営業案内：12/31は10:00〜20:00（12/28〜30、1/1〜3は10:00〜22:50）", shopId: "lg-ageo" },
+  { date: "2026-12-31", kind: "note", title: "やすだ東大宮 営業時間", detail: "年末年始も通常通り10:00〜23:00営業（遊技終了22:45）", shopId: "yasuda-higashiomiya" },
   ...bdays.map(([date, title]) => ({ date, kind: "bday" as const, title })),
 ];
 
