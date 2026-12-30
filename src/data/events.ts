@@ -432,6 +432,9 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"shopId":"daiichi-musashinagase","tags":[{"cat":"event","text":"ザ・対決！スロットメーカーバトル来店取材（46枚スロットver.）"}]},
     {"shopId":"lacarta-sakado","tags":[{"cat":"other","text":"万枚定量制"},{"cat":"event","text":"ゴーゴージャグラーオススメWEEK（ラ・カータ坂戸・鶴ヶ島・日高・上里合同）"}]},
     {"shopId":"megagarden-tokorozawa-pachinko","tags":[{"cat":"other","text":"SAOシリーズ オススメ（12/28〜1/3）"}]},
+    { shopId: "ageo-uno", lottery: "73", tags: [{ cat: "other", text: "抽選人数報告" }] },
+    { shopId: "newasahi-higashimatsuyama", lottery: "254", tags: [{ cat: "other", text: "抽選人数報告" }] },
+    { shopId: "newcrown-kawagoe2", lottery: "25", tags: [{ cat: "other", text: "抽選人数報告" }] },
   ],
   "2026-12-29": [
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "ナインピース" }] },
