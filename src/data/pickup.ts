@@ -2,6 +2,71 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    "shopId": "garden-kawaguchi-angyo",
+    "date": "2026-12-29",
+    "topic": "肉の日・仰天月間・仰天GARDEN〜団結〜4日目・スロパチ来店取材🟦",
+    "pickupRate": "15.9%",
+    "pickupCount": "83/520",
+    "machines": [
+      {
+        "name": "ヴヴヴ・からくり2・モグモグ・LBサンダー・アレックス",
+        "detail": "全系（5機種）"
+      },
+      {
+        "name": "GOD",
+        "detail": "1/3（1機種）"
+      },
+      {
+        "name": "モンハンSB・ゴージャグ・ジャグガ・マイ6〜マイ5・東京喰種・北斗転生〜GGO",
+        "detail": "6台並び（6箇所）"
+      },
+      {
+        "name": "バジ4・番長番付・ゴージャグ",
+        "detail": "2台並び（3箇所）"
+      },
+      {
+        "name": "かのかり",
+        "detail": "その他全系（1機種）"
+      }
+    ],
+    "notes": [
+      "並び124人",
+      "その他20台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138198920966885619）"
+    ]
+  },
+  {
+    "shopId": "garden-kitatoda",
+    "date": "2026-12-29",
+    "topic": "周年月間・スロパチ来店取材🟧",
+    "pickupRate": "10.8%",
+    "pickupCount": "69/635",
+    "machines": [
+      {
+        "name": "カバネリ・GGO・Vivy",
+        "detail": "全系（3機種）"
+      },
+      {
+        "name": "マイ6・カバネリ海門",
+        "detail": "6台並び（2箇所）"
+      },
+      {
+        "name": "東京喰種・ヴヴヴ2・ヴヴヴ・SAOⅡ・マイ6・バジ4・番長番付×2・カバネリ海門×3・ゴージャグ・乙女5・L炎炎2・ジャグガ",
+        "detail": "3台並び（15箇所）"
+      },
+      {
+        "name": "🅿️リコリコ〜リゼロ鬼がかり2（331〜352）",
+        "detail": "パチンコ1BOX仕掛け"
+      }
+    ],
+    "notes": [
+      "オンライン310人",
+      "並び211人",
+      "その他3台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138195331611267224）"
+    ]
+  },
+  {
     "shopId": "mega-koshigaya",
     "date": "2026-12-29",
     "topic": "みんレポ差枚データ",
@@ -647,8 +712,13 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "maruhan-kiyokawa",
     "date": "2026-12-29",
-    "topic": "みんレポ・スロレポ差枚データ",
+    "topic": "みんレポ・スロレポ差枚データ＋やばたにえん",
+    "lottery": "227",
+    "pickupRate": "18.6%",
+    "pickupCount": "54/289",
     "machines": [
+      { "name": "東リベ・化物語・攻殻機動隊・北斗・バーサス・ゴージャグ", "detail": "全系（6機種）" },
+      { "name": "マイ6・ファンキー・ネオアイム", "detail": "1/3（3機種）" },
       {
         "name": "スマスロ化物語",
         "detail": "平均+4,300枚・勝率2/2・☆（優秀機種）"
@@ -695,7 +765,9 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均差枚 -116",
       "スロレポ平均G数 4,872",
       "スロレポ勝率 114/289",
-      "出典：スロレポ（https://www.slorepo.com/hall/1364/）"
+      "出典：スロレポ（https://www.slorepo.com/hall/1364/）",
+      "その他12台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138192569448444040）"
     ]
   },
   {
@@ -3571,6 +3643,75 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均G数 1,153",
       "スロレポ勝率 20/105",
       "出典：スロレポ（https://www.slorepo.com/hall/1148/）"
+    ]
+  },
+  {
+    "shopId": "garden-kawaguchi-angyo",
+    "date": "2026-12-28",
+    "topic": "旧イベ・仰天月間・仰天GARDEN〜団結〜3日目・裏吃驚仰天",
+    "pickupRate": "16.9%",
+    "pickupCount": "88/520",
+    "machines": [
+      {
+        "name": "ヨルムン",
+        "detail": "全🌈（1機種）"
+      },
+      {
+        "name": "ミラクル・LBクレア",
+        "detail": "全系（2機種）"
+      },
+      {
+        "name": "カバネリ海門・カバネリ",
+        "detail": "1/2🌈（2機種）"
+      },
+      {
+        "name": "沖ブラ",
+        "detail": "1/2（1機種）"
+      },
+      {
+        "name": "番長番付・乙女5・ミスター・真打吉宗・GOD",
+        "detail": "1/3（5機種）"
+      },
+      {
+        "name": "バジ4・ジャグガ・ドリフターズ〜ペルソナ5",
+        "detail": "3台並び（3箇所）"
+      },
+      {
+        "name": "ゴージャグ・マイ5〜マイ6",
+        "detail": "2台並び（2箇所）"
+      }
+    ],
+    "notes": [
+      "イベシル：並び314人",
+      "その他23台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138190466751602812）"
+    ]
+  },
+  {
+    "shopId": "garden-kitatoda",
+    "date": "2026-12-28",
+    "topic": "旧イベ・周年月間",
+    "pickupRate": "11.0%",
+    "pickupCount": "70/635",
+    "machines": [
+      {
+        "name": "このすば・ガルパン・マンキン・防振り・ゼーガペイン",
+        "detail": "全系（5機種）"
+      },
+      {
+        "name": "カバネリ海門",
+        "detail": "1/3（1機種）"
+      },
+      {
+        "name": "東京喰種・マイ6×2・ジャグガ",
+        "detail": "3台並び（4箇所）"
+      }
+    ],
+    "notes": [
+      "オンライン626人",
+      "並び401人",
+      "その他24台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138186363279380564）"
     ]
   },
   {

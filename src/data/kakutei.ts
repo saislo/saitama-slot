@@ -243,6 +243,22 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "Lカバネリ", emoji: "🌈", count: 1 },
           ],
         },
+        {
+          shopId: "garden-kitaasaka",
+          topic: "取材:サンスポ・🏆13",
+          marks: [
+            { machine: "東京喰種", emoji: "🌈", count: 1 },
+            { machine: "東京喰種", emoji: "🏆", count: 1, note: "金1" },
+            { machine: "戦国乙女5", emoji: "🌈", count: 2 },
+            { machine: "攻殻機動隊", emoji: "🦒", count: 1 },
+            { machine: "攻殻機動隊", emoji: "🏆", count: 1, note: "金1" },
+            { machine: "カバネリ海門", emoji: "🌈", count: 1 },
+            { machine: "カバネリ海門", emoji: "🏆", count: 1, note: "金1" },
+            { machine: "北斗", emoji: "🦒", count: 2 },
+            { machine: "真打吉宗", emoji: "🏆", count: 2, note: "金2" },
+            { machine: "化物語", emoji: "🏆", count: 1, note: "金1" },
+          ],
+        },
       ],
     },
     {
