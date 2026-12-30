@@ -18,6 +18,8 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "異世界かるてっと", emoji: "🌈", count: 1 },
             { machine: "ゴッドイーター", emoji: "🌈", count: 1 },
             { machine: "SBJ", emoji: "🌈", count: 2 },
+            { machine: "無職転生", emoji: "🦒", count: 1 },
+            { machine: "Vivy", emoji: "🦒", count: 1 },
           ],
         },
         {
@@ -33,6 +35,10 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "maruhan-kiyokawa",
           marks: [
             { machine: "リコリコ", emoji: "🏆", count: 1 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 1 },
+            { machine: "攻殻機動隊", emoji: "🌈", count: 1 },
+            { machine: "東リベ", emoji: "🌈", count: 1 },
+            { machine: "化物語", emoji: "🌈", count: 1 },
           ],
         },
         {
@@ -67,6 +73,9 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           marks: [
             { machine: "SAOⅡ", emoji: "🦒", count: 3 },
             { machine: "SAOⅡ", emoji: "🌈", count: 4 },
+            { machine: "Lカバネリ", emoji: "🦒", count: 1 },
+            { machine: "Lカバネリ", emoji: "🌈", count: 3 },
+            { machine: "防振り", emoji: "🦒", count: 1 },
           ],
         },
         {
@@ -157,6 +166,18 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "ageo-uno",
           marks: [
             { machine: "ゴッドイーター", emoji: "🌈", count: 3, note: "全" },
+          ],
+        },
+        {
+          shopId: "garden-kitatoda",
+          marks: [
+            { machine: "戦国乙女5", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "maruhan-iruma",
+          marks: [
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
           ],
         },
       ],
