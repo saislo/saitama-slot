@@ -68,6 +68,26 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           marks: [
             { machine: "番長番付", emoji: "⚡️", count: 1 },
             { machine: "アズレン", emoji: "🦓", count: 1 },
+            { machine: "獣王", emoji: "🌈", count: 3, note: "全" },
+            { machine: "番長番付", emoji: "🌈", count: 4 },
+            { machine: "番長番付", emoji: "🦒", count: 4 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 4 },
+            { machine: "カバネリ海門", emoji: "🦒", count: 4 },
+            { machine: "バジ4", emoji: "🌈", count: 3 },
+            { machine: "バジ4", emoji: "🦒", count: 2 },
+            { machine: "北斗", emoji: "🌈", count: 1 },
+            { machine: "北斗", emoji: "🦒", count: 1 },
+            { machine: "北斗転生", emoji: "🌈", count: 1 },
+            { machine: "北斗転生", emoji: "🦒", count: 1 },
+            { machine: "SAOⅡ", emoji: "🌈", count: 1 },
+            { machine: "SAOⅡ", emoji: "🦒", count: 1 },
+            { machine: "乙女5", emoji: "🌈", count: 1 },
+            { machine: "乙女5", emoji: "🦒", count: 1 },
+            { machine: "GOD", emoji: "🌈", count: 1 },
+            { machine: "GOD", emoji: "🦒", count: 1 },
+            { machine: "GGO", emoji: "🦒", count: 1 },
+            { machine: "アズレン", emoji: "🦒", count: 1 },
+            { machine: "化物語", emoji: "🦒", count: 1 },
           ],
         },
         {
@@ -466,6 +486,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
       flash: true,
       rows: [
         {
+          shopId: "maruhan-kawagoe",
+          marks: [
+            { machine: "乙女5", emoji: "🌈", count: 15, note: "全" },
+          ],
+        },
+        {
           shopId: "garden-kitatoda",
           marks: [
             { machine: "バジリスク4", emoji: "🦒", count: 7 },
@@ -838,6 +864,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
       date: "2026-12-26",
       flash: true,
       rows: [
+        {
+          shopId: "bellcity-moroyama",
+          marks: [
+            { machine: "青ブタ", emoji: "🌈", count: 3, note: "全" },
+          ],
+        },
         {
           shopId: "ichibankan-higashitokorozawa",
           topic: "大改装オープン",

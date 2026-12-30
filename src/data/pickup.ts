@@ -2,6 +2,101 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
   {
+    "shopId": "mega-koshigaya",
+    "date": "2026-12-29",
+    "topic": "みんレポ差枚データ",
+    "machines": [
+      { "name": "スマスロ獣王", "detail": "平均+2,199枚・勝率5/10・▲（注目機種）" },
+      { "name": "アレックス ブライト", "detail": "平均+2,045枚・勝率2/2・☆（優秀機種）" },
+      { "name": "スマスロ北斗の拳 転生の章2", "detail": "平均+1,240枚・勝率3/6・▲（注目機種）" },
+      { "name": "バーサスリヴァイズ", "detail": "平均+883枚・勝率3/3・◯（優秀機種）" }
+    ],
+    "tails": [null, null, null, 218, null, null, null, null, null, null, null],
+    "notes": [
+      "旧イベント日（9のつく日）",
+      "平均G数 4,183",
+      "勝率 202/668",
+      "出典：みんレポ（https://min-repo.com/3558862/）"
+    ]
+  },
+  {
+    "shopId": "maruhan-iruma",
+    "date": "2026-12-29",
+    "topic": "みんレポ差枚データ＋やばたにえん・周年月間",
+    "totalDiff": 90400,
+    "avgDiff": 259,
+    "machines": [
+      { "name": "北斗の拳（837〜841）", "detail": "全台系" },
+      { "name": "ゴージャグ（745〜750・811〜816）", "detail": "全台系" },
+      { "name": "マイジャグ6（799〜810）", "detail": "片島全" },
+      { "name": "いざ番長（484）・炎炎2（636・637）・新鬼武者3（730・731）・魔法少女にあこがれて（757）", "detail": "1/2機種" },
+      { "name": "青ブタ（559・560）・とある2（632）・東京喰種FT（715・716）・東京喰種CT（764・765・767・769）", "detail": "1/3機種" },
+      { "name": "Lパチスロ炎炎ノ消防隊2", "detail": "平均+6,433枚・勝率2/3・▲（注目機種）" },
+      { "name": "Lスマスロ北斗の拳", "detail": "平均+3,280枚・勝率5/5・☆（優秀機種）" },
+      { "name": "スマスロ新鬼武者3", "detail": "平均+3,267枚・勝率2/3・▲（注目機種）" },
+      { "name": "スマスロ モンスターハンターライズ:サンブレイク", "detail": "平均+3,100枚・勝率3/4・▲（注目機種）" },
+      { "name": "L東京喰種", "detail": "平均+2,839枚・勝率13/18・▲（注目機種）" },
+      { "name": "沖ドキ!ゴージャス 30Φ", "detail": "平均+2,422枚・勝率7/9・▲（注目機種）" },
+      { "name": "スマスロ タコスロ", "detail": "平均+1,650枚・勝率2/2・☆（優秀機種）" },
+      { "name": "スマスロ モンスターハンターライズ", "detail": "平均+1,133枚・勝率3/3・◯（優秀機種）" }
+    ],
+    "tails": [426, null, 486, null, 77, null, 851, 731, 140, 749, 194],
+    "notes": [
+      "旧イベント日（9のつく日）",
+      "平均G数 5,045",
+      "勝率 157/349",
+      "出典：みんレポ（https://min-repo.com/3558850/）",
+      "出典：データ猫（https://x.com/horisi_saitama/status/2138180805348438122）"
+    ],
+    "lottery": "209"
+  },
+  {
+    "shopId": "newasahi-higashimatsuyama",
+    "date": "2026-12-29",
+    "topic": "グランドオープン4日目・11時開店",
+    "lottery": "315",
+    "pickupRate": "30.4%",
+    "pickupCount": "110/361",
+    "machines": [
+      { "name": "獣王", "detail": "全系（1機種）" },
+      { "name": "ネオアイム", "detail": "1/2（1機種）" },
+      { "name": "マイ6・ファンキー・ハッピー・ドラハナ・スタハナ・ニューキン・東京喰種", "detail": "1/3（7機種）" },
+      { "name": "🅿️大海5SP・リゼロ鬼がかり2・SAO夜空・牙狼13・東京喰種超一撃・エヴァRED", "detail": "パチンコ" }
+    ],
+    "notes": [
+      "その他46台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138171930687799372）"
+    ]
+  },
+  {
+    "shopId": "daiei-washimiya",
+    "date": "2026-12-27",
+    "topic": "旧イベ",
+    "lottery": "並び153人",
+    "machines": [
+      { "name": "ハッピー", "detail": "1/3（1機種）" },
+      { "name": "ネオアイム", "detail": "2台並び（1箇所）" }
+    ],
+    "notes": [
+      "その他29台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138180713359020147）"
+    ]
+  },
+  {
+    "shopId": "bellcity-moroyama",
+    "date": "2026-12-26",
+    "topic": "最終土曜日・ラスサタ応援団",
+    "lottery": "60",
+    "machines": [
+      { "name": "青ブタ（188〜190）", "detail": "全🌈（1機種・3台）" },
+      { "name": "乙女5・北斗", "detail": "1/2（2機種）" },
+      { "name": "東京喰種", "detail": "1/3（1機種）" }
+    ],
+    "notes": [
+      "出典：イベシル（https://x.com/eveshiru/status/2138179466140787176）"
+    ]
+  },
+  {
     "shopId": "maruhan-kamisato",
     "date": "2026-12-29",
     "topic": "みんレポ差枚データ",
@@ -252,7 +347,7 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "maruhan-kawagoe",
     "date": "2026-12-29",
-    "topic": "みんレポ差枚データ",
+    "topic": "みんレポ差枚データ＋3・9のつく日・BIG THANK YOU",
     "machines": [
       {
         "name": "スマスロ ラグナドール",
@@ -281,6 +376,18 @@ export const pickupReports: PickupReport[] = [
       {
         "name": "スマスロ ミリオンゴッド-神々の軌跡-",
         "detail": "平均+1,260枚・勝率7/15・▲（注目機種）"
+      },
+      {
+        "name": "SBJ（984〜987）",
+        "detail": "全台系"
+      },
+      {
+        "name": "ゴージャグ（839〜841・847〜849）・ネオアイム（853〜855・857〜859・860〜862・868〜870）・マイジャグ6（898〜900）・マイジャグ5（907〜909）・キンハナ（919〜921）",
+        "detail": "3台並び（9本）"
+      },
+      {
+        "name": "クレア・アサルトリリィ・ラグナドール・シェイク・ワーダイ・防振り",
+        "detail": "1/2機種"
       }
     ],
     "tails": [
@@ -300,8 +407,12 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（7のつく日）",
       "平均G数 4,847",
       "勝率 170/467",
-      "出典：みんレポ（https://min-repo.com/3558549/）"
-    ]
+      "出典：みんレポ（https://min-repo.com/3558549/）",
+      "3台並び9本以上、末尾③⑨経由、店長Xがポイント",
+      "単品計18台",
+      "出典：データ猫（https://x.com/horisi_saitama/status/2138180663174160814）"
+    ],
+    "lottery": "400"
   },
   {
     "shopId": "daiichi-yashio",
@@ -5085,7 +5196,8 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kawagoe",
     date: "2026-12-28",
-    topic: "みんレポ差枚データ",
+    topic: "みんレポ差枚データ＋2・8のつく日・ニブイチ（ハーフ）の日",
+    lottery: "256",
     machines: [
       { name: "Lスマスロ北斗の拳", detail: "平均+2,613枚・勝率14/15・◎（優秀機種）" },
       { name: "スマスロ とある魔術の禁書目録2", detail: "平均+1,100枚・勝率1/2・▲（注目機種）" },
@@ -5095,6 +5207,8 @@ export const pickupReports: PickupReport[] = [
       { name: "L ToLOVEるダークネス", detail: "平均+2,500枚・勝率1/2" },
       { name: "スマスロ魔女と野獣 #1001", detail: "差枚+4,400枚" },
       { name: "Lパチスロ喰霊-零-Re #1068", detail: "差枚+4,200枚" },
+      { name: "北斗（1111〜1120・1141〜1145）", detail: "全台系" },
+      { name: "シャーマンキング・邪神ちゃん・禁書2・新鬼武者3・タコスロ・サンダーV・アレックス・ToLOVEる・化物語", detail: "1/2機種" },
     ],
     tails: [138, 36, null, null, 261, 70, null, null, 296, null, null],
     notes: [
@@ -5107,6 +5221,9 @@ export const pickupReports: PickupReport[] = [
       "スロレポ勝率 168/467",
       "スロレポ優秀：Lスマスロ北斗の拳",
       "出典：スロレポ（https://www.slorepo.com/hall/1360/）",
+      "ニブイチ8機種以上、末尾②⑧、店長Xがポイント",
+      "単品計33台",
+      "出典：データ猫（https://x.com/horisi_saitama/status/2138177090679939306）",
     ],
   },
   {
@@ -5704,13 +5821,15 @@ export const pickupReports: PickupReport[] = [
   {
     shopId: "maruhan-kawagoe",
     date: "2026-12-27",
-    topic: "みんレポ・スロレポ差枚データ",
+    topic: "みんレポ・スロレポ差枚データ＋7のつく日・イイナ！マルハン！",
     avgDiff: -152,
     machines: [
       { name: "L戦国乙女5 業火を穿つ宿焔の双刃", detail: "優秀機種" },
       { name: "L戦国乙女5 業火を穿つ宿焔の双刃", detail: "平均+4,433枚・勝率10/15" },
       { name: "スマスロ モンスターハンターライズ", detail: "平均+2,240枚・勝率3/5" },
       { name: "SHAKE BONUS TRIGGER", detail: "平均+1,800枚・勝率2/2" },
+      { name: "乙女5（661〜675）", detail: "全🌈" },
+      { name: "ミスター・ネオアイム・戦コレ6・アサルトリリィ・タコスロ・ToLOVEる・ヴヴヴ2", detail: "1/2機種" },
     ],
     tails: [null, 119, 134, null, null, null, 106, null, null, null, 51],
     notes: [
@@ -5722,6 +5841,9 @@ export const pickupReports: PickupReport[] = [
       "みんレポ平均G数 5,890",
       "みんレポ勝率 175/467",
       "出典：みんレポ（https://min-repo.com/3555027/）",
+      "店内配分10％以上、全系、1/2系、末尾⑦、店長Xがポイント",
+      "単品計42台",
+      "出典：データ猫（https://x.com/horisi_saitama/status/2138176152082555168）",
     ],
   },
   {
