@@ -470,7 +470,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "kamifukuoka-uno", tags: [{ cat: "event", text: "超キノコ狩り2nd" }] },
     { shopId: "kitakoshigaya-uno", tags: [{ cat: "event", text: "超キノコ狩り2nd" }] },
     { shopId: "rakuen-minamikoshigaya", tags: [{ cat: "event", text: "ぱちタウンコレクション" }, { cat: "event", text: "CLIMAX" }] },
-    {"shopId":"palazzo-misato","tags":[{"cat":"event","text":"神威の極"},{"cat":"event","text":"月末月初 イキオイを止めるな！"}]},
+    {"shopId":"palazzo-misato","lottery":"83","tags":[{"cat":"event","text":"神威の極"},{"cat":"event","text":"月末月初 イキオイを止めるな！"}]},
     {"shopId":"garden-kitatoda","lottery":"322","tags":[{"cat":"event","text":"スロパチステーション来店取材"}, { cat: "anniv", text: "周年月間最終日" }]},
     {"shopId":"arena-iwatsuki","tags":[{"cat":"visit","text":"アスカさん取材来店"},{"cat":"event","text":"PTS周年撃 同時取材"}]},
     {"shopId":"peark-kasukabe","tags":[{"cat":"event","text":"来店取材有"}]},
