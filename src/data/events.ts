@@ -175,6 +175,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "jamfriend-asaka", tags: [{ cat: "visit", text: "スロパチ来店取材for埼玉" }] },
     { shopId: "arena-hiratsuka", tags: [{ cat: "visit", text: "犬丸じゃじゃみさん取材来店" }] },
     { shopId: "chinjara-kaikan", tags: [{ cat: "event", text: "全員集合取材" }] },
+    { shopId: "daiichi-yashio", tags: [{ cat: "event", text: "IMPACT取材" }] },
   ],
   "2027-01-02": [
     { shopId: "asuka-sugito", tags: [{ cat: "event", text: "飛鳥進化論" }] },
@@ -191,7 +192,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "arena-hiratsuka", tags: [{ cat: "event", text: "アスカさん来店×その他取材" }] },
     { shopId: "chinjara-kaikan", tags: [{ cat: "event", text: "全員集合取材" }] },
     { shopId: "daiichi-mizuhodai", tags: [{ cat: "event", text: "神威の極" }, { cat: "event", text: "Weekend On" }] },
-    { shopId: "daiichi-yashio", tags: [{ cat: "event", text: "ぱちタウンコレクション" }] },
+    { shopId: "daiichi-yashio", tags: [{ cat: "event", text: "ぱちタウンコレクション" }, { cat: "event", text: "真骨頂取材" }] },
     { shopId: "duo-sengendai", tags: [{ cat: "event", text: "超キノコ狩り2nd" }] },
     { shopId: "garden-higashiomiya", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" }] },
     { shopId: "garden-higashiurawa", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" }] },
@@ -278,6 +279,11 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     { shopId: "garden-higashiurawa", tags: [{ cat: "event", text: "集大成Z取材" }] },
     { shopId: "garden-kawaguchi-angyo", tags: [{ cat: "event", text: "集大成Z取材" }] },
     { shopId: "garden-kitaasaka", tags: [{ cat: "event", text: "集大成Z取材" }] },
+    { shopId: "peark-asaka", tags: [{ cat: "visit", text: "サキドリ来店取材" }] },
+    { shopId: "pachinko-kisai", tags: [{ cat: "event", text: "スロットモンスター取材（干支モンパレード）" }] },
+    { shopId: "rakuen-omiya", tags: [{ cat: "day", text: "1のつく日" }] },
+    { shopId: "rakuen-minamikoshigaya", tags: [{ cat: "day", text: "1のつく日" }] },
+    { shopId: "palazzo-misato", tags: [{ cat: "event", text: "神威の極" }] },
   ],
   "2026-12-31": [
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "超キノコ狩り2nd" }] },
