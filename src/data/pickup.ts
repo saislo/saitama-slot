@@ -1,6 +1,10 @@
 import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
+    {"shopId":"ageo-uno","date":"2026-12-31","topic":"超キノコ狩り2nd 結果速報","lottery":"200","machines":[{"name":"アレックス ブライト","detail":"全🌈（3台：739〜741）"},{"name":"ハッピージャグラーVIII〜ネオアイムジャグラーEX","detail":"6台並び（726〜731）"},{"name":"L東京喰種","detail":"特定箇所仕掛け（5台：869・873・874・900・901）"}],"notes":["その他31台","出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138612409036333317）"]},
+    {"shopId":"yasuda-toda","date":"2026-12-30","topic":"みんレポ差枚データ","machines":[{"name":"スマスロ新鬼武者3","detail":"◎（優秀機種）"},{"name":"スマスロ モンスターハンターライズ","detail":"◯（優秀機種）"},{"name":"スマスロ マギアレコード 魔法少女まどか☆マギカ外伝","detail":"◯（優秀機種）"},{"name":"スマスロ スーパーブラックジャック","detail":"◯（優秀機種）"},{"name":"L魔法少女にあこがれて","detail":"◯（優秀機種）"}],"notes":["旧イベント日（8のつく日）","平均G数 4,734","出典：みんレポ（https://min-repo.com/3560789/）"]},
+    {"shopId":"yasuda-tokorozawa","date":"2026-12-30","topic":"みんレポ差枚データ","machines":[{"name":"スマスロ獣王","detail":"◯（優秀機種）"}],"notes":["旧イベント日（7のつく日、月と日がゾロ目の日）","平均G数 2,137","出典：みんレポ（https://min-repo.com/3560783/）"]},
+    {"shopId":"yasuda-misato","date":"2026-12-30","topic":"みんレポ差枚データ","machines":[{"name":"真打 吉宗","detail":"◯（優秀機種）"},{"name":"ハッピージャグラーＶＩＩＩ","detail":"◯（優秀機種）"},{"name":"スマスロ北斗の拳 転生の章2","detail":"◯（優秀機種）"},{"name":"スマスロ バジリスク～甲賀忍法帖～Ⅳ","detail":"◯（優秀機種）"},{"name":"スマスロ ハナビ","detail":"◯（優秀機種）"},{"name":"スマスロ ゴッドイーター リザレクション","detail":"◯（優秀機種）"}],"notes":["旧イベント日（8のつく日）","平均G数 3,253","出典：みんレポ（https://min-repo.com/3560778/）"]},
     {"shopId":"grandgarden-ageo","date":"2026-12-28","topic":"グランドオープン④日目／旧イベ","lottery":"459","pickupRate":"20.0%","pickupCount":"110/549","machines":[{"name":"全系（4機種）","detail":"東京喰種・乙女4・まほあこ・スタァライト"},{"name":"1/2（1機種）","detail":"マイ5"},{"name":"1/3（1機種）","detail":"ネオアイム"},{"name":"3台並び（1箇所）","detail":"ジャグガ"},{"name":"2台並び（5箇所）","detail":"ファンキー・マイ6×3・カバネリ海門"}],"notes":["その他33台","出典：鬼アツ！イベシル（https://x.com/eveshiru/status/2138562900910653790）"]},
   {
     "shopId": "maruki-toda",
