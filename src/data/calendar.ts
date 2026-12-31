@@ -323,6 +323,13 @@ export const calendarEvents: CalEvent[] = [
   { date: "2027-01-03", kind: "note", title: "オータ桶川駅前 営業時間", detail: "1/3は10:00〜22:45。", shopId: "ota-okegawa", sourceUrl: "https://www.p-world.co.jp/saitama/ohta-okegawaekimae.htm" },
   { date: "2027-01-04", kind: "note", title: "オータ桶川駅前 営業時間", detail: "1/4は10:00〜22:45。", shopId: "ota-okegawa", sourceUrl: "https://www.p-world.co.jp/saitama/ohta-okegawaekimae.htm" },
   ...bdays.map(([date, title]) => ({ date, kind: "bday" as const, title })),
+    {"date":"2027-01-01","kind":"note","title":"グランドガーデン上尾1028 入場方法変更","detail":"1/1からパチンコ・5円スロットは並んだ順に入場。20円スロットは引き続きオンライン抽選。","shopId":"grandgarden-ageo","sourceUrl":"https://x.com/GGO_tencho/status/2138591179453182065"},
+    {"date":"2027-01-01","kind":"note","title":"グランドガーデン東大宮1428 入場方法変更","detail":"1/1から2Fスロットはオンライン抽選、1Fパチンコ・5円スロットは先着順。","shopId":"garden-higashiomiya","sourceUrl":"https://x.com/g_higashiomiya/status/2138583447320863059"},
+    {"date":"2027-01-01","kind":"note","title":"ガーデン東浦和 入場方法","detail":"1/1はパチンコ希望者が先着順、スロット希望者がオンライン抽選。オンライン抽選は9:30締切。","shopId":"garden-higashiurawa","sourceUrl":"https://x.com/gulugulutencho/status/2138576510269428187"},
+    {"date":"2027-01-01","kind":"anniv","title":"やすだ戸田 周年","detail":"2027年1月1日からYASUDAは78周年。","shopId":"yasuda-toda","sourceUrl":"https://x.com/yasuda_toda/status/2138575895543882006"},
+    {"date":"2026-12-31","kind":"note","title":"上福岡UNO 時短営業","detail":"12/31は21:00まで。1/1は10時開店。","shopId":"kamifukuoka-uno","sourceUrl":"https://x.com/uno_kamifukuoka/status/2138587097091236318"},
+    {"date":"2027-01-01","kind":"note","title":"パラッツォ鳩ヶ谷 営業時間","detail":"1/1は10:00〜22:45営業。抽選9:30。","shopId":"palazzo-hatogaya","sourceUrl":"https://x.com/palazzo_hato/status/2138591007147262320"},
+    {"date":"2027-01-01","kind":"note","title":"ラ・カータ大宮駅前 抽選案内","detail":"1/1は9:45に入場抽選、抽選終了後すぐに再整列。抽選参加には事前抽選参加券と会員カードが必要。","shopId":"lacarta-omiya","sourceUrl":"https://x.com/LAKATA_EKIMAE6/status/2138577402657980852"},
 ];
 
 export const calendarMonths = ["2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03"];

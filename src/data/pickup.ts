@@ -1,6 +1,7 @@
 import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
+    {"shopId":"grandgarden-ageo","date":"2026-12-28","topic":"グランドオープン④日目／旧イベ","lottery":"459","pickupRate":"20.0%","pickupCount":"110/549","machines":[{"name":"全系（4機種）","detail":"東京喰種・乙女4・まほあこ・スタァライト"},{"name":"1/2（1機種）","detail":"マイ5"},{"name":"1/3（1機種）","detail":"ネオアイム"},{"name":"3台並び（1箇所）","detail":"ジャグガ"},{"name":"2台並び（5箇所）","detail":"ファンキー・マイ6×3・カバネリ海門"}],"notes":["その他33台","出典：鬼アツ！イベシル（https://x.com/eveshiru/status/2138562900910653790）"]},
   {
     "shopId": "maruki-toda",
     "date": "2026-12-30",
@@ -2764,8 +2765,14 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均差枚 -259",
       "スロレポ平均G数 3,418",
       "スロレポ勝率 179/520",
-      "出典：スロレポ（https://www.slorepo.com/hall/1749/）"
-    ]
+      "出典：スロレポ（https://www.slorepo.com/hall/1749/）",
+    "スロinfo埼玉（神威の極 2日目）全系予想：転生王女と天才令嬢の魔法革命・ゼーガペイン",
+    "スロinfo埼玉 1/2予想：バジ4・SAOⅡ・モンハンライズ サンブレイク",
+    "スロinfo埼玉 1/3予想：番長番付・戦国乙女5",
+    "スロinfo埼玉 単品予想：21箇所",
+    "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138570048428232959）"
+    ],
+    "lottery": "124"
   },
   {
     "shopId": "rakuen-minamikoshigaya",
@@ -6650,8 +6657,14 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均差枚 -264",
       "スロレポ平均G数 3,339",
       "スロレポ勝率 162/520",
-      "出典：スロレポ（https://www.slorepo.com/hall/1749/）"
-    ]
+      "出典：スロレポ（https://www.slorepo.com/hall/1749/）",
+    "スロinfo埼玉（神威の極）全系：快盗天使ツインエンジェル2・聖闘士星矢 黄金十二宮",
+    "スロinfo埼玉 1/2：バジリスク4",
+    "スロinfo埼玉 1/3：番長番付",
+    "スロinfo埼玉 単品：17箇所",
+    "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138567605506248847）"
+    ],
+    "lottery": "85"
   },
   {
     "shopId": "mobius-nishikawaguchi",
@@ -7884,7 +7897,12 @@ export const pickupReports: PickupReport[] = [
       "スロレポ勝率 209/520",
       "スロレポ優秀：真打 吉宗、Lパチスロ炎炎ノ消防隊2、アサルトリリィ",
       "出典：スロレポ（https://www.slorepo.com/hall/1749/）",
+    "スロinfo埼玉（スロパチ来店取材 紫・8のつく日）全系候補：真打吉宗・ゼーガペイン・炎炎ノ消防隊2",
+    "スロinfo埼玉 6台並び：東京喰種・カバネリ海門",
+    "スロinfo埼玉 並び候補：25箇所、単品：11箇所、ジャグラー下2桁ゾロ目：5箇所",
+    "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138550550346260743）",
     ],
+    "lottery": "218",
   },
   {
     shopId: "parlor-ex-namegawa",
@@ -10485,7 +10503,11 @@ export const pickupReports: PickupReport[] = [
       "スロレポ勝率 192/520",
       "スロレポ優秀：アサルトリリィ",
       "出典：スロレポ（https://www.slorepo.com/hall/1749/）",
+    "スロinfo埼玉（天草ホール応援団 覇道）全系予想：かぐや様",
+    "スロinfo埼玉 3台並び予想：18箇所",
+    "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138548683398660117）",
     ],
+    "lottery": "119",
   },
   {
     shopId: "concert-hasuda",
@@ -12094,7 +12116,10 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均G数 3,882",
       "スロレポ勝率 182/520",
       "出典：スロレポ（https://www.slorepo.com/hall/1749/）",
+    "スロinfo埼玉（スロパチ来店取材 青）6台並び予想：真打吉宗・東京喰種＆モンキーターン・戦国乙女5・マイジャグⅥ＆ハッピー・マイジャグⅥ・いざ！番長＆番長番付・ネオアイム・番長番付・獣王＆鬼武者（9箇所）",
+    "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138544784017170897）",
     ],
+    "lottery": "142",
   },
   {
     shopId: "lg-satte",
