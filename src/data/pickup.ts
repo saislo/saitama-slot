@@ -2,6 +2,37 @@ import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
     {
+      "shopId": "maruhan-washimiya",
+      "date": "2026-12-31",
+      "topic": "微糖さん分析",
+      "notes": [
+        "全台系が複数あり、アサリリ／初代北斗（分析）",
+        "出典：微糖（https://x.com/Bitou_slot/status/2138758094050279828）"
+      ]
+    },
+    {
+      "shopId": "maruhan-fukaya",
+      "date": "2026-12-31",
+      "topic": "並び・末尾①結果",
+      "machines": [
+        {
+          "name": "ジャグラーガールズ〜ゴーゴージャグラー",
+          "detail": "3台並び（島跨ぎの背中合わせ：554・555／556）"
+        },
+        {
+          "name": "ファンキージャグラー",
+          "detail": "3台並び（565〜567）"
+        },
+        {
+          "name": "末尾①ジャグラー",
+          "detail": "ゴージャグ481、ハッピー491・551、マイⅤ561、ネオアイム571・621、アイム631（7台中4台プラス差玉）"
+        }
+      ],
+      "notes": [
+        "出典：えなトラさん共有（12/31 23:06 JST）"
+      ]
+    },
+    {
       "shopId": "ageo-uno",
       "date": "2026-12-31",
       "topic": "超キノコ狩り2nd 結果速報",
@@ -1803,8 +1834,22 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "daiichi-kasumigaseki",
     "date": "2026-12-31",
-    "topic": "みんレポ差枚データ",
+    "topic": "みんレポ差枚データ＋イベシル結果",
+    "pickupRate": "10.0%",
+    "pickupCount": "20/199",
     "machines": [
+      {
+        "name": "北斗・Lドラハナ",
+        "detail": "全系"
+      },
+      {
+        "name": "GOD",
+        "detail": "1/3"
+      },
+      {
+        "name": "2台並び",
+        "detail": "7か所"
+      },
       {
         "name": "スロット ワールドダイスター",
         "detail": "平均+2,860枚・勝率1/2・▲（注目機種）"
@@ -1847,7 +1892,10 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（1のつく日、6のつく日）",
       "平均G数 4,056",
       "勝率 72/199",
-      "出典：みんレポ（https://min-repo.com/3561003/）"
+      "出典：みんレポ（https://min-repo.com/3561003/）",
+      "旧イベ",
+      "出典：イベシル（https://x.com/eveshiru/status/2138626251581755762）",
+      "出典：おきらく（https://x.com/okiraku_slo/status/2138630956844233072）"
     ]
   },
   {
@@ -1965,6 +2013,7 @@ export const pickupReports: PickupReport[] = [
     "shopId": "palazzo-misato",
     "date": "2026-12-31",
     "topic": "みんレポ差枚データ",
+    "lottery": "83",
     "machines": [
       {
         "name": "スロット ソードアート・オンラインⅡ",
@@ -2004,7 +2053,11 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（2のつく日）",
       "平均G数 3,065",
       "勝率 176/520",
-      "出典：みんレポ（https://min-repo.com/3560919/）"
+      "出典：みんレポ（https://min-repo.com/3560919/）",
+      "スロinfo埼玉（神威の極 2日目）全系予想：とんスキ、アサリリ",
+      "スロinfo埼玉 1/2予想：SAOⅡ、モンスターハンターライズ：サンブレイク",
+      "スロinfo埼玉 1/3予想：戦国乙女5",
+      "出典：スロinfo埼玉（https://x.com/sloinfo_saitama/status/2138653831265497196）"
     ]
   },
   {
@@ -2112,10 +2165,28 @@ export const pickupReports: PickupReport[] = [
   {
     "shopId": "daiichi-sakado",
     "date": "2026-12-31",
-    "topic": "みんレポ差枚データ",
+    "topic": "みんレポ差枚データ＋イベシル結果",
     "totalDiff": 109816,
     "avgDiff": 275,
+    "pickupRate": "12.0%",
+    "pickupCount": "48/400",
     "machines": [
+      {
+        "name": "防振り・ゴジエヴァ2・Vivy",
+        "detail": "全系"
+      },
+      {
+        "name": "SAOⅡ",
+        "detail": "1/2"
+      },
+      {
+        "name": "ネオアイム・マイ5",
+        "detail": "3台並び（2か所）"
+      },
+      {
+        "name": "SAO PB",
+        "detail": "パチンコ単品（2台）"
+      },
       {
         "name": "Lパチスロ ゴジラ対エヴァンゲリオン2",
         "detail": "平均+9,651枚・勝率4/4・☆（優秀機種）"
@@ -2178,7 +2249,11 @@ export const pickupReports: PickupReport[] = [
       "旧イベント日（1のつく日、8のつく日）",
       "平均G数 4,517",
       "勝率 164/400",
-      "出典：みんレポ（https://min-repo.com/3560815/）"
+      "出典：みんレポ（https://min-repo.com/3560815/）",
+      "旧イベ",
+      "その他26台",
+      "出典：イベシル（https://x.com/eveshiru/status/2138625027977420956）",
+      "出典：おきらく（https://x.com/okiraku_slo/status/2138631997459513706）"
     ]
   },
   {
