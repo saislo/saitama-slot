@@ -1860,7 +1860,7 @@ export const pworldMaps: PworldShopMap[] = [
     lineUrl: "https://line.me/R/ti/p/%40hzr0676d",
     slotTotal: 455,
     rates: [
-      { rate: "1000円/46枚", count: 449, machines: [
+      { rate: "1000円/46枚", count: 455, machines: [
         { name: "L 東京喰種", count: 52 },
         { name: "マイジャグラーVI", count: 26 },
         { name: "沖ドキ!GOLD‐30", count: 25 },
@@ -1873,7 +1873,7 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ リコリス・リコイル", count: 12 },
         { name: "L戦国乙女5 業火を穿つ宿焔の双刃", count: 10 },
         { name: "スマスロ バジリスク~甲賀忍法帖~IV", count: 10 },
-        { name: "スマスロ北斗の拳", count: 8 },
+        { name: "スマスロ北斗の拳", count: 14 },
         { name: "マイジャグラーV", count: 8 },
         { name: "真打 吉宗", count: 8 },
         { name: "沖ドキ!BLACK", count: 8 },
@@ -2261,11 +2261,11 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/arena-iwatsuki-1.webp", thumb: "maps/arena-iwatsuki-1-thumb.webp", label: "パチンコ フロアインフォメーション（1F・3F）", kind: "upload", updated: "2026-12-23", width: 700, height: 672 },
-      { src: "maps/arena-iwatsuki-2.webp", thumb: "maps/arena-iwatsuki-2-thumb.webp", label: "パチンコ フロアインフォメーション（2F）", kind: "upload", updated: "2026-12-23", width: 700, height: 460 },
-      { src: "maps/arena-iwatsuki-3.webp", thumb: "maps/arena-iwatsuki-3-thumb.webp", label: "スロット フロアインフォメーション（3F）", kind: "upload", updated: "2026-12-23", width: 700, height: 317 },
-      { src: "maps/arena-iwatsuki-4.webp", thumb: "maps/arena-iwatsuki-4-thumb.webp", label: "スロット フロアインフォメーション（2F）", kind: "upload", updated: "2026-12-23", width: 700, height: 350 },
-      { src: "maps/arena-iwatsuki-5.webp", thumb: "maps/arena-iwatsuki-5-thumb.webp", label: "スロット フロアインフォメーション（1F）", kind: "upload", updated: "2026-12-23", width: 700, height: 475 },
+      { src: "maps/arena-iwatsuki-1.webp", thumb: "maps/arena-iwatsuki-1-thumb.webp", label: "パチンコ配置図", kind: "upload", updated: "2026-12-29", width: 700, height: 186 },
+      { src: "maps/arena-iwatsuki-2.webp", thumb: "maps/arena-iwatsuki-2-thumb.webp", label: "パチンコ配置図②", kind: "upload", updated: "2026-12-29", width: 700, height: 457 },
+      { src: "maps/arena-iwatsuki-3.webp", thumb: "maps/arena-iwatsuki-3-thumb.webp", label: "スロット配置図①", kind: "upload", updated: "2026-12-29", width: 700, height: 254 },
+      { src: "maps/arena-iwatsuki-4.webp", thumb: "maps/arena-iwatsuki-4-thumb.webp", label: "スロット配置図②", kind: "upload", updated: "2026-12-29", width: 700, height: 302 },
+      { src: "maps/arena-iwatsuki-5.webp", thumb: "maps/arena-iwatsuki-5-thumb.webp", label: "スロット配置図③", kind: "upload", updated: "2026-12-29", width: 700, height: 400 },
     ],
   },
   {
@@ -3304,7 +3304,7 @@ export const pworldMaps: PworldShopMap[] = [
     lineUrl: "https://line.me/R/ti/p/%40awd5270z",
     slotTotal: 568,
     rates: [
-      { rate: "1000円/46枚", count: 488, machines: [
+      { rate: "1000円/46枚", count: 568, machines: [
         { name: "パチスロ 革命機ヴァルヴレイヴ", count: 108 },
         { name: "Lパチスロ 革命機ヴァルヴレイヴ2", count: 24 },
         { name: "L 東京喰種", count: 20 },
@@ -3428,8 +3428,6 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "Lパチスロ戦姫絶唱シンフォギア 正義の歌", count: 1 },
         { name: "スマスロネオプラネット", count: 1 },
         { name: "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン", count: 1 },
-      ] },
-      { rate: "1000円/50枚", count: 80, machines: [
         { name: "マイジャグラーVI", count: 30 },
         { name: "ネオアイムジャグラーEX", count: 12 },
         { name: "マイジャグラーV", count: 10 },
@@ -5628,7 +5626,7 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/peark-kasukabe-1.webp", thumb: "maps/peark-kasukabe-1-thumb.webp", label: "１F＆２F", kind: "smart", updated: "2026-12-07", width: 990, height: 1400 },
+      { src: "maps/peark-kasukabe-1.webp", thumb: "maps/peark-kasukabe-1-thumb.webp", label: "１F＆２F", kind: "smart", updated: "2026-12-20", width: 990, height: 1400 },
     ],
   },
   {
@@ -7719,8 +7717,8 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/newcrown-kawagoe2-1.webp", thumb: "maps/newcrown-kawagoe2-1-thumb.webp", label: "パチンコ フロアインフォメーション", kind: "upload", updated: "2026-12-23", width: 600, height: 849 },
-      { src: "maps/newcrown-kawagoe2-2.webp", thumb: "maps/newcrown-kawagoe2-2-thumb.webp", label: "スロット フロアインフォメーション", kind: "upload", updated: "2026-12-23", width: 600, height: 849 },
+      { src: "maps/newcrown-kawagoe2-1.webp", thumb: "maps/newcrown-kawagoe2-1-thumb.webp", label: "パチンコ フロアインフォメーション", kind: "upload", updated: "2026-12-30", width: 600, height: 852 },
+      { src: "maps/newcrown-kawagoe2-2.webp", thumb: "maps/newcrown-kawagoe2-2-thumb.webp", label: "スロット フロアインフォメーション", kind: "upload", updated: "2026-12-30", width: 600, height: 855 },
     ],
   },
   {
@@ -10375,9 +10373,9 @@ export const pworldMaps: PworldShopMap[] = [
     shopId: "megabox-higashimatsuyama",
     pworldUrl: "https://www.p-world.co.jp/saitama/megabox.htm",
     lineUrl: "https://lin.ee/zdGr5se",
-    slotTotal: 268,
+    slotTotal: 274,
     rates: [
-      { rate: "1000円/46枚", count: 208, machines: [
+      { rate: "1000円/46枚", count: 214, machines: [
         { name: "スマスロ バジリスク~甲賀忍法帖~IV", count: 4 },
         { name: "マイジャグラーV", count: 39 },
         { name: "押忍!番長番付", count: 6 },
@@ -10392,8 +10390,8 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロモンキーターンV", count: 5 },
         { name: "スマスロ 甲鉄城のカバネリ 海門(うなと)決戦", count: 4 },
         { name: "スマスロ 北斗の拳 転生の章2", count: 4 },
-        { name: "スマスロ リコリス・リコイル", count: 3 },
-        { name: "スマスロ モンスターハンターライズ:サンブレイク", count: 3 },
+        { name: "スマスロ リコリス・リコイル", count: 4 },
+        { name: "スマスロ モンスターハンターライズ:サンブレイク", count: 4 },
         { name: "L戦国乙女4 戦乱に閃く炯眼の軍師", count: 3 },
         { name: "スマスロ北斗の拳", count: 3 },
         { name: "スマスロ ハナビ", count: 3 },
@@ -10432,7 +10430,7 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "マジカルハロウィン8", count: 1 },
         { name: "スマスロ モンスターハンターライズ", count: 1 },
         { name: "スマスロスーパーブラックジャック", count: 1 },
-        { name: "スマスロバジリスク~甲賀忍法帖~絆2 天膳 BLACK EDITION", count: 1 },
+        { name: "スマスロバジリスク~甲賀忍法帖~絆2 天膳 BLACK EDITION", count: 2 },
         { name: "麻雀格闘倶楽部 覚醒", count: 1 },
         { name: "パチスロ かぐや様は告らせたい", count: 1 },
         { name: "スマスロ 化物語", count: 1 },
@@ -10453,6 +10451,9 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "ファミスタ回胴版!!", count: 1 },
         { name: "A‐SLOT+ 異世界かるてっとBT", count: 1 },
         { name: "ニューパルサーDX3", count: 1 },
+        { name: "L牙狼 闇を照らす者", count: 1 },
+        { name: "L青春ブタ野郎はバニーガール先輩の夢を見ない", count: 1 },
+        { name: "スマスロ とある魔術の禁書目録2", count: 1 },
       ] },
       { rate: "6.25スロ", count: 60, machines: [
         { name: "スマスロバジリスク~甲賀忍法帖~絆2 天膳 BLACK EDITION", count: 1 },
@@ -12522,15 +12523,16 @@ export const pworldMaps: PworldShopMap[] = [
   {
     shopId: "parlor-ex-namegawa",
     pworldUrl: "https://www.p-world.co.jp/saitama/ex-namekawa.htm",
-    slotTotal: 220,
+    slotTotal: 256,
     rates: [
-      { rate: "1000円/47枚", count: 172, machines: [
+      { rate: "1000円/47枚", count: 182, machines: [
         { name: "押忍!番長番付", count: 3 },
         { name: "スマスロゼーガペインETR", count: 3 },
         { name: "スマスロ 快盗天使ツインエンジェル2" },
         { name: "L アサルトリリィ" },
-        { name: "マイジャグラーVI", count: 20 },
-        { name: "マイジャグラーV", count: 15 },
+        { name: "マイジャグラーVI", count: 25 },
+        { name: "マイジャグラーV", count: 10 },
+        { name: "スマスロ バジリスク~甲賀忍法帖~IV", count: 10 },
         { name: "ファンキージャグラー2", count: 15 },
         { name: "アイムジャグラーEX", count: 12 },
         { name: "ゴーゴージャグラー3", count: 10 },
@@ -12571,7 +12573,6 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロスーパーリオエース2" },
         { name: "L聖闘士星矢 黄金十二宮" },
         { name: "スマスロ 新鬼武者3" },
-        { name: "Lパチスロ 革命機ヴァルヴレイヴ2" },
         { name: "スマスロ ゴッドイーター リザレクション" },
         { name: "Lパチスロ からくりサーカス2" },
         { name: "L ソードアート・オンライン オルタナティブ ガンゲイル・オンライン" },
@@ -12590,6 +12591,13 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ 東京リベンジャーズ" },
         { name: "L戦国乙女4 戦乱に閃く炯眼の軍師" },
         { name: "スマスロ ビッグドリーム THE GOLDEN PUSHER" },
+        { name: "L 東京喰種" },
+        { name: "スマスロ 甲鉄城のカバネリ 海門(うなと)決戦" },
+        { name: "スマスロ 攻殻機動隊" },
+        { name: "スロット ゾンビランドサガ" },
+        { name: "L咲‐Saki‐ 頂上決戦" },
+        { name: "スマスロ バイオハザードRE:3" },
+        { name: "L アズールレーン THE ANIMATION" },
       ] },
     ],
     images: [],
@@ -12675,7 +12683,7 @@ export const pworldMaps: PworldShopMap[] = [
       ] },
     ],
     images: [
-      { src: "maps/concert-kitaurawa-1.webp", thumb: "maps/concert-kitaurawa-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-24", width: 706, height: 1000 },
+      { src: "maps/concert-kitaurawa-1.webp", thumb: "maps/concert-kitaurawa-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-29", width: 640, height: 905 },
     ],
   },
   {
@@ -24879,7 +24887,10 @@ export const pworldMaps: PworldShopMap[] = [
         { name: "スマスロ モンスターハンターライズ", count: 1 },
       ] },
     ],
-    images: [],
+    images: [
+      { src: "maps/delpara-hanno-1.webp", thumb: "maps/delpara-hanno-1-thumb.webp", label: "フロアインフォメーション", kind: "upload", updated: "2026-12-29", width: 640, height: 453 },
+      { src: "maps/delpara-hanno-2.webp", thumb: "maps/delpara-hanno-2-thumb.webp", label: "20Sスロットコーナー", kind: "upload", updated: "2026-12-29", width: 640, height: 349 },
+    ],
   },
   {
     shopId: "lacarta-hidaka",
