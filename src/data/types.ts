@@ -93,6 +93,8 @@ export type CalEvent = {
   title: string;
   detail?: string;
   shopId?: string;
+  /** P-WORLDなど、営業時間告知の出典 */
+  sourceUrl?: string;
 };
 
 export type PworldMapImage = {

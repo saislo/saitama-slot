@@ -66,6 +66,9 @@ export function CalendarPage() {
                         {e.detail ? <span>{e.detail}</span> : null}
                       </>
                     )}
+                    {e.sourceUrl ? (
+                      <a className="src" href={e.sourceUrl} target="_blank" rel="noreferrer">P-WORLD</a>
+                    ) : null}
                   </div>
                 ))}
                 {bdays.length ? (
