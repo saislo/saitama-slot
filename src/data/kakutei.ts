@@ -5,6 +5,18 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-11": [],
   "2026-12": [
     {
+      date: "2026-12-31",
+      flash: true,
+      rows: [
+        {
+          shopId: "maruhan-washimiya",
+          marks: [
+            { machine: "北斗", emoji: "🌈", count: 4 },
+          ],
+        },
+      ],
+    },
+    {
       date: "2026-12-30",
       flash: true,
       rows: [
