@@ -1,15 +1,25 @@
 import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
+    {"shopId":"discovery-koshigaya","date":"2026-12-31","topic":"みんレポ差枚データ","totalDiff":12105,"avgDiff":66,"machines":[{"name":"スマスロ モンスターハンターライズ:サンブレイク","detail":"平均+2,283枚・勝率1/3"},{"name":"スマスロ スーパーブラックジャック","detail":"平均+1,721枚・勝率1/2"},{"name":"押忍!番長番付","detail":"平均+1,496枚・勝率2/3"},{"name":"Lスマスロ北斗の拳","detail":"平均+1,389枚・勝率2/4"},{"name":"スマスロモンキーターンV","detail":"平均+1,337枚・勝率2/5"}],"tails":[75,317,751,71,null,null,115,null,null,null,51],"notes":["旧イベント日（1日、11日、13日、21日、27日）","平均G数 1,158","勝率 40/184","出典：みんレポ（https://min-repo.com/3562236/）"]},
+    {"shopId":"daiichi-musashinagase","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"マイジャグラーVI","detail":"勝率2/3・◯（優秀機種）"}],"notes":["旧イベント日（1日、11日、21日）","平均G数 2,107","勝率 27/82","出典：みんレポ（https://min-repo.com/3562215/）"]},
+    {"shopId":"asuka-kumagaya","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"スマスロ ハナビ","detail":"平均+1,131枚・勝率2/2・☆（優秀機種）"},{"name":"Lパチスロ かぐや様は告らせたい","detail":"平均+2,381枚・勝率1/2"},{"name":"戦国コレクション6","detail":"平均+1,512枚・勝率2/3"},{"name":"スマスロ 攻殻機動隊","detail":"平均+1,310枚・勝率1/4"},{"name":"Lパチスロ革命機ヴァルヴレイヴ2","detail":"平均+1,035枚・勝率2/4"}],"tails":[374,496,null,null,null,null,null,null,322,14,null],"notes":["旧イベント日（8のつく日）","平均G数 1,901","勝率 77/225","出典：みんレポ（https://min-repo.com/3562209/）"]},
+    {"shopId":"daiichi-sayama","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"マイジャグラーVI","detail":"勝率1/3・◯（優秀機種）"}],"notes":["旧イベント日（1日、11日、21日）","平均G数 2,669","勝率 30/109","出典：みんレポ（https://min-repo.com/3562154/）"]},
+    {"shopId":"sap-soka","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"Lソードアート・オンライン オルタナティブ ガンゲイル・オンライン","detail":"3台・▲（注目機種）・平均G数 2,898"},{"name":"Lパチスロ かぐや様は告らせたい","detail":"3台・◯（優秀機種）・平均G数 1,497"}],"notes":["旧イベント日（11日、28日）","平均G数 3,422","出典：みんレポ（https://min-repo.com/3562117/）"]},
+    {"shopId":"inter-square","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"沖ドキ！BLACK","detail":"3台・◎（優秀機種）・平均G数 2,254"},{"name":"スマスロ 沖ドキ!DUO アンコール","detail":"3台・◯（優秀機種）・平均G数 1,137"}],"notes":["平均G数 1,590","出典：みんレポ（https://min-repo.com/3562097/）"]},
     {
       "shopId": "maruhan-washimiya",
       "date": "2026-12-31",
       "topic": "微糖さん分析",
       "notes": [
         "全台系が複数あり、アサリリ／初代北斗（分析）",
-        "出典：微糖（https://x.com/Bitou_slot/status/2138758094050279828）"
+        "出典：微糖（https://x.com/Bitou_slot/status/2138758094050279828）",
+    "旧イベント日（7のつく日）",
+    "平均G数 3,638",
+    "勝率 122/360",
+    "出典：みんレポ（https://min-repo.com/3562167/）"
       ]
-    },
+    ,"tails": [null,null,null,42,null,null,569,175,null,null,null],"machines": [{"name":"沖ドキ！ＧＯＬＤ","detail":"平均+3,000枚・勝率2/2・☆（優秀機種）"},{"name":"Lスマスロ北斗の拳","detail":"平均+2,775枚・勝率7/8・◎（優秀機種）"},{"name":"スマスロ スーパーブラックジャック","detail":"平均+1,900枚・勝率3/4・▲（注目機種）"},{"name":"スマスロ化物語","detail":"平均+1,300枚・勝率1/2"},{"name":"L ToLOVEるダークネス TRANCE ver.8.7","detail":"平均+900枚・勝率2/3"}]},
     {
       "shopId": "maruhan-fukaya",
       "date": "2026-12-31",

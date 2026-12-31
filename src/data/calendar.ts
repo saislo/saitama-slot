@@ -331,6 +331,7 @@ export const calendarEvents: CalEvent[] = [
     {"date":"2027-01-01","kind":"note","title":"パラッツォ鳩ヶ谷 営業時間","detail":"1/1は10:00〜22:45営業。抽選9:30。","shopId":"palazzo-hatogaya","sourceUrl":"https://x.com/palazzo_hato/status/2138591007147262320"},
     {"date":"2027-01-01","kind":"note","title":"ラ・カータ大宮駅前 抽選案内","detail":"1/1は9:45に入場抽選、抽選終了後すぐに再整列。抽選参加には事前抽選参加券と会員カードが必要。","shopId":"lacarta-omiya","sourceUrl":"https://x.com/LAKATA_EKIMAE6/status/2138577402657980852"},
     {"date":"2027-01-01","kind":"anniv","title":"マルハン深谷 周年月間","detail":"2027年1月はマルハン深谷の周年月間。","shopId":"maruhan-fukaya","sourceUrl":"https://x.com/Smaru_fukaya/status/2138606113880990175"},
+    {"date":"2027-01-01","kind":"anniv","title":"マルハングループ 創業70周年（2027年）","detail":"2027年はマルハングループ創業70周年。5月22日に70周年を迎える。","sourceUrl":"https://x.com/maruhansaitama/status/2138772201230975186"},
 ];
 
 export const calendarMonths = ["2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03"];
