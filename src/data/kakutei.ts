@@ -31,7 +31,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "埼スロオープンチャット報告",
           marks: [
             { machine: "東京喰種", emoji: "🦒", count: 3 },
-            { machine: "東京喰種", emoji: "🌈", count: 3 },
+            { machine: "東京喰種", emoji: "🌈", count: 8 },
             { machine: "グール", emoji: "🌈", count: 1 },
             { machine: "北斗", emoji: "🌈", count: 2 },
             { machine: "カバネリ海門", emoji: "🌈", count: 1 },
@@ -43,15 +43,25 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "埼スロオープンチャット報告",
           marks: [
             { machine: "攻殻機動隊", emoji: "🏆", count: 1 },
+            { machine: "北斗", emoji: "🌈", count: 22, note: "全" },
+            { machine: "新鬼武者3", emoji: "🍁", count: 1 },
+            { machine: "東京喰種", emoji: "🌈", count: 2 },
+            { machine: "東京喰種", emoji: "🦒", count: 2 },
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "Lカバネリ", emoji: "🦒", count: 1 },
           ],
         },
         {
           shopId: "smartgarden-musashiurawa",
           topic: "埼スロオープンチャット報告",
           marks: [
-            { machine: "北斗", emoji: "🌈", count: 3 },
+            { machine: "北斗", emoji: "🌈", count: 5, note: "全" },
             { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "Lカバネリ", emoji: "🦒", count: 1 },
             { machine: "ペルソナ5", emoji: "🌈", count: 1 },
+            { machine: "東京喰種", emoji: "🌈", count: 1 },
+            { machine: "モンキー", emoji: "🐸", count: 1 },
+            { machine: "モンハンサンブレイク", emoji: "🍁", count: 1 },
           ],
         },
         {
@@ -71,6 +81,25 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "Lカバネリ", emoji: "🦒", count: 1 },
             { machine: "真打吉宗", emoji: "🦒", count: 1 },
             { machine: "東京喰種", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "daiichi-mizuhodai",
+          marks: [
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "garden-kawaguchi-angyo",
+          marks: [
+            { machine: "北斗", emoji: "🌈", count: 14, note: "全" },
+          ],
+        },
+        {
+          shopId: "garden-kamifukuoka",
+          marks: [
+            { machine: "北斗", emoji: "🌈", count: 6, note: "全" },
+            { machine: "番長番付", emoji: "🌈", count: 1 },
           ],
         },
       ],
