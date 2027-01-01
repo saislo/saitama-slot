@@ -336,6 +336,9 @@ export const calendarEvents: CalEvent[] = [
     {"date":"2027-01-02","kind":"note","title":"ガーデン川口安行 抽選受付開始の変更","detail":"スロットのオンライン抽選受付開始が対象日の午前0時に変更。受付は9:30締切、抽選結果発表9:45、再整列9:50。パチンコは1階駐輪場で整列順に入場。","shopId":"garden-kawaguchi-angyo","sourceUrl":"https://x.com/g_kawaangyo/status/2138938293777797511"},
     {"date":"2027-01-02","kind":"note","title":"ラ・カータ鶴ヶ島777 年始の営業時間","detail":"年始の営業時間は開店10:00、閉店22:40（会員延長22:50）。","shopId":"lacarta-tsurugashima777","sourceUrl":"https://x.com/LAKATA_TSURU5/status/2138938297917280409"},
     {"date":"2027-01-01","kind":"anniv","title":"メガガイア岩槻 周年月間","detail":"2027年1月はメガガイア岩槻の周年月間。","shopId":"megagaia-iwatsuki","sourceUrl":"https://x.com/MG_IWATSUKI/status/2138912330759209393"},
+    {"date":"2027-01-01","kind":"note","title":"ガーデンプラス所沢 営業時間","detail":"1/1は10:00〜22:40。","shopId":"gardenplus-tokorozawa","sourceUrl":"https://x.com/reo_slotgroup/status/2138979204381471154"},
+    {"date":"2027-01-02","kind":"note","title":"ガーデンプラス所沢 営業時間","detail":"1/2は10:00〜22:40。","shopId":"gardenplus-tokorozawa","sourceUrl":"https://x.com/reo_slotgroup/status/2138979204381471154"},
+    {"date":"2027-01-03","kind":"note","title":"ガーデンプラス所沢 営業時間","detail":"1/3は10:00〜22:40。","shopId":"gardenplus-tokorozawa","sourceUrl":"https://x.com/reo_slotgroup/status/2138979204381471154"},
 ];
 
 export const calendarMonths = ["2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03"];
