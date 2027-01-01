@@ -22,6 +22,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           marks: [
             { machine: "聖闘士星矢", emoji: "🌈", count: 1 },
             { machine: "かぐや様", emoji: "🌈", count: 1 },
+            { machine: "北斗", emoji: "🌈", count: 12, note: "全" },
           ],
         },
         {
@@ -50,6 +51,14 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "北斗", emoji: "🌈", count: 3 },
             { machine: "Lカバネリ", emoji: "🌈", count: 1 },
             { machine: "ペルソナ5", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "dynam-kodama",
+          topic: "埼スロオープンチャット報告",
+          marks: [
+            { machine: "真打吉宗", emoji: "🏆", count: 1 },
+            { machine: "真打吉宗", emoji: "🌈", count: 1 },
           ],
         },
       ],
