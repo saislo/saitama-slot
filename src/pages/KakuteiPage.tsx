@@ -7,7 +7,7 @@ import { AREAS } from "../data/types";
 import { md, mdw, msUntilNextJstMidnight, norm, parseDate, shiftDate, todayJst, weekday } from "../lib/dates";
 import { useMyhome } from "../lib/myhome";
 
-const MONTHS = ["2026-10", "2026-11", "2026-12"];
+const MONTHS = ["2026-10", "2026-11", "2026-12", "2027-01"];
 const PREF_KEY = "saitama_area";
 const RECENT_DAYS = 3;
 
@@ -57,7 +57,7 @@ function rowSearchText(shopId: string, topic: string | undefined, marks: { machi
 export function KakuteiPage() {
   const { month } = useParams();
   const nav = useNavigate();
-  const ym = MONTHS.includes(month ?? "") ? month! : "2026-12";
+  const ym = MONTHS.includes(month ?? "") ? month! : "2027-01";
   const my = useMyhome();
   const today = useTodayJst();
   const recentFrom = shiftDate(today, -RECENT_DAYS);

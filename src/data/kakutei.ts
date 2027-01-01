@@ -3,6 +3,58 @@ import type { KakDay, KakMark, KakRow } from "./types";
 export const kakuteiByMonth: Record<string, KakDay[]> = {
   "2026-10": [],
   "2026-11": [],
+  "2027-01": [
+    {
+      date: "2027-01-01",
+      flash: true,
+      rows: [
+        {
+          shopId: "maruhan-kawagoe",
+          topic: "埼スロオープンチャット報告",
+          marks: [
+            { machine: "グール", emoji: "🌈", count: 1 },
+            { machine: "グール", emoji: "🦒", count: 1 },
+          ],
+        },
+        {
+          shopId: "megagarden-tokorozawa",
+          topic: "埼スロオープンチャット報告",
+          marks: [
+            { machine: "聖闘士星矢", emoji: "🌈", count: 1 },
+            { machine: "かぐや様", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "newasahi-higashimatsuyama",
+          topic: "埼スロオープンチャット報告",
+          marks: [
+            { machine: "東京喰種", emoji: "🦒", count: 3 },
+            { machine: "東京喰種", emoji: "🌈", count: 3 },
+            { machine: "グール", emoji: "🌈", count: 1 },
+            { machine: "北斗", emoji: "🌈", count: 2 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 1 },
+            { machine: "ヴヴヴ2", emoji: "🌈", count: 1 },
+          ],
+        },
+        {
+          shopId: "garden-higashiomiya",
+          topic: "埼スロオープンチャット報告",
+          marks: [
+            { machine: "攻殻機動隊", emoji: "🏆", count: 1 },
+          ],
+        },
+        {
+          shopId: "smartgarden-musashiurawa",
+          topic: "埼スロオープンチャット報告",
+          marks: [
+            { machine: "北斗", emoji: "🌈", count: 3 },
+            { machine: "Lカバネリ", emoji: "🌈", count: 1 },
+            { machine: "ペルソナ5", emoji: "🌈", count: 1 },
+          ],
+        },
+      ],
+    },
+  ],
   "2026-12": [
     {
       date: "2026-12-31",
