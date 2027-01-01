@@ -209,6 +209,8 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"shopId":"dynam-kamihikona","tags":[{"cat":"gift","text":"ご来店プレゼント（ダイキチBOXティッシュ・16:00配布開始）"}]},
     {"shopId":"daiichi-nishiurawa","tags":[{"cat":"event","text":"ギラパチ"},{"cat":"event","text":"GOD WEEK（12/27〜1/3）"}]},
     {"shopId":"lg-satte","tags":[{"cat":"gift","text":"総付景品配布（1/1〜1/3）"}]},
+    {"shopId":"lacarta-tsurugashima777","tags":[{"cat":"gift","text":"総付景品配布：BOXティッシュ（11:00〜）"}]},
+    {"shopId":"megagarden-tokorozawa-pachinko","tags":[{"cat":"gift","text":"総付景品配布"}]},
   ],
   "2027-01-02": [
     { shopId: "asuka-sugito", tags: [{ cat: "event", text: "飛鳥進化論" }] },
@@ -260,7 +262,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"cat":"other","text":"店内オススメ機種ガチャ（1/1〜1/7）"},
     {"cat":"other","text":"マルハン東日本全店合同オススメ（1/1〜1/7）：e牙狼"}] },
     { shopId: "megagarden-tokorozawa", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" }] },
-    { shopId: "megagarden-tokorozawa-pachinko", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" }] },
+    { shopId: "megagarden-tokorozawa-pachinko", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" }, { cat: "gift", text: "総付景品配布" }] },
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "雷鳴の極" }] },
     { shopId: "newcrown-kawagoe2", tags: [{ cat: "event", text: "雷鳴の極" }] },
     { shopId: "niraku-hanyu", tags: [{ cat: "event", text: "回胴アドベンチャー" }] },
@@ -295,6 +297,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"shopId":"maruhan-kawaguchi","tags":[{"cat":"gift","text":"合同総付景品配布（1/1〜1/3）"},{"cat":"other","text":"マルハン東日本全店合同オススメ（1/1〜1/7）：e牙狼"}]},
     {"shopId":"maruhan-iruma","tags":[{"cat":"gift","text":"合同総付景品配布（1/1〜1/3）"},{"cat":"other","text":"マルハン東日本全店合同オススメ（1/1〜1/7）：e牙狼"}]},
     {"shopId":"maruhan-tokorozawa","tags":[{"cat":"gift","text":"合同総付景品配布（1/1〜1/3）"},{"cat":"other","text":"マルハン東日本全店合同オススメ（1/1〜1/7）：e牙狼"}]},
+    {"shopId":"lacarta-tsurugashima777","tags":[{"cat":"gift","text":"総付景品配布：BOXティッシュ（11:00〜）"}]},
   ],
   "2027-01-01": [
     { shopId: "arena-tsuruse", tags: [{ cat: "visit", text: "犬丸じゃじゃみ来店" },
@@ -459,7 +462,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"shopId":"ota-kawajima","tags":[{"cat":"event","text":"オータハピラキ取材〜ブラックシグナル〜"}]},
     {"shopId":"lacarta-urawa","tags":[{"cat":"event","text":"ラ・カータ全店一斉開店"},{"cat":"event","text":"ラ・カータ浦和＆大宮駅前 Wトリガー"}]},
     {"shopId":"lacarta-sakado","tags":[{"cat":"event","text":"ラ・カータ4店舗合同"},{"cat":"gift","text":"総付景品配布（15:00〜）"},{"cat":"other","text":"マイジャグラーオススメWEEK（1/1〜1/7）"}]},
-    {"shopId":"lacarta-tsurugashima777","tags":[{"cat":"event","text":"ラ・カータ4店舗合同"},{"cat":"gift","text":"総付景品配布（15:00〜）"},{"cat":"other","text":"マイジャグラーオススメWEEK（1/1〜1/7）"},{"cat":"other","text":"おすすめ：Lヴァルヴレイヴシリーズ（1/1）"},{"cat":"other","text":"おすすめ：eゴジラ対エヴァンゲリオン ～WIND BURST～（1/1〜1/7）"}]},
+    {"shopId":"lacarta-tsurugashima777","tags":[{"cat":"event","text":"ラ・カータ4店舗合同"},{"cat":"gift","text":"総付景品配布：BOXティッシュ（11:00〜）"},{"cat":"other","text":"マイジャグラーオススメWEEK（1/1〜1/7）"},{"cat":"other","text":"おすすめ：Lヴァルヴレイヴシリーズ（1/1）"},{"cat":"other","text":"おすすめ：eゴジラ対エヴァンゲリオン ～WIND BURST～（1/1〜1/7）"}]},
     {"shopId":"lacarta-hidaka","tags":[{"cat":"event","text":"ラ・カータ4店舗合同"},{"cat":"gift","text":"総付景品配布（15:00〜）"},{"cat":"other","text":"マイジャグラーオススメWEEK（1/1〜1/7）"}]},
     {"shopId":"lacarta-kamisato","tags":[{"cat":"event","text":"ラ・カータ4店舗合同"},{"cat":"gift","text":"総付景品配布（15:00〜）"},{"cat":"other","text":"マイジャグラーオススメWEEK（1/1〜1/7）"}]},
     {"shopId":"daiichi-nishiurawa","tags":[{"cat":"gift","text":"総付景品配布"},{"cat":"event","text":"GOD WEEK（12/27〜1/3）"}]},
@@ -476,6 +479,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"shopId":"newcrown-kawagoe2","tags":[{"cat":"other","text":"ピン王 & VVVローテ"},{"cat":"other","text":"ぶっと推し強化機種"}]},
     {"shopId":"lacarta-sayama","tags":[{"cat":"other","text":"ラ・カータ全店一斉開店"},{"cat":"other","text":"入場抽選9:40〜"}]},
     {"shopId":"lacarta-omiya-honten","tags":[{"cat":"other","text":"ラ・カータ全店一斉開店"}]},
+    {"shopId":"megagarden-tokorozawa-pachinko","tags":[{"cat":"event","text":"集大成Z取材"},{"cat":"gift","text":"ガーデングループ全国合同賞品入荷"},{"cat":"gift","text":"総付景品配布"}]},
   ],
   "2026-12-31": [
     { shopId: "mizuhodai-uno", tags: [{ cat: "event", text: "超キノコ狩り2nd" }] },
