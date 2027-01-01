@@ -12,6 +12,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "maruhan-washimiya",
           marks: [
             { machine: "北斗", emoji: "🌈", count: 8, note: "全" },
+    {"machine":"ヴヴヴ2","emoji":"🌈","count":1},
           ],
         },
     {"shopId":"ageo-uno","marks":[{"machine":"アレックス ブライト","emoji":"🌈","count":3,"note":"全"}]},
@@ -47,6 +48,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "カバネリ海門", emoji: "🦒", count: 1 },
           ],
         },
+    {"shopId":"grandgarden-yashio","marks":[{"machine":"GOD","emoji":"🌈","count":2},{"machine":"GOD","emoji":"🦒","count":2},{"machine":"東京喰種","emoji":"🌈","count":1},{"machine":"戦国乙女5","emoji":"🌈","count":1},{"machine":"マギレコ","emoji":"🌈","count":1},{"machine":"北斗転生2","emoji":"🌈","count":1},{"machine":"北斗","emoji":"🌈","count":1},{"machine":"真打吉宗","emoji":"🦒","count":1}]},
+    {"shopId":"garden-kasukabe","marks":[{"machine":"東京喰種","emoji":"🌈","count":3},{"machine":"東京喰種","emoji":"🦒","count":4},{"machine":"カバネリ海門","emoji":"🌈","count":3},{"machine":"カバネリ海門","emoji":"🦒","count":4},{"machine":"化物語","emoji":"🌈","count":1},{"machine":"化物語","emoji":"🦒","count":1},{"machine":"戦国乙女5","emoji":"🦒","count":1}]},
+    {"shopId":"smartgarden-musashiurawa","marks":[{"machine":"東京喰種","emoji":"🌈","count":1},{"machine":"バイオハザード:ヴェンデッタ","emoji":"🌈","count":1},{"machine":"カバネリ海門","emoji":"🦒","count":1}]},
+    {"shopId":"garden-higashiomiya","marks":[{"machine":"東京喰種","emoji":"🥇","count":1}]},
+    {"shopId":"jalan-higashikawaguchi","marks":[{"machine":"東京喰種","emoji":"🥇","count":1}]},
+    {"shopId":"garden-kawaguchi-angyo","marks":[{"machine":"北斗","emoji":"🌈","count":1}]},
       ],
     },
     {

@@ -1,6 +1,10 @@
 import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
+    {"shopId":"newdaiei","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"マイジャグラーVI","detail":"3台・☆（優秀機種）・平均G数 5,189"}],"notes":["旧イベント日（1日、 11日、 21日）","平均G数 1,604","出典：みんレポ（https://min-repo.com/3562584/）"]},
+    {"shopId":"daiichi-sakado-nissai","date":"2026-12-31","topic":"みんレポ差枚データ","notes":["旧イベント日（1のつく日、 2のつく日）","平均G数 1,865","勝率 41/158","出典：みんレポ（https://min-repo.com/3561760/）"]},
+    {"shopId":"garden-kitatoda","date":"2026-12-31","topic":"6台並び・単品結果","machines":[{"name":"東京喰種","detail":"6台並び候補（386〜391）"},{"name":"スト6・ToLOVEるトランス","detail":"6台並び候補（421〜426）"},{"name":"番長番付","detail":"6台並び候補（606〜611）"},{"name":"Lカバネリ海門","detail":"6台並び候補（651〜656、658〜663、985〜990）"},{"name":"ヴィヴィ・防振り","detail":"6台並び候補（707〜712）"},{"name":"マギレコ・まほあこ","detail":"6台並び候補（749〜754）"},{"name":"戦国乙女5","detail":"6台並び候補（770〜775）"},{"name":"ジャグガ・ハッピーVⅢ","detail":"6台並び候補（864〜869）"},{"name":"ネオアイム","detail":"6台並び候補（932〜937）"},{"name":"単品候補","detail":"516・529 ヴヴヴ、553 東京喰種、561 マイジャグラーⅥ、669 マイジャグラーⅥ、837 魔女と野獣"}],"notes":["対象72台の平均差枚 +1,502枚","出典：こってりラーメン（https://x.com/kotteri5959/status/2138824000767987920）"]},
+    {"shopId":"megagarden-tokorozawa-pachinko","date":"2026-12-31","topic":"パチンコ出玉ランキング","machines":[{"name":"SAOファントムバレット","detail":"1位：439番台 65,520発"},{"name":"エヴァ17","detail":"2位：43番台 57,170発"},{"name":"牙狼13","detail":"3位：59番台 45,460発"},{"name":"ゴジエヴァ3","detail":"4位：57番台 38,270発"},{"name":"エヴァ15","detail":"5位：27番台 34,870発"}],"notes":["出典：メガガーデン所沢パチンコ館（https://x.com/g_tokorozawaP/status/2138779232352538741）"]},
       {
     "shopId": "discovery-koshigaya",
     "date": "2026-12-31",
@@ -158,7 +162,8 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均差枚 -262",
       "スロレポ平均G数 1,948",
       "スロレポ勝率 64/218",
-      "出典：スロレポ（https://www.slorepo.com/hall/1363/）"
+      "出典：スロレポ（https://www.slorepo.com/hall/1363/）",
+    "出典：データ猫（https://x.com/horisi_saitama/status/2138809166743634041）"
     ],
     "tails": [
       null,
@@ -172,7 +177,8 @@ export const pickupReports: PickupReport[] = [
       236,
       null,
       null
-    ]
+    ],
+    "lottery": "33"
   },
     {
       "shopId": "ageo-uno",
