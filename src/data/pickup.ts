@@ -7417,7 +7417,10 @@ export const pickupReports: PickupReport[] = [
       {
         "name": "ファミスタ回胴版！！",
         "detail": "平均+610枚・勝率2/2・◯（優秀機種）"
-      }
+      },
+    {"name":"Lハナビ","detail":"全系（1機種）"},
+    {"name":"真打吉宗〜カバネリ海門","detail":"9台並び（1箇所）"},
+    {"name":"真打吉宗・モンキー","detail":"その他全系（2機種）"}
     ],
     "tails": [
       117,
@@ -7441,8 +7444,12 @@ export const pickupReports: PickupReport[] = [
       "スロレポ平均G数 2,799",
       "スロレポ勝率 69/164",
       "スロレポ優秀：スマスロモンキーターンV、真打 吉宗、末尾2",
-      "出典：スロレポ（https://www.slorepo.com/hall/1119/）"
-    ]
+      "出典：スロレポ（https://www.slorepo.com/hall/1119/）",
+    "イベシル：全体平均 +152枚",
+    "鬼アツ！評価🔥×1.5",
+    "出典：イベシル（https://x.com/eveshiru/status/2138911067250319407）"
+    ],
+    "lottery": "93"
   },
   {
     "shopId": "garden-kamifukuoka",
