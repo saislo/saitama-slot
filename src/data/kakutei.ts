@@ -180,6 +180,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "番長番付", emoji: "🌈", count: 8, note: "全" },
           ],
         },
+    {"shopId":"garden-kitayono","topic":"X報告（https://x.com/QiJXks3fvX15069/status/2138989696990707917）","marks":[{"machine":"北斗","emoji":"🌈","count":14,"note":"全"},{"machine":"カイジ","emoji":"🌈","count":1}]},
       ],
     },
   ],
