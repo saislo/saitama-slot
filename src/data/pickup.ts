@@ -1,6 +1,9 @@
 import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
+    {"shopId":"garden-kawaguchi-kitaharadai","date":"2026-12-28","topic":"イベシル結果：赤嵐取材・リニューアル5日目・月イチ庭の日","machines":[{"name":"L炎炎2・防振り","detail":"全系（2機種）"},{"name":"東京喰種・ヴヴヴ2・ゴジエヴァ2・モンハン・番長4・ジャグガ・ゴージャグ・マイ5","detail":"1/2（8機種）"}],"notes":["オンライン95人・並び71人","その他5台","出典：イベシル（https://x.com/eveshiru/status/2138938584334029061）"],"pickupRate":"15.5%","pickupCount":"33/212"},
+    {"shopId":"garden-kawaguchi-angyo","date":"2026-12-30","topic":"イベシル結果：仰天月間・仰天GARDEN〜団結〜5日目・スロパチガール来店S","machines":[{"name":"SAOⅡ・アイム","detail":"全系（2機種）"},{"name":"GOD","detail":"1/3（1機種）"},{"name":"ハッピー〜ジャグガ","detail":"9台並び（1箇所）"},{"name":"バジ4・番長番付・モンハンSB・沖ブラ・チバリヨ2〜ヤバチバ・沖ゴ・ゴージャグ・ドリフターズ〜アネモネ","detail":"4台並び（8箇所）"}],"notes":["並び126人","その他20台","出典：イベシル（https://x.com/eveshiru/status/2138931037505761304）"],"pickupRate":"15.5%","pickupCount":"81/520"},
+    {"shopId":"garden-kitatoda","date":"2026-12-30","topic":"イベシル結果：周年月間・新庭伝説","machines":[{"name":"マイ6・乙女5・モンハンSB〜モンハン・ジャグガ","detail":"2台並び（4箇所）"}],"notes":["オンライン629人・並び467人","その他69台","出典：イベシル（https://x.com/eveshiru/status/2138927434674409729）"],"pickupRate":"12.1%","pickupCount":"77/635"},
     {"shopId":"yasuda-asaka","date":"2026-12-31","topic":"みんレポ差枚データ","machines":[{"name":"モグモグ風林火山 大海戦の巻 (2)","detail":"勝率100%・☆（優秀機種）"},{"name":"スマスロ ラグナドール (3)","detail":"勝率100%・◯（優秀機種）"},{"name":"スマスロ ハナビ (3)","detail":"勝率100%・◯（優秀機種）"},{"name":"スマスロ タコスロ (3)","detail":"勝率100%・◯（優秀機種）"},{"name":"スマスロ ゴッドイーター リザレクション (2)","detail":"勝率100%・◯（優秀機種）"},{"name":"スマスロ ミリオンゴッド-神々の軌跡- (20)","detail":"勝率100%・▲（注目機種）"}],"notes":["旧イベント日（5のつく日、7のつく日、11日、21日、22日）","平均G数 3,186","出典：みんレポ（https://min-repo.com/3562604/）"]},
     {"shopId":"duo-sengendai","date":"2026-12-31","topic":"スロレポ差枚データ","avgDiff":-262,"notes":["スロレポ平均差枚 -262","スロレポ平均G数 2,065","スロレポ勝率 70/264","スロレポ優秀：L戦国乙女5 業火を穿つ宿焔の双刃","出典：スロレポ（https://www.slorepo.com/hall/242/）"]},
     {"shopId":"jalan-kawaguchi-mine","date":"2026-12-31","topic":"スロレポ差枚データ","avgDiff":-270,"notes":["スロレポ平均差枚 -270","スロレポ平均G数 1,448","スロレポ勝率 26/85","出典：スロレポ（https://www.slorepo.com/hall/564/）"]},
@@ -6811,11 +6814,19 @@ export const pickupReports: PickupReport[] = [
       {
         "name": "ミリオンゴッド・バジリスクⅣ・MHRサンブレ・エウレカ",
         "detail": "1/3（4機種）"
-      }
+      },
+    {"name":"北斗・禁書目録2","detail":"1/2（2機種）"},
+    {"name":"GOD・SAOⅡ・モンハンSB・マギレコ・バジ4・エウレカART・ジャグガ","detail":"1/3（7機種）"},
+    {"name":"タコスロ〜アレックス・ヴヴヴ2・番長番付・モンキー・カバネリ海門","detail":"2台並び（5箇所）"}
     ],
     "notes": [
-      "出典：鷲宮れぽーと（https://x.com/slotaireport/status/2138314040510390437）"
-    ]
+      "出典：鷲宮れぽーと（https://x.com/slotaireport/status/2138314040510390437）",
+    "オンライン325人",
+    "その他29台",
+    "出典：イベシル（https://x.com/eveshiru/status/2138915118062645250）"
+    ],
+    "pickupCount": "74/528",
+    "pickupRate": "14.0%"
   },
   {
     "shopId": "garden-kamifukuoka",
