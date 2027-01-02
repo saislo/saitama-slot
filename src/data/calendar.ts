@@ -339,6 +339,8 @@ export const calendarEvents: CalEvent[] = [
     {"date":"2027-01-01","kind":"note","title":"ガーデンプラス所沢 営業時間","detail":"1/1は10:00〜22:40。","shopId":"gardenplus-tokorozawa","sourceUrl":"https://x.com/reo_slotgroup/status/2138979204381471154"},
     {"date":"2027-01-02","kind":"note","title":"ガーデンプラス所沢 営業時間","detail":"1/2は10:00〜22:40。","shopId":"gardenplus-tokorozawa","sourceUrl":"https://x.com/reo_slotgroup/status/2138979204381471154"},
     {"date":"2027-01-03","kind":"note","title":"ガーデンプラス所沢 営業時間","detail":"1/3は10:00〜22:40。","shopId":"gardenplus-tokorozawa","sourceUrl":"https://x.com/reo_slotgroup/status/2138979204381471154"},
+    {"date":"2027-01-02","kind":"note","title":"メガガーデン所沢スロット館 抽選受付開始の変更","detail":"オンライン抽選の受付時間が変更され、当日の0時から受付可能。締め切りは9:30。","shopId":"megagarden-tokorozawa","sourceUrl":"https://x.com/g_tokorozawaS/status/2139300680892313606"},
+    {"date":"2027-01-02","kind":"note","title":"ガーデン武蔵浦和 スロット増台予定","detail":"2027年1月にスロットを増台し、全333台になる予定（開始日は未記載）。","shopId":"smartgarden-musashiurawa","sourceUrl":"https://x.com/shakashakajp1/status/2139308222762926277"},
 ];
 
 export const calendarMonths = ["2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03"];
