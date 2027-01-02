@@ -36,7 +36,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           marks: [
             { machine: "グール", emoji: "🌈", count: 1 },
             { machine: "グール", emoji: "🦒", count: 1 },
-            { machine: "eSAOファントムバレット", emoji: "🌈", note: "虹トロフィー出現報告" },
+            { machine: "eSAOファントムバレット", emoji: "🌈", count: 10, note: "全" },
           ],
         },
         {
@@ -206,6 +206,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         },
     {"shopId":"garden-kitayono","topic":"X報告（https://x.com/QiJXks3fvX15069/status/2138989696990707917）","marks":[{"machine":"北斗","emoji":"🌈","count":14,"note":"全"},{"machine":"カイジ","emoji":"🌈","count":1}]},
     {"shopId":"maruhan-fukaya","topic":"X報告（https://x.com/horisi_saitama/status/2139220070937329799）","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":2,"note":"全"}]},
+    {"shopId":"maruhan-kamisato","topic":"えなトラさんからの報告","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":3,"note":"全"}]},
+    {"shopId":"maruhan-washimiya","topic":"えなトラさんからの報告","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":8,"note":"全"}]},
+    {"shopId":"maruhan-kiyokawa","topic":"えなトラさんからの報告","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":5,"note":"全"}]},
+    {"shopId":"maruhan-tokorozawa","topic":"えなトラさんからの報告","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":8,"note":"全"}]},
+    {"shopId":"maruhan-kawaguchi","topic":"えなトラさんからの報告","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":5,"note":"全"}]},
+    {"shopId":"maruhan-iruma","topic":"えなトラさんからの報告","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":8,"note":"全"}]},
       ],
     },
   ],
