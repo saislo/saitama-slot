@@ -1,12 +1,12 @@
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { calendarMonths, eventsInMonth } from "../data/calendar";
 import { SITE } from "../data/site";
-import { daysInMonth, startWeekday } from "../lib/dates";
+import { daysInMonth, defaultListedMonth, startWeekday } from "../lib/dates";
 
 export function CalendarPage() {
   const { month } = useParams();
   const nav = useNavigate();
-  const ym = calendarMonths.includes(month ?? "") ? month! : "2026-12";
+  const ym = calendarMonths.includes(month ?? "") ? month! : defaultListedMonth(calendarMonths);
   const [y, m] = ym.split("-").map(Number);
   const events = eventsInMonth(ym);
   const blanks = startWeekday(y, m);
