@@ -19,11 +19,12 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         },
         {
           shopId: "garden-okegawa",
-          topic: "埼スロオプチャ報告（1/2 15:26）",
+          topic: "埼スロオプチャ",
           marks: [
+            { machine: "リコリコ", emoji: "🌈", count: 1 },
             { machine: "リコリコ", emoji: "🦒", count: 1 },
             { machine: "化物語", emoji: "🦒", count: 1 },
-            { machine: "化物語", emoji: "🌈", count: 1 },
+            { machine: "炎炎2", emoji: "🌈", count: 1 },
             { machine: "炎炎2", emoji: "🦒", count: 1 },
           ],
         },
