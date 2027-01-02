@@ -324,7 +324,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"cat":"other","text":"週間ローテ6日目：戦国乙女5・ヴヴヴ2"}] },
     { shopId: "garden-nishiurawa", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
     {"cat":"other","text":"ヴヴヴローテ6日目／VARIETY"}] },
-    { shopId: "garden-okegawa", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
+    { shopId: "garden-okegawa", lottery: "95", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
     {"cat":"event","text":"店長X要チェック！（複数設置機種案内）"}] },
     { shopId: "garden-yonohonmachi", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
     {"cat":"gift","text":"粗品配布（干支トイレットペーパー・15:30開始）"},
