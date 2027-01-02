@@ -1,6 +1,10 @@
 import type { PickupReport } from "./types";
 
 export const pickupReports: PickupReport[] = [
+    {"shopId":"bellcity-fukaya","date":"2026-12-23","topic":"スロパチ来店for埼玉","lottery":"85","pickupRate":"11.4%","machines":[{"name":"北斗・GOD・アズレン・禁書目録2・獣王・真打吉宗・星矢黄金・ダイスター","detail":"4連×⑧箇所＝11.4%（元ポスト表記：北斗.GOD/アズレン.禁書目録2/獣王.真打吉宗/星矢黄金全.ダイスター）"}],"notes":["出典：いけちん（https://x.com/ikechinpachislo/status/2139280535729885593）"]},
+    {"shopId":"garden-kasukabe","date":"2026-12-19","topic":"いけちん報告（12/19）","lottery":"並び58人（抽選77人）","pickupRate":"10.0%","machines":[{"name":"東京喰種・Lカバネリ・乙女5・リコリコ・化物語","detail":"4連×11箇所＝10.0%（元ポスト表記：東京喰種×2/Lカバネリ/乙女5/リコリコ/化物語/バイオRE3全）"},{"name":"バイオRE3","detail":"全"}],"notes":["出典：いけちん（https://x.com/ikechinpachislo/status/2139290602475028841）"]},
+    {"shopId":"grandgarden-yashio","date":"2026-12-20","topic":"いけちん報告（12/20）","lottery":"並び507人（抽選588人）","machines":[{"name":"Lカバネリ・東京喰種・真打吉宗・ハッピー","detail":"5〜6連×⑤／2〜4連×16箇所（元ポスト表記：Lカバネリ/東京喰種/新鬼武者3全/真打吉宗/ハッピー全（5〜6連））"},{"name":"新鬼武者3・ハッピー","detail":"全"}],"notes":["出典：いけちん（https://x.com/ikechinpachislo/status/2139295635425673708）"]},
+    {"shopId":"megagarden-tokorozawa-pachinko","date":"2027-01-02","topic":"メガランキング速報","machines":[{"name":"SAOファントムバレット","detail":"速報：1位 442番台 大当り回数76回、3位 440番台 大当り回数59回"},{"name":"リコリスリコイル","detail":"速報：2位 458番台 大当り回数67回"},{"name":"獣王","detail":"速報：4位 135番台 大当り回数35回"},{"name":"エヴァ未来への咆哮","detail":"速報：5位 39番台"}],"notes":["営業終了前の速報。大当り回数は元画像の表記であり、初当たり数ではない。","出典：メガガーデン所沢パチンコ館（https://x.com/g_tokorozawaP/status/2139287985162187078）"]},
     {"shopId":"garden-okegawa","date":"2027-01-01","topic":"集大成Z来店取材","machines":[{"name":"北斗","detail":"全系（389〜397：389 10,250G／390 8,460G／391 8,720G／392 10,350G／393 10,000G／394 8,670G／395 8,570G／396 9,210G／397 8,010G）"},{"name":"カバネリ海門","detail":"1/3（349 8,110G、355 7,280G、501 9,450G）"},{"name":"番長番付","detail":"その他（346 8,440G）"}],"notes":["イベシル：オンライン100人・並び67人","出典：イベシル（https://x.com/eveshiru/status/2139263835601256921）"]},
     {"shopId":"garden-kasukabe","date":"2026-12-27","topic":"スロパチ来店取材🟦","machines":[{"name":"バジ4・Lカバネリ","detail":"12台並び（482〜493）"},{"name":"乙女5","detail":"6台並び（625〜630）"},{"name":"Vivy・サンブレイク","detail":"6台並び（673〜678）"},{"name":"ゴージャグ","detail":"6台並び（703〜708）"},{"name":"カイジ・防振り","detail":"6台並び（736〜741）"},{"name":"マイ6","detail":"6台並び（775〜780）"},{"name":"Lカバネリ","detail":"6台並び（903〜908）"},{"name":"その他ピック","detail":"509 SBJ、784 攻殻機動隊、2814 東京喰種、2821 モンハンライズ"}],"notes":["並び106人（抽選135人）","BFコーナーから派手な12連あり","Vivyや防振りに前日からの据えあり","出典：いけちん（https://x.com/ikechinpachislo/status/2139235237184036898）"]},
     {"shopId":"garden-kawaguchi-kitaharadai","date":"2026-12-26","topic":"神威の極・リニューアル3日目・しんのすけ＆みーまる来店","lottery":"60","machines":[{"name":"ダリフラ","detail":"全系（1035〜1036）"},{"name":"ゴジエヴァ2","detail":"全系（1070〜1072）"},{"name":"東京喰種","detail":"2台並び（1005〜1006）"},{"name":"番長4","detail":"2台並び（1107〜1108）"},{"name":"その他ピック","detail":"1014 バジ4、1019 番長番付、1022 番長番付、1029 モンキー5、1063 ヴヴヴ2"}],"notes":["出典：いけちん（https://x.com/ikechinpachislo/status/2139227687419863415）"]},
@@ -402,7 +406,7 @@ export const pickupReports: PickupReport[] = [
     {"shopId":"yasuda-misato","date":"2027-01-01","topic":"回胴イベ之助 差枚優秀ホール","totalDiff":29726,"avgDiff":123,"notes":["始まりノ刻／双乱ノ刻／ヒカルの一挙両得","出典：回胴イベ之助（https://x.com/sloevekanto/status/2139132818362139109）"]},
     {"shopId":"garden-nishiurawa","date":"2027-01-01","topic":"集大成Z取材 結果","lottery":"160","machines":[{"name":"北斗","detail":"全🌈×7（全台プラス）"},{"name":"ヴァルヴレイヴ","detail":"25台・23.1%との報告"},{"name":"末尾⑥","detail":"7/11が好調・並びあり"}],"notes":["出典：ヴヴヴ（https://x.com/sumagafun/status/2139023030240338064）"]},
     {"shopId":"newasahi-higashimatsuyama","date":"2027-01-01","topic":"イベシル結果：1の日・グランドオープン7日目・13時開店","avgDiff":500,"lottery":"370","pickupRate":"43.7%","pickupCount":"158/361","machines":[{"name":"ゴージャグ・北斗","detail":"全🌈（2機種）"},{"name":"東京喰種","detail":"全台🦒🌈（1機種）"},{"name":"マイ6・ネオアイム","detail":"1/2（2機種）"},{"name":"ファンキー・ハッピー・ドラハナ・スタハナ・ニューキン","detail":"1/3（5機種）"},{"name":"バジ4・アズレン〜かぐや","detail":"2台並び（2箇所）"},{"name":"末尾②","detail":"全台🦒🌈（37台）"}],"notes":["その他26台","出典：イベシル（https://x.com/eveshiru/status/2139032233709318208）"]},
-    {"shopId":"garden-kamifukuoka","date":"2027-01-01","topic":"イベシル結果：集大成Z","lottery":"並び121人","machines":[{"name":"マンキン・北斗・からくり2・いせかる","detail":"全系（4機種）"},{"name":"番長番付","detail":"1/2（1機種）"},{"name":"乙女5","detail":"3台並び（1箇所）"},{"name":"Lスマスロ北斗の拳","detail":"平均+2,125枚・勝率 3/3・☆（優秀機種）"},{"name":"ウルトラミラクルジャグラー","detail":"平均+1,443枚・勝率 2/2・☆（優秀機種）"},{"name":"スマスロ新鬼武者3","detail":"平均+4,877枚・勝率 3/3"},{"name":"沖ドキ！ＧＯＬＤ","detail":"平均+1,250枚・勝率 2/3"},{"name":"Lパチスロ革命機ヴァルヴレイヴ2","detail":"平均+1,217枚・勝率 3/5"}],"notes":["出典：イベシル（https://x.com/eveshiru/status/2139044755975872818）","旧イベント日（2のつく日、 8のつく日、 月と日がゾロ目の日）","平均G数 2,176","勝率 87/279","末尾傾向：末尾9 平均+502、末尾ゾロ目 平均+119","出典：みんレポ（https://min-repo.com/3564175/）"]},
+    {"shopId":"garden-kamifukuoka","date":"2027-01-01","topic":"イベシル結果：集大成Z","lottery":"並び121人","machines":[{"name":"マンキン・北斗・からくり2・いせかる","detail":"全系（4機種）"},{"name":"番長番付","detail":"1/2（1機種）"},{"name":"乙女5","detail":"3台並び（1箇所）"},{"name":"Lスマスロ北斗の拳","detail":"平均+2,125枚・勝率 3/3・☆（優秀機種）"},{"name":"ウルトラミラクルジャグラー","detail":"平均+1,443枚・勝率 2/2・☆（優秀機種）"},{"name":"スマスロ新鬼武者3","detail":"平均+4,877枚・勝率 3/3"},{"name":"沖ドキ！ＧＯＬＤ","detail":"平均+1,250枚・勝率 2/3"},{"name":"Lパチスロ革命機ヴァルヴレイヴ2","detail":"平均+1,217枚・勝率 3/5"}],"notes":["出典：イベシル（https://x.com/eveshiru/status/2139044755975872818）","旧イベント日（2のつく日、 8のつく日、 月と日がゾロ目の日）","平均G数 2,176","勝率 87/279","末尾傾向：末尾9 平均+502、末尾ゾロ目 平均+119","出典：みんレポ（https://min-repo.com/3564175/）","ガイの記録簿：オンライン抽選185名／実並び121名、全台仕掛け 北斗の拳【101〜103番台】","出典：ガイ（https://x.com/pachi_slohunter/status/2139280148155580616）"]},
     {"shopId":"daiei-washimiya","date":"2027-01-01","topic":"リニューアル週間・月日ゾロ金鷲降臨","lottery":"309","machines":[{"name":"からくり・からくり2","detail":"全系（2機種）"},{"name":"かぐや・SAOⅡ・バジリスクⅣ・ToLOVEる・とある2・アズレン","detail":"1/2（6機種）"},{"name":"真打吉宗・番長番付","detail":"1/3（2機種）"},{"name":"東京喰種・タコスロ・アレックス","detail":"3台並び（3箇所）"}],"notes":["ほかにピックアップ機種あり（ツイン2・ヴヴヴ2・ミリオンゴッド・MHR・モンキー・かのかり・戦国5＆4・青ブタ・サンブレ・マギレコ・攻殻・カバネリ海門・獣王・リコリコ・エウレカ・Sカバネリ）","BT/RT/ノーマル：ケロット5・マジハロ・ハナビ・新ハナビ・ジャグラーシリーズ","出典：鷲宮☆れぽーと（https://x.com/slotaireport/status/2139013827899609171）"]},
     {
       "shopId": "ageo-uno",
@@ -7216,58 +7220,7 @@ export const pickupReports: PickupReport[] = [
       "出典：みんレポ（https://min-repo.com/3558949/）"
     ]
   },
-  {
-    "shopId": "jamfriend-asaka",
-    "date": "2026-12-30",
-    "topic": "みんレポ・スロレポ差枚データ",
-    "totalDiff": 14709,
-    "avgDiff": 54,
-    "machines": [
-      {
-        "name": "スマスロ リコリス・リコイル",
-        "detail": "平均+2,021枚・勝率4/6・▲（注目機種）"
-      },
-      {
-        "name": "スマスロ とある魔術の禁書目録2",
-        "detail": "平均+938枚・勝率1/2・▲（注目機種）"
-      },
-      {
-        "name": "A-SLOT+ ディスクアップ ULTRAREMIX",
-        "detail": "平均+1,750枚・勝率5/7"
-      },
-      {
-        "name": "スマスロ スーパーブラックジャック",
-        "detail": "平均+1,334枚・勝率3/3"
-      },
-      {
-        "name": "スマスロ 甲鉄城のカバネリ 海門決戦",
-        "detail": "平均+1,289枚・勝率9/13"
-      }
-    ],
-    "tails": [
-      20,
-      null,
-      null,
-      null,
-      98,
-      null,
-      137,
-      null,
-      828,
-      908,
-      144
-    ],
-    "notes": [
-      "旧イベント日（6のつく日）",
-      "平均G数 4,280",
-      "勝率 104/274",
-      "出典：みんレポ（https://min-repo.com/3558937/）",
-      "スロレポ平均差枚 +62",
-      "スロレポ平均G数 3,750",
-      "スロレポ勝率 104/274",
-      "出典：スロレポ（https://www.slorepo.com/hall/557/）"
-    ]
-  },
+  {"shopId":"jamfriend-asaka","date":"2026-12-30","topic":"みんレポ・スロレポ差枚データ","totalDiff":14709,"avgDiff":54,"machines":[{"name":"スマスロ リコリス・リコイル","detail":"平均+2,021枚・勝率4/6・▲（注目機種）"},{"name":"スマスロ とある魔術の禁書目録2","detail":"平均+938枚・勝率1/2・▲（注目機種）"},{"name":"A-SLOT+ ディスクアップ ULTRAREMIX","detail":"平均+1,750枚・勝率5/7"},{"name":"スマスロ スーパーブラックジャック","detail":"平均+1,334枚・勝率3/3"},{"name":"スマスロ 甲鉄城のカバネリ 海門決戦","detail":"平均+1,289枚・勝率9/13"},{"name":"番長番付・Lカバネリ・東京喰種","detail":"5〜7連（いけちん）"},{"name":"SAO2・リコリコ・GOD・バジ4・獣王","detail":"3連（いけちん）"}],"tails":[20,null,null,null,98,null,137,null,828,908,144],"notes":["旧イベント日（6のつく日）","平均G数 4,280","勝率 104/274","出典：みんレポ（https://min-repo.com/3558937/）","スロレポ平均差枚 +62","スロレポ平均G数 3,750","スロレポ勝率 104/274","出典：スロレポ（https://www.slorepo.com/hall/557/）","いけちん：12/30 抽選167人、5〜7連×③／3連×⑤箇所","出典：いけちん（https://x.com/ikechinpachislo/status/2139285591053242791）"],"lottery":"167"},
   {
     "shopId": "ota-okegawa",
     "date": "2026-12-30",
