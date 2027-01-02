@@ -47,6 +47,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           topic: "埼スロオープンチャット報告",
           marks: [
             { machine: "聖闘士星矢", emoji: "🌈", count: 1 },
+            { machine: "聖闘士星矢", emoji: "🥇", count: 1 },
             { machine: "かぐや様", emoji: "🌈", count: 1 },
             { machine: "北斗", emoji: "🌈", count: 12, note: "全" },
           ],
@@ -215,6 +216,18 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
     {"shopId":"maruhan-tokorozawa","topic":"埼スロオプチャ","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":8,"note":"全"}]},
     {"shopId":"maruhan-kawaguchi","topic":"埼スロオプチャ","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":5,"note":"全"}]},
     {"shopId":"maruhan-iruma","topic":"埼スロオプチャ","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":8,"note":"全"}]},
+        {
+          shopId: "garden-kitaasaka",
+          topic: "トロ確まとめ（1/1）",
+          marks: [
+            { machine: "北斗", emoji: "🌈", count: 6 },
+            { machine: "東京喰種", emoji: "🌈", count: 1 },
+            { machine: "戦国乙女5", emoji: "🌈", count: 1 },
+            { machine: "バジリスクⅣ", emoji: "🌈", count: 1 },
+            { machine: "カバネリ海門", emoji: "🌈", count: 1 },
+            { machine: "SAOⅡ", emoji: "🌈", count: 1 },
+          ],
+        },
       ],
     },
   ],
@@ -963,6 +976,17 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
             { machine: "東京喰種", emoji: "🦒", count: 1 },
           ],
         },
+        {
+          shopId: "garden-kawaguchi-angyo",
+          topic: "いけちん報告（12/28）",
+          marks: [
+            { machine: "カバネリ海門", emoji: "🌈", count: 10, note: "1台朝カス" },
+            { machine: "ヨルムン", emoji: "🌈", count: 3, note: "全" },
+            { machine: "カバネリ", emoji: "🌈", count: 2 },
+            { machine: "幼女戦記", emoji: "🌈", count: 1 },
+            { machine: "GOD", emoji: "🦒", count: 1 },
+          ],
+        },
       ],
     },
     {
@@ -1283,14 +1307,19 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
         {
           shopId: "garden-kasukabe",
           marks: [
-            { machine: "Vivy", emoji: "🌈", count: 2 },
-            { machine: "Vivy", emoji: "🦒" },
+            { machine: "Vivy", emoji: "🌈", count: 2, note: "全" },
+            { machine: "Vivy", emoji: "🦒", note: "全" },
             { machine: "カイジ", emoji: "🌈", count: 2 },
             { machine: "カイジ", emoji: "🦒" },
-            { machine: "モンハンサンブレイク", emoji: "🌈" },
-            { machine: "モンハンサンブレイク", emoji: "🦒", count: 2 },
+            { machine: "モンハンサンブレイク", emoji: "🌈", note: "全" },
+            { machine: "モンハンサンブレイク", emoji: "🦒", count: 2, note: "全" },
             { machine: "防振り", emoji: "🌈" },
             { machine: "防振り", emoji: "🦒" },
+            { machine: "東京喰種", emoji: "🦒", count: 1 },
+            { machine: "カバネリ海門", emoji: "🦒", count: 1 },
+            { machine: "モンハン", emoji: "🦒", count: 1 },
+            { machine: "攻殻機動隊", emoji: "🦒", count: 1 },
+            { machine: "SBJ", emoji: "🦒", count: 1 },
           ],
         },
         {
