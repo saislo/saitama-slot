@@ -172,6 +172,8 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           shopId: "daiei-washimiya",
           marks: [
             { machine: "東京喰種", emoji: "🌈", count: 1 },
+            { machine: "からくりサーカス", emoji: "📲", note: "LINE案内" },
+            { machine: "からくりサーカス2", emoji: "📲", note: "LINE案内" },
           ],
         },
         {
