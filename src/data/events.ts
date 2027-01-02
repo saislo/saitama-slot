@@ -310,7 +310,7 @@ export const eventsByDate: Record<string, DayEvent[]> = {
     {"cat":"gift","text":"「飛翔」新賞品入荷"},
     {"cat":"other","text":"仰天アニメコーナー（13番島）時差開放（11:00予定）"},
     {"cat":"other","text":"本マグロ解体販売会（15:30〜・限定50食）"}] },
-    { shopId: "garden-kitaasaka", lottery: "店頭整列65", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
+    { shopId: "garden-kitaasaka", lottery: "オンライン抽選120／店頭整列65", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
     {"cat":"other","text":"カニ販売会（18:00開始予定）"}] },
     { shopId: "garden-kitatoda", lottery: "269", tags: [{ cat: "event", text: "ガーデンチャンピオンシップ" },
     {"cat":"event","text":"新！打ち「飛翔」"},

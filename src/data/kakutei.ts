@@ -205,6 +205,7 @@ export const kakuteiByMonth: Record<string, KakDay[]> = {
           ],
         },
     {"shopId":"garden-kitayono","topic":"X報告（https://x.com/QiJXks3fvX15069/status/2138989696990707917）","marks":[{"machine":"北斗","emoji":"🌈","count":14,"note":"全"},{"machine":"カイジ","emoji":"🌈","count":1}]},
+    {"shopId":"maruhan-fukaya","topic":"X報告（https://x.com/horisi_saitama/status/2139220070937329799）","marks":[{"machine":"eSAOファントムバレット","emoji":"🌈","count":2,"note":"全"}]},
       ],
     },
   ],
